@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nunca cole isso na IA · Jaya Roberta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Open+Sans:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+<style>
+  :root{--cream:#f6f5f0;--paper:#fffaf5;--teal:#0f2e3a;--ink:#292929;--amber:#ffa62f;--gold:#f4cf85;--red:#b3402e;--yellow:#de9b20;--green:#6f7f4a;--line:#e7e5dc;--night:#0a2229;--peach:#f2d3bc;--sage:#a3a889}
+  *{box-sizing:border-box} body{margin:0;background:var(--cream);color:var(--ink);font-family:"Open Sans",Arial,sans-serif;font-weight:300;line-height:1.55}
+  main{max-width:860px;margin:0 auto;padding:0 20px 64px}
+  .hero{background:radial-gradient(circle at 50% 18%,#152d38 0,#0f2e3a 42%,#0a2229 78%);color:#f6f5f0;margin:0 -20px 34px;padding:44px 28px 52px;text-align:center;position:relative;overflow:hidden}
+  .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(244,207,133,.55);border-radius:50%;left:50%;transform:translateX(-50%)}
+  .hero:before{width:430px;height:430px;top:-190px}.hero:after{width:320px;height:320px;top:-135px;border-style:dashed}
+  .hero .logo{width:74px;margin:0 auto;filter:sepia(1) saturate(2.2) hue-rotate(2deg) brightness(1.12)}
+  .wordmark{font-family:Marcellus,Georgia,serif;letter-spacing:.45em;text-indent:.45em;margin:12px 0 0;color:#f6f5f0}
+  .hero h1{color:#f6f5f0;letter-spacing:.02em;margin-top:8px}.hero .kicker{color:#f4cf85}.hero .lead{margin:0 auto;color:#f2d3bc}.hero .rule{margin:24px auto}
+  .hero .pocket{max-width:680px;margin:0 auto;font-size:16px}
+  .logo{width:150px;height:auto;display:block}
+  .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#8a6a2f;margin:34px 0 10px}
+  h1,h2{font-family:Marcellus,Georgia,serif;color:var(--teal);font-weight:400;line-height:1.12}
+  h1{font-size:clamp(38px,8vw,64px);margin:0 0 14px} h2{font-size:30px;margin:0 0 6px}
+  .lead{font-size:19px;max-width:680px}.rule{height:3px;background:var(--amber);width:92px;margin:24px 0}
+  .card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--teal);padding:28px;margin:22px 0}
+  .card.red{border-top-color:var(--red)} .card.yellow{border-top-color:var(--yellow)} .card.green{border-top-color:var(--green)}
+  .tag{display:inline-block;letter-spacing:.18em;text-transform:uppercase;font-size:11px;padding:5px 9px;color:#fff;background:var(--teal);margin-bottom:12px}
+  .red .tag{background:var(--red)} .yellow .tag{background:var(--yellow)} .green .tag{background:var(--green)}
+  ol{padding-left:24px;margin:14px 0} li{margin:0 0 16px} li strong{font-weight:700;color:var(--teal)}
+  .instead{display:block;margin-top:3px}.instead b{color:#8a6a2f}
+  .check{background:var(--night);color:#f6f5f0;border-top:3px solid var(--amber);padding:26px;margin:28px 0}.check h2{color:#f4cf85;letter-spacing:.04em}.check li{margin-bottom:9px}
+  .prompt{background:#fff;border:1px dashed #b9a888;padding:18px;white-space:pre-wrap;font-family:inherit}
+  button{border-radius:0;letter-spacing:.14em;text-transform:uppercase;background:var(--amber);border:0;color:var(--teal);font:700 15px "Open Sans",Arial,sans-serif;padding:13px 18px;cursor:pointer;margin-top:14px}
+  .note{font-size:14px;color:#666}.footer{margin-top:36px;border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:#666}
+  @media print{button{display:none} body{background:#fff} main{max-width:none}}
+</style>
+</head>
+<body><main>
+  <section class="hero"><img class="logo" src="logo-simbolo-branca.png" alt="Símbolo Jaya"><p class="wordmark">JAY.AI</p>
+  <p class="kicker">Guia rápido · IA para leigos</p>
+  <h1>Nunca cole isso na IA</h1>
+  <p class="lead">15 coisas para conferir antes do copia e cola — e o que fazer no lugar de cada uma para continuar usando Claude, ChatGPT e outras IAs sem expor você, seus clientes ou sua empresa.</p>
+  <div class="rule"></div>
+  <p class="pocket"><strong>A regra de bolso:</strong> se identifica alguém, não cola do jeito que está. Anonimize antes, fora da IA. Não cole o original pedindo para a própria IA anonimizar.</p></section>
+
+  <section class="card red">
+    <span class="tag">Vermelho · Nunca cole</span>
+    <h2>5 coisas que não viram contexto</h2>
+    <ol>
+      <li><strong>Senhas e códigos de verificação.</strong><span class="instead"><b>Em vez disso:</b> descreva o problema sem mostrar a credencial: “não consigo entrar, a tela mostra este erro”.</span></li>
+      <li><strong>Chaves de acesso e tokens</strong> de sistemas, sites e APIs.<span class="instead"><b>Em vez disso:</b> peça a explicação do passo a passo e cole a chave só no lugar oficial indicado pela ferramenta.</span></li>
+      <li><strong>Documentos de identidade</strong> — foto ou número de CPF, RG, passaporte e CNH.<span class="instead"><b>Em vez disso:</b> use “Pessoa A” e informe só a faixa etária ou a cidade, se forem indispensáveis.</span></li>
+      <li><strong>Dados bancários completos e cartão</strong> — número, validade, código de segurança e senhas.<span class="instead"><b>Em vez disso:</b> trabalhe com valores arredondados e categorias: “despesa de moradia de cerca de R$ 2 mil”.</span></li>
+      <li><strong>Localização em tempo real e rotina de criança</strong> — endereço, escola, horários e trajeto identificáveis.<span class="instead"><b>Em vez disso:</b> generalize: “uma criança em idade escolar, numa capital brasileira”.</span></li>
+    </ol>
+  </section>
+
+  <section class="card yellow">
+    <span class="tag">Amarelo · Só anonimizado</span>
+    <h2>5 coisas para limpar antes</h2>
+    <ol>
+      <li><strong>Prontuário, nota de sessão e caso clínico.</strong><span class="instead"><b>Limpe assim:</b> Cliente A, idade aproximada, sem nome, endereço, profissão rara ou detalhe que entregue quem é.</span></li>
+      <li><strong>Contrato, processo e documento jurídico.</strong><span class="instead"><b>Limpe assim:</b> retire nomes, documentos, endereços e valores exatos; mantenha só a cláusula ou o problema.</span></li>
+      <li><strong>Print de WhatsApp, e-mail ou conversa de cliente.</strong><span class="instead"><b>Limpe assim:</b> transcreva só o trecho necessário, trocando nomes e apagando foto, telefone e horários.</span></li>
+      <li><strong>Planilha financeira ou lista de clientes.</strong><span class="instead"><b>Limpe assim:</b> apague colunas de identificação e trabalhe com totais, médias e categorias.</span></li>
+      <li><strong>Currículo, avaliação e feedback de funcionário.</strong><span class="instead"><b>Limpe assim:</b> retire nome, contato, empresa atual e qualquer episódio reconhecível.</span></li>
+    </ol>
+  </section>
+
+  <section class="card green">
+    <span class="tag">Verde · Pode, com cuidado</span>
+    <h2>5 começos seguros</h2>
+    <ol>
+      <li><strong>Texto seu já público</strong> — post, artigo, página ou roteiro publicado.<span class="instead"><b>Cuidado:</b> confira se ele não traz dado de cliente no meio.</span></li>
+      <li><strong>Modelo ou template vazio</strong> — ficha, proposta e checklist sem preenchimento.<span class="instead"><b>Cuidado:</b> abra antes e confirme que não ficou exemplo real escondido.</span></li>
+      <li><strong>Exemplo inventado</strong> — caso fictício criado para testar a ideia.<span class="instead"><b>Cuidado:</b> invente de verdade; não troque só o nome de um caso real reconhecível.</span></li>
+      <li><strong>Pergunta genérica sobre o processo</strong> — “como organizo confirmações de horário?”<span class="instead"><b>Cuidado:</b> descreva a tarefa, não a pessoa atendida.</span></li>
+      <li><strong>Rascunho seu sem identificação</strong> — ideia, pauta e texto em construção.<span class="instead"><b>Cuidado:</b> releia procurando nome, empresa, cidade pequena e data que identifiquem alguém.</span></li>
+    </ol>
+  </section>
+
+  <section class="check">
+    <h2>Conferência de 30 segundos</h2>
+    <ol>
+      <li>Tem nome, foto, telefone, documento ou endereço?</li>
+      <li>Tem senha, código, chave ou dado bancário?</li>
+      <li>Alguém reconheceria a pessoa mesmo sem o nome?</li>
+      <li>Isso é sigiloso pela minha profissão ou pela regra da minha empresa?</li>
+      <li>Eu sei como essa ferramenta guarda e usa o que eu colo?</li>
+    </ol>
+    <p>Se alguma resposta for “sim” ou “não sei”, pare e limpe antes.</p>
+  </section>
+
+  <h2>Pedido seguro para copiar</h2>
+  <p>Use depois de anonimizar. Troque os colchetes pelo seu caso já limpo:</p>
+  <div class="prompt" id="prompt">Vou te passar um caso anonimizado. Não tente identificar pessoas nem inventar dados que eu não dei.
+
+Contexto: [descreva a situação sem nomes, documentos, endereços ou detalhes reconhecíveis]
+Objetivo: [o que precisa ficar pronto]
+Limites: [o que não deve ser presumido nem exposto]
+Saída: [formato que você quer receber]
+
+Se faltar informação, pergunte antes de completar com suposição.</div>
+  <button type="button" onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText).then(()=>this.textContent='Copiado')">Copiar pedido seguro</button>
+
+  <p class="note" style="margin-top:28px">Guia prático de cuidado, não orientação jurídica. Sigilo profissional, regra da sua empresa e política da ferramenta que você usa podem exigir mais do que esta lista. Na dúvida, trate como vermelho.</p>
+  <p class="footer">Jaya Roberta · @jayaroberta.ai<br>Ensino leigos a usar Claude e ChatGPT sem perder a própria voz — e sem expor ninguém no caminho.</p>
+</main></body></html>
