@@ -25,7 +25,7 @@
 
   /* ---------- hero ---------- */
   .hero{text-align:center;color:var(--creme);padding:44px 8px 36px}
-  .hero .mascote{width:168px;height:auto;filter:drop-shadow(0 14px 26px rgba(0,0,0,.45))}
+  .hero .mascote{width:230px;height:auto;filter:drop-shadow(0 14px 26px rgba(0,0,0,.45))}
   .kicker{display:inline-block;letter-spacing:.16em;font-weight:800;color:var(--marinho);
     background:var(--laranja);border-radius:999px;padding:7px 18px;font-size:14px;
     text-transform:uppercase;margin:18px 0 0}
@@ -48,7 +48,7 @@
   section{background:var(--creme);border-radius:26px;padding:30px 26px 34px;margin:26px 0;
     box-shadow:0 18px 40px rgba(0,0,0,.35)}
   section .cabeca{display:flex;align-items:center;gap:16px}
-  section .cabeca .mascote{width:64px;height:auto;flex:none}
+  section .cabeca .mascote{width:104px;height:auto;flex:none}
   .numero{display:inline-block;background:var(--eletrico);color:#fff;font-weight:800;
     border-radius:999px;padding:4px 14px;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
   h2{font-size:33px;line-height:1.15;margin:8px 0 6px;font-weight:900;color:var(--marinho)}
@@ -99,7 +99,7 @@
 
   /* ---------- rodapé ---------- */
   .rodape{text-align:center;color:var(--creme);padding:26px 10px 0}
-  .rodape .mascote{width:110px;height:auto}
+  .rodape .mascote{width:170px;height:auto}
   .rodape p{max-width:600px;margin:14px auto;color:#dbe6ff}
   .rodape .assinatura{font-size:20px;font-weight:800;color:var(--creme)}
   .rodape a.handle{color:var(--laranja);font-weight:800;text-decoration:none}
@@ -110,7 +110,7 @@
     h2{font-size:28px}
     .mapa,.semanas{grid-template-columns:1fr}
     section{padding:26px 20px 30px;border-radius:22px}
-    .hero .mascote{width:140px}
+    .hero .mascote{width:190px} section .cabeca .mascote{width:84px}
     button.copiar{width:100%}
     .pedido-topo{justify-content:center;text-align:center}
   }
@@ -118,44 +118,12 @@
 </head>
 <body>
 
-<!-- Mascote do Muse em SVG: pelúcia bege, rosto redondo, olhos pretos, bochecha rosada. Sem orelhas, sem cauda. -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="mascote-muse" viewBox="0 0 200 200">
-      <!-- corpo de pelúcia -->
-      <ellipse cx="100" cy="168" rx="52" ry="26" fill="#e8cf9f"/>
-      <!-- bracinhos -->
-      <ellipse cx="38" cy="138" rx="17" ry="26" fill="#efdcb2" transform="rotate(24 38 138)"/>
-      <ellipse cx="162" cy="138" rx="17" ry="26" fill="#efdcb2" transform="rotate(-24 162 138)"/>
-      <!-- cabeça redonda -->
-      <circle cx="100" cy="92" r="68" fill="#f4e3ba"/>
-      <!-- barriguinha clara -->
-      <ellipse cx="100" cy="158" rx="34" ry="20" fill="#faf0d4"/>
-      <!-- bochechas rosadas -->
-      <ellipse cx="52" cy="112" rx="13" ry="9" fill="#f2a7a0" opacity=".85"/>
-      <ellipse cx="148" cy="112" rx="13" ry="9" fill="#f2a7a0" opacity=".85"/>
-      <!-- olhos pretos com brilho -->
-      <circle cx="74" cy="88" r="9" fill="#1c1c22"/>
-      <circle cx="126" cy="88" r="9" fill="#1c1c22"/>
-      <circle cx="77" cy="85" r="3" fill="#fff"/>
-      <circle cx="129" cy="85" r="3" fill="#fff"/>
-      <!-- focinho e boca -->
-      <ellipse cx="100" cy="108" rx="17" ry="12" fill="#faf0d4"/>
-      <path d="M100 103 q0 6 -7 7 M100 103 q0 6 7 7" stroke="#8a6b45" stroke-width="3"
-            fill="none" stroke-linecap="round"/>
-      <ellipse cx="100" cy="101" rx="5" ry="3.6" fill="#c98a6b"/>
-      <!-- topete de pelúcia -->
-      <path d="M84 30 q6 -14 16 -8 q12 -8 16 6" stroke="#e8cf9f" stroke-width="7"
-            fill="none" stroke-linecap="round"/>
-    </symbol>
-  </defs>
-</svg>
-
+<!-- Mascote do Muse: poses reais de pelúcia bege, as mesmas do carrossel. -->
 <main>
 
   <!-- ================= HERO ================= -->
   <header class="hero">
-    <svg class="mascote" role="img" aria-label="Mascote bege de pelúcia do Muse"><use href="#mascote-muse"/></svg>
+    <img class="mascote" src="assets/pose-a-acenando.svg" alt="Mascote bege de pelúcia do Muse acenando" loading="eager" fetchpriority="high" decoding="async">
     <p class="kicker">Casa digital • 2027 • com o Muse</p>
     <h1>Sua casa digital<br>pronta pra <span class="laranja">2027</span><br>com o seu <span class="azul">Muse</span></h1>
     <p class="sub">Voz primeiro, vitrine depois, janeiro sem improviso.</p>
@@ -177,7 +145,7 @@
   <!-- ================= REGRA DA CASA ================= -->
   <section id="comecar">
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-b-apontando.svg" alt="Mascote bege de pelúcia do Muse apontando para a regra da casa" loading="lazy" decoding="async">
       <div><span class="numero">Antes de tudo</span><h2>A regra da casa</h2></div>
     </div>
     <p>Pensa no seu perfil como uma casa. Não adianta pintar a fachada se, por dentro, está tudo espalhado: ideia sem lugar, cada post de um jeito, assunto decidido na hora de publicar. A gente arruma de dentro pra fora, numa tarde — você pede, o Muse monta, você aprova.</p>
@@ -204,7 +172,7 @@
   <!-- ================= 1 VOZ ================= -->
   <section>
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-c-prancheta.svg" alt="Mascote bege de pelúcia do Muse segurando uma prancheta" loading="lazy" decoding="async">
       <div><span class="numero">Cômodo 1</span><h2>Sua voz primeiro — e guardada na memória</h2></div>
     </div>
     <p>Arrumação que começa pela bio e esquece a voz vira perfil bonito falando igual a todo mundo. A gente começa pelo contrário.</p>
@@ -224,7 +192,7 @@
   <!-- ================= 2 GAVETAS ================= -->
   <section>
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-e-gaveta.svg" alt="Mascote bege de pelúcia do Muse abrindo uma gaveta" loading="lazy" decoding="async">
       <div><span class="numero">Cômodo 2</span><h2>Suas três gavetas</h2></div>
     </div>
     <p>Perfil organizado não é perfil com muitos assuntos. É perfil onde cada assunto tem lugar.</p>
@@ -257,7 +225,7 @@
   <!-- ================= 3 VITRINE ================= -->
   <section>
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-f-megafone.svg" alt="Mascote bege de pelúcia do Muse com um megafone" loading="lazy" decoding="async">
       <div><span class="numero">Cômodo 3</span><h2>Sua vitrine</h2></div>
     </div>
     <p>Agora sim, a fachada. Quem chega decide em segundos se fica — não pelo que você vende, mas por se reconhecer ali.</p>
@@ -287,7 +255,7 @@
   <!-- ================= 4 SEMANA ================= -->
   <section>
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-g-calendario.svg" alt="Mascote bege de pelúcia do Muse segurando um calendário" loading="lazy" decoding="async">
       <div><span class="numero">Cômodo 4</span><h2>Sua semana possível</h2></div>
     </div>
     <p>Calendário perfeito que não cabe na sua vida vira culpa no dia 6. A gente monta janeiro por semanas temáticas, não por obrigação diária.</p>
@@ -318,7 +286,7 @@
   <!-- ================= 5 CICLO ================= -->
   <section>
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-d-comemorando.svg" alt="Mascote bege de pelúcia do Muse comemorando" loading="lazy" decoding="async">
       <div><span class="numero">Cômodo 5</span><h2>Seu ciclo: do post ao Direct, sem empurrar</h2></div>
     </div>
     <div class="ciclo">Gancho que para o dedo <span class="seta">→</span> conteúdo que entrega <span class="seta">→</span> palavra-chave nos comentários <span class="seta">→</span> presente completo no Direct <span class="seta">→</span> conversa <span class="seta">→</span> oferta só no fim</div>
@@ -347,7 +315,7 @@
   <!-- ================= 6 REVISÃO ================= -->
   <section>
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-c-prancheta.svg" alt="Mascote bege de pelúcia do Muse segurando uma prancheta de revisão" loading="lazy" decoding="async">
       <div><span class="numero">Cômodo 6</span><h2>Sua revisão de 15 minutos — agendada</h2></div>
     </div>
     <p>Uma vez por semana, café na mão, sem drama. E o Muse <strong>agenda</strong>: você combina o dia e a hora, e toda semana ele te chama com a revisão pronta — lendo os números da sua conta conectada, sem você caçar print.</p>
@@ -365,7 +333,7 @@
   <!-- ================= TARDE ================= -->
   <section id="tarde">
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-b-apontando.svg" alt="Mascote bege de pelúcia do Muse apontando para a ordem da arrumação" loading="lazy" decoding="async">
       <div><span class="numero">Roteiro</span><h2>A tarde da arrumação, na ordem</h2></div>
     </div>
     <ol>
@@ -386,7 +354,7 @@
   <!-- ================= CHECKLIST ================= -->
   <section id="checklist">
     <div class="cabeca">
-      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <img class="mascote" src="assets/pose-d-comemorando.svg" alt="Mascote bege de pelúcia do Muse comemorando o checklist" loading="lazy" decoding="async">
       <div><span class="numero">Salva aí</span><h2>Checklist final</h2></div>
     </div>
     <p class="progresso" id="progresso">0 de 13 cômodos arrumados</p>
@@ -410,7 +378,7 @@
 
   <!-- ================= RODAPÉ ================= -->
   <footer class="rodape">
-    <svg class="mascote" role="img" aria-label="Mascote bege de pelúcia do Muse"><use href="#mascote-muse"/></svg>
+    <img class="mascote" src="assets/pose-h-joinha.svg" alt="Mascote bege de pelúcia do Muse fazendo joinha" loading="lazy" decoding="async">
     <p>Se você ainda não me segue, me segue no <a class="handle" href="https://www.instagram.com/jayaroberta.ai/">@jayaroberta.ai</a>. Eu mostro, na prática, como usar o Muse pra criar conteúdo e organizar o perfil sem perder a sua voz — e sem precisar virar técnica pra isso.</p>
     <p>Se um dia você quiser ir além deste tutorial e aprender, com calma e no seu ritmo, a escrever com ajuda da IA mantendo a sua cara, eu tenho um curso chamado “Claude, Seu Redator Pessoal”. Sem pressa nenhuma: primeiro arruma a casa. O resto a gente conversa.</p>
     <p><a class="acao" href="https://www.instagram.com/jayaroberta.ai/">Seguir @jayaroberta.ai</a></p>
