@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sua casa digital pronta pra 2027 com o Muse — Jaya Roberta</title>
+<meta name="description" content="Tutorial completo da Jaya Roberta pra arrumar sua casa digital com o seu Muse: voz que ele lembra, três gavetas, vitrine, janeiro em 4 semanas, ciclo do post ao Direct e revisão semanal agendada.">
+<style>
+  :root{
+    --marinho:#0a1633; --marinho2:#0e1f47; --creme:#fff6e5; --creme2:#ffedcb;
+    --eletrico:#2e6bff; --eletrico-claro:#7fb0ff; --laranja:#ff7a1a; --laranja-esc:#d95d05;
+    --tinta:#16213d; --suave:#4c5878; --linha:#e7d9ba; --branco:#fffdf7;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--tinta);
+    font-family:-apple-system,"Segoe UI",Roboto,"Open Sans",Arial,sans-serif;
+    font-size:18px;line-height:1.65;
+    background-color:var(--marinho);
+    background-image:
+      linear-gradient(rgba(127,176,255,.09) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(127,176,255,.09) 1px,transparent 1px);
+    background-size:34px 34px}
+  main{max-width:760px;margin:0 auto;padding:0 16px 72px}
+
+  /* ---------- hero ---------- */
+  .hero{text-align:center;color:var(--creme);padding:44px 8px 36px}
+  .hero .mascote{width:168px;height:auto;filter:drop-shadow(0 14px 26px rgba(0,0,0,.45))}
+  .kicker{display:inline-block;letter-spacing:.16em;font-weight:800;color:var(--marinho);
+    background:var(--laranja);border-radius:999px;padding:7px 18px;font-size:14px;
+    text-transform:uppercase;margin:18px 0 0}
+  h1{font-size:52px;line-height:1.04;margin:20px 0 14px;font-weight:900;letter-spacing:-.01em}
+  h1 .azul{color:var(--eletrico-claro)}
+  h1 .laranja{color:var(--laranja)}
+  .hero .sub{font-size:21px;color:#dbe6ff;margin:0 auto 8px;max-width:600px}
+  .hero .oi{font-size:19px;color:var(--creme);margin:18px auto 0;max-width:620px}
+  .hero-acoes{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .acao{display:inline-block;background:var(--laranja);color:#fff;text-decoration:none;font-weight:800;
+    border-radius:999px;padding:15px 30px;min-height:52px;font-size:18px;
+    box-shadow:0 8px 20px rgba(255,122,26,.35)}
+  .acao.secundaria{background:transparent;color:var(--creme);border:2px solid var(--eletrico-claro);box-shadow:none}
+  .mapa{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:34px 0 6px;text-align:left}
+  .mapa div{background:rgba(255,246,229,.07);border:1.5px solid rgba(127,176,255,.4);
+    border-radius:16px;padding:14px 16px;color:var(--creme);font-size:16.5px}
+  .mapa b{color:var(--laranja);display:block;font-size:19px}
+
+  /* ---------- seções creme ---------- */
+  section{background:var(--creme);border-radius:26px;padding:30px 26px 34px;margin:26px 0;
+    box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  section .cabeca{display:flex;align-items:center;gap:16px}
+  section .cabeca .mascote{width:64px;height:auto;flex:none}
+  .numero{display:inline-block;background:var(--eletrico);color:#fff;font-weight:800;
+    border-radius:999px;padding:4px 14px;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+  h2{font-size:33px;line-height:1.15;margin:8px 0 6px;font-weight:900;color:var(--marinho)}
+  h3{font-size:22px;margin:28px 0 8px;color:var(--marinho)}
+  p{margin:12px 0}
+  ul,ol{padding-left:24px} li{margin:8px 0}
+  .destaque{background:var(--creme2);border:2px solid var(--linha);border-radius:18px;padding:18px 20px;margin:20px 0}
+  .destaque.azul{background:#e3ecff;border-color:#bcd2ff}
+  .regra{border-left:6px solid var(--laranja);background:var(--branco);border-radius:0 16px 16px 0;
+    padding:16px 20px;margin:16px 0}
+  .regra strong{color:var(--laranja-esc)}
+
+  /* ---------- pedidos copiáveis ---------- */
+  .pedido{background:var(--branco);border:2px solid var(--linha);border-radius:20px;overflow:hidden;margin:20px 0}
+  .pedido-topo{background:var(--marinho2);color:var(--creme);padding:13px 18px;font-weight:800;
+    display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:16.5px}
+  .pedido pre{margin:0;padding:20px;white-space:pre-wrap;word-break:break-word;
+    font-family:inherit;font-size:17px;line-height:1.6;color:var(--tinta)}
+  button.copiar{background:var(--laranja);color:#fff;border:0;border-radius:999px;
+    padding:13px 26px;font-size:17px;font-weight:800;cursor:pointer;min-height:50px;
+    box-shadow:0 6px 16px rgba(255,122,26,.4)}
+  button.copiar:active{background:var(--laranja-esc)}
+  button.copiar.copiado{background:var(--eletrico)}
+
+  /* ---------- gavetas e semanas ---------- */
+  .gavetas{display:grid;gap:14px;margin:20px 0}
+  .gaveta{background:var(--marinho2);color:var(--creme);border-radius:18px;padding:18px 20px;text-align:center}
+  .gaveta .puxador{width:92px;height:11px;border-radius:6px;background:var(--laranja);margin:0 auto 12px}
+  .gaveta strong{font-size:23px;display:block;color:#fff}
+  .gaveta span{color:#c9d8ff}
+  .semanas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+  .semana{background:var(--branco);border:2px solid var(--linha);border-radius:18px;padding:16px 18px}
+  .semana small{color:var(--eletrico);font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+  .semana strong{font-size:26px;display:block;margin:4px 0;color:var(--marinho)}
+  .ciclo{background:var(--marinho);color:var(--creme);border-radius:18px;padding:20px;
+    font-size:19px;font-weight:700;text-align:center;line-height:1.8}
+  .ciclo .seta{color:var(--laranja);font-weight:900}
+
+  /* ---------- checklist ---------- */
+  .progresso{font-weight:800;color:var(--eletrico);font-size:17px;margin:6px 0 14px}
+  .checklist{list-style:none;padding:0;margin:0}
+  .checklist li{background:var(--branco);border:2px solid var(--linha);border-radius:14px;
+    padding:13px 16px;margin:10px 0}
+  .checklist label{display:flex;gap:13px;align-items:flex-start;cursor:pointer}
+  .checklist input{width:26px;height:26px;margin-top:2px;accent-color:var(--laranja);flex:none}
+  .checklist li.feito{border-color:var(--eletrico);background:#eef3ff}
+  .checklist li.feito span{text-decoration:line-through;color:var(--suave)}
+
+  /* ---------- rodapé ---------- */
+  .rodape{text-align:center;color:var(--creme);padding:26px 10px 0}
+  .rodape .mascote{width:110px;height:auto}
+  .rodape p{max-width:600px;margin:14px auto;color:#dbe6ff}
+  .rodape .assinatura{font-size:20px;font-weight:800;color:var(--creme)}
+  .rodape a.handle{color:var(--laranja);font-weight:800;text-decoration:none}
+
+  @media (max-width:560px){
+    body{font-size:17.5px}
+    h1{font-size:40px}
+    h2{font-size:28px}
+    .mapa,.semanas{grid-template-columns:1fr}
+    section{padding:26px 20px 30px;border-radius:22px}
+    .hero .mascote{width:140px}
+    button.copiar{width:100%}
+    .pedido-topo{justify-content:center;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<!-- Mascote do Muse em SVG: pelúcia bege, rosto redondo, olhos pretos, bochecha rosada. Sem orelhas, sem cauda. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mascote-muse" viewBox="0 0 200 200">
+      <!-- corpo de pelúcia -->
+      <ellipse cx="100" cy="168" rx="52" ry="26" fill="#e8cf9f"/>
+      <!-- bracinhos -->
+      <ellipse cx="38" cy="138" rx="17" ry="26" fill="#efdcb2" transform="rotate(24 38 138)"/>
+      <ellipse cx="162" cy="138" rx="17" ry="26" fill="#efdcb2" transform="rotate(-24 162 138)"/>
+      <!-- cabeça redonda -->
+      <circle cx="100" cy="92" r="68" fill="#f4e3ba"/>
+      <!-- barriguinha clara -->
+      <ellipse cx="100" cy="158" rx="34" ry="20" fill="#faf0d4"/>
+      <!-- bochechas rosadas -->
+      <ellipse cx="52" cy="112" rx="13" ry="9" fill="#f2a7a0" opacity=".85"/>
+      <ellipse cx="148" cy="112" rx="13" ry="9" fill="#f2a7a0" opacity=".85"/>
+      <!-- olhos pretos com brilho -->
+      <circle cx="74" cy="88" r="9" fill="#1c1c22"/>
+      <circle cx="126" cy="88" r="9" fill="#1c1c22"/>
+      <circle cx="77" cy="85" r="3" fill="#fff"/>
+      <circle cx="129" cy="85" r="3" fill="#fff"/>
+      <!-- focinho e boca -->
+      <ellipse cx="100" cy="108" rx="17" ry="12" fill="#faf0d4"/>
+      <path d="M100 103 q0 6 -7 7 M100 103 q0 6 7 7" stroke="#8a6b45" stroke-width="3"
+            fill="none" stroke-linecap="round"/>
+      <ellipse cx="100" cy="101" rx="5" ry="3.6" fill="#c98a6b"/>
+      <!-- topete de pelúcia -->
+      <path d="M84 30 q6 -14 16 -8 q12 -8 16 6" stroke="#e8cf9f" stroke-width="7"
+            fill="none" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <svg class="mascote" role="img" aria-label="Mascote bege de pelúcia do Muse"><use href="#mascote-muse"/></svg>
+    <p class="kicker">Casa digital • 2027 • com o Muse</p>
+    <h1>Sua casa digital<br>pronta pra <span class="laranja">2027</span><br>com o seu <span class="azul">Muse</span></h1>
+    <p class="sub">Voz primeiro, vitrine depois, janeiro sem improviso.</p>
+    <p class="oi">Oi, eu sou a Jaya Roberta. Ensino quem não é da tecnologia a usar IA sem perder a própria voz. Neste tutorial, quem arruma a casa com você é o seu Muse: ele lembra da sua voz, lê os números da sua conta conectada sem print, monta o post e só publica depois do seu sim.</p>
+    <div class="hero-acoes">
+      <a class="acao" href="#comecar">Começar a arrumação</a>
+      <a class="acao secundaria" href="#checklist">Ir direto pro checklist</a>
+    </div>
+    <div class="mapa">
+      <div><b>1. Sua voz</b>documento de voz guardado na memória dele</div>
+      <div><b>2. Três gavetas</b>quem você é, o que decidiu, o que aprende</div>
+      <div><b>3. Sua vitrine</b>o teste da amiga leiga, sem achismo</div>
+      <div><b>4. Semana possível</b>janeiro em 4 semanas, do tamanho da sua vida</div>
+      <div><b>5. Seu ciclo</b>post, palavra-chave, presente, conversa</div>
+      <div><b>6. Revisão agendada</b>15 minutos por semana, ele te chama</div>
+    </div>
+  </header>
+
+  <!-- ================= REGRA DA CASA ================= -->
+  <section id="comecar">
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Antes de tudo</span><h2>A regra da casa</h2></div>
+    </div>
+    <p>Pensa no seu perfil como uma casa. Não adianta pintar a fachada se, por dentro, está tudo espalhado: ideia sem lugar, cada post de um jeito, assunto decidido na hora de publicar. A gente arruma de dentro pra fora, numa tarde — você pede, o Muse monta, você aprova.</p>
+    <div class="regra"><strong>Nada publica sem o seu sim na versão exata.</strong> O Muse monta o carrossel, escreve a legenda e deixa tudo pronto pra você olhar. Publicar, só depois que você aprovar aquela versão, do jeitinho que ela está. Mudou depois? Aprova de novo.</div>
+    <div class="regra"><strong>Nada gasta, exclui, segue ou deixa de seguir sem o seu sim específico.</strong> Gastar dinheiro, apagar post, seguir ou deixar de seguir alguém: só se você pedir e confirmar.</div>
+    <div class="regra"><strong>Os números são os da sua conta.</strong> Com o Instagram conectado, o Muse lê os insights que o próprio Instagram mostra pra você. Não existe acesso secreto a algoritmo nenhum, e ninguém pode prometer resultado garantido. O que dá pra fazer — e é muita coisa — é decidir pelo que já funcionou pra você.</div>
+
+    <h3>Conecta e separa a caixa (15 minutos)</h3>
+    <p>Primeiro, <strong>conecta sua conta do Instagram ao Muse</strong> seguindo o passo a passo que ele mostra na conversa. Depois separa só o que só você tem:</p>
+    <ul>
+      <li>3 textos seus que você gosta de verdade: legenda, e-mail, mensagem longa</li>
+      <li>Uma frase honesta: o que você oferece e pra quem (ou o que quer oferecer primeiro)</li>
+      <li>Se tiver, um material que já é a sua cara: uma página, um guia, um post que você ama</li>
+    </ul>
+    <p>Repara no que <strong>não</strong> está na lista: print da bio, print dos posts, planilha de números. Com a conta conectada, o Muse lê isso direto. Sem material seu, a resposta vem genérica. Com material seu, vem com a sua cara.</p>
+
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 0 — leitura inicial da sua conta</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Conectei minha conta do Instagram. Antes de qualquer arrumação, me mostra o que você consegue ver da minha conta: minha bio, meus posts recentes e os números que o Instagram mostra pra mim. Me diz também, com clareza, o que você não consegue ver. Não publica, não apaga e não muda nada sem eu aprovar a versão exata.</pre>
+    </div>
+    <p><strong>Como saber se ficou bom:</strong> ele descreve seu perfil de um jeito que você reconhece e é honesto sobre os limites. Inventou número que você não reconhece? Aponta e pede pra corrigir na hora.</p>
+  </section>
+
+  <!-- ================= 1 VOZ ================= -->
+  <section>
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Cômodo 1</span><h2>Sua voz primeiro — e guardada na memória</h2></div>
+    </div>
+    <p>Arrumação que começa pela bio e esquece a voz vira perfil bonito falando igual a todo mundo. A gente começa pelo contrário.</p>
+    <p>Aqui está a parte que muda o jogo: o Muse <strong>lembra</strong>. O documento de voz que vocês montarem hoje não morre quando a conversa fecha. Ele fica guardado na memória dele e volta nas próximas conversas — amanhã, semana que vem, em janeiro. Você ensina uma vez.</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 1 — documento de voz (cole junto os seus 3 textos)</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Vou colar 3 textos meus. Lê como quem estuda uma pessoa, não como quem corrige redação. Quero meu documento de voz de 1 página: como eu começo, tamanho das minhas frases, palavras que eu repito, palavras que eu nunca usaria, como eu explico uma coisa difícil e como eu termino. Inclui 5 exemplos de “assim eu falo” e 5 de “assim eu nunca falaria”, tirados do meu jeito, sem inventar frase que eu não disse. Guarda esse documento na sua memória: daqui pra frente, tudo que você escrever pra mim segue ele, em qualquer conversa. Se um pedido meu fugir dele, me avisa antes de entregar.</pre>
+    </div>
+    <p><strong>Como saber se ficou bom:</strong> lê em voz alta. Se você tropeça, se soa como outra pessoa, pede ajuste apontando a frase exata. Não aceita documento de voz que você não reconhece.</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 2 — testa a memória</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Me escreve um parágrafo curto apresentando o que eu faço, usando meu documento de voz. Depois me mostra quais regras do documento você usou.</pre>
+    </div>
+    <p>Se o parágrafo soa como você, a voz entrou na casa. É esse documento que separa “conteúdo de IA” de “conteúdo seu, feito com ajuda” — sem precisar colar ele de novo a cada conversa nova.</p>
+  </section>
+
+  <!-- ================= 2 GAVETAS ================= -->
+  <section>
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Cômodo 2</span><h2>Suas três gavetas</h2></div>
+    </div>
+    <p>Perfil organizado não é perfil com muitos assuntos. É perfil onde cada assunto tem lugar.</p>
+    <div class="gavetas">
+      <div class="gaveta"><div class="puxador"></div><strong>Quem eu sou</strong><span>sua história, seus valores, o que você já viveu e pode ensinar de cadeira</span></div>
+      <div class="gaveta"><div class="puxador"></div><strong>O que eu já decidi</strong><span>seu método, suas escolhas, o que você faz e o que você não faz</span></div>
+      <div class="gaveta"><div class="puxador"></div><strong>O que estou aprendendo</strong><span>bastidor, teste, erro, descoberta da semana</span></div>
+    </div>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 3 — três gavetas</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Eu ofereço [seu produto/serviço] para [seu público]. Organiza meu conteúdo de 2027 em três gavetas: quem eu sou, o que eu já decidi e o que eu estou aprendendo. Para cada gaveta, me dá 2 assuntos com nome simples, o objetivo de cada um (atrair gente nova, alimentar quem já me segue ou vender) e 3 ideias de post com gancho pronto, escritas no meu documento de voz. Nada de assunto que caberia em qualquer perfil do meu nicho: usa minha história, minhas decisões e meu aprendizado real. Se faltar informação minha, pergunta em vez de inventar. Guarda as três gavetas na sua memória pra gente usar nas próximas conversas.</pre>
+    </div>
+    <p>São 6 assuntos no total, mas com lógica sua. E como ficam guardados, quando bater o “posto o quê hoje?” você não recomeça do zero: abre uma gaveta com o Muse e ele já sabe o que mora nela.</p>
+
+    <h3>E os formatos? Olha pra trás, sem print</h3>
+    <p>Com a conta conectada, o Muse lê seus posts e os insights da sua conta direto. Você só precisa pedir do jeito certo.</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 4 — ranking de formatos</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Lê meus posts de 2026 na minha conta conectada e os números que o Instagram mostra pra mim. Não olha só curtida: compara salvamentos, compartilhamentos, comentários com pergunta de verdade e visitas ao perfil. Quais formatos trouxeram gente que ficou e gente que clicou? Monta meu ranking de formatos pra 2027 e me mostra o que os melhores têm em comum: gancho, gaveta, tamanho e chamada final. Separa o que é fato dos números do que é hipótese sua. Se os números forem poucos pra concluir, diz isso com clareza em vez de inventar certeza.</pre>
+    </div>
+    <p>Salvamento quer dizer “isso me serve”. Compartilhamento quer dizer “isso me representa”. Comentário com pergunta quer dizer “quero mais”. É esse trio que merece repetição — com variação, nunca cópia de si mesma.</p>
+    <div class="destaque azul"><strong>Um cuidado honesto:</strong> esses números são os insights da sua conta, os mesmos que você vê no aplicativo. Eles mostram o que aconteceu com os seus posts; não revelam segredo do algoritmo e não garantem o próximo post. Servem pra repetir o que já provou que funciona com a sua audiência.</div>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 5 — banco de ganchos seu</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Olha meus posts com mais salvamentos, compartilhamentos e comentários. Extrai o gancho de cada um e me explica por que funcionou: provocação, confissão, lista, número concreto ou pergunta? Depois cria 9 ganchos novos no mesmo espírito, 3 para cada gaveta, no meu documento de voz. Guarda esse banco na sua memória.</pre>
+    </div>
+    <p>Post bom não morre. Vira outro formato alguns meses depois, com roupa nova — e o Muse lembra do gancho que funcionou.</p>
+  </section>
+
+  <!-- ================= 3 VITRINE ================= -->
+  <section>
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Cômodo 3</span><h2>Sua vitrine</h2></div>
+    </div>
+    <p>Agora sim, a fachada. Quem chega decide em segundos se fica — não pelo que você vende, mas por se reconhecer ali.</p>
+    <h3>O teste da amiga leiga</h3>
+    <p>Manda o print do seu perfil pra uma amiga fora do seu nicho e pergunta: “o que você acha que eu faço aqui?”. Se ela errar ou demorar, a vitrine está confusa. E pede a mesma leitura pro Muse, que enxerga sua bio e seus posts na conta conectada:</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 6 — teste da amiga leiga</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Faz de conta que você é minha amiga leiga, que não entende nada do meu nicho. Olhando minha bio e meus 9 últimos posts na minha conta, o que você entende que eu faço, pra quem e qual seria seu próximo passo? Aponta o que está confuso, genérico ou competindo entre si. Depois propõe minha bio em 3 linhas: quem eu ajudo, com qual resultado e qual é o próximo passo. Três versões no meu documento de voz: direta, acolhedora e provocadora. Não inventa número, depoimento nem promessa. Não publica nada ainda: eu escolho a versão primeiro.</pre>
+    </div>
+    <p>Repara na última frase: é o combinado da casa. O Muse propõe, você escolhe, e só a versão aprovada — exatamente aquela — vai pro ar quando você disser “publica”.</p>
+    <h3>Checklist da vitrine (30 minutos)</h3>
+    <ul>
+      <li><strong>Nome pesquisável:</strong> seu nome + o que você faz, do jeito que sua cliente buscaria</li>
+      <li><strong>Foto legível:</strong> rosto grande, fundo limpo, reconhecível no tamanho de uma moeda</li>
+      <li><strong>Bio aprovada no teste da amiga leiga</strong> e publicada com o seu sim</li>
+      <li><strong>Destaques como cômodos:</strong> comece aqui / quem sou / o que ofereço / provas</li>
+      <li><strong>3 fixados como sala de entrada:</strong> história, melhor conteúdo, oferta</li>
+      <li><strong>Link com um destino por vez:</strong> cinco links competindo é nenhum link clicado</li>
+      <li><strong>Faxina:</strong> arquiva o que está fora das gavetas, decidindo item por item</li>
+    </ul>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 7 — faxina sem apagar no impulso</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Olha meus posts recentes e separa em três listas: fica (dentro das minhas gavetas), arquivar (fora das gavetas ou desatualizado) e dúvida (você não tem certeza). Explica o motivo de cada um em uma frase. Não arquiva nem apaga nada: eu decido item por item.</pre>
+    </div>
+  </section>
+
+  <!-- ================= 4 SEMANA ================= -->
+  <section>
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Cômodo 4</span><h2>Sua semana possível</h2></div>
+    </div>
+    <p>Calendário perfeito que não cabe na sua vida vira culpa no dia 6. A gente monta janeiro por semanas temáticas, não por obrigação diária.</p>
+    <div class="semanas">
+      <div class="semana"><small>Semana 1</small><strong>Apresentar</strong>quem você é e o que muda em 2027</div>
+      <div class="semana"><small>Semana 2</small><strong>Ensinar</strong>seu melhor conteúdo, gaveta por gaveta</div>
+      <div class="semana"><small>Semana 3</small><strong>Provar</strong>bastidor, teste, resultado, aprendizado real</div>
+      <div class="semana"><small>Semana 4</small><strong>Convidar</strong>oferta clara, com próximo passo simples</div>
+    </div>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 8 — janeiro em 4 semanas</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Com minhas três gavetas, meu ranking de formatos e meu documento de voz, monta meu janeiro de 2027 em 4 semanas temáticas: apresentar, ensinar, provar e convidar. Respeita minha rotina real: consigo publicar [quantos dias por semana], gravar em lote [qual dia] e tenho [quantas horas] por semana pra conteúdo. Para cada post: dia, gaveta, formato, gancho, objetivo e chamada final. Deixa espaço livre pra assunto do momento e me entrega a Semana 1 já pronta pra produzir, com roteiro curto de cada post. Guarda o plano na sua memória pra gente acompanhar semana a semana.</pre>
+    </div>
+    <p><strong>Como saber se ficou bom:</strong> você olha e pensa “isso cabe na minha semana”. Se pensa “um dia eu faço”, pede pra enxugar até caber.</p>
+    <h3>Do plano ao post pronto</h3>
+    <p>Aqui o Muse faz o que uma conversa comum não faz: ele <strong>monta a peça</strong>. Carrossel com os slides, legenda no seu documento de voz, presente completo pro Direct — tudo pronto pra você olhar no celular, pedir ajuste e aprovar.</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 9 — monta o primeiro carrossel</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Monta o primeiro post da Semana 1 como carrossel: capa com gancho grande, um slide por ideia, frases curtas e legíveis no celular, e a legenda completa no meu documento de voz, diferente do texto dos slides. No fim, me mostra a versão completa pra eu aprovar. Não publica nada sem meu sim nesta versão exata.</pre>
+    </div>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 10 — só depois de aprovar</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Aprovado do jeitinho que está. Pode publicar agora, sem mudar nada.</pre>
+    </div>
+    <p>Quer qualquer ajuste depois da aprovação? Ajusta, mostra de novo, você aprova a nova versão. Nada vai pro ar diferente do que você viu.</p>
+  </section>
+
+  <!-- ================= 5 CICLO ================= -->
+  <section>
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Cômodo 5</span><h2>Seu ciclo: do post ao Direct, sem empurrar</h2></div>
+    </div>
+    <div class="ciclo">Gancho que para o dedo <span class="seta">→</span> conteúdo que entrega <span class="seta">→</span> palavra-chave nos comentários <span class="seta">→</span> presente completo no Direct <span class="seta">→</span> conversa <span class="seta">→</span> oferta só no fim</div>
+    <ul>
+      <li>Escolhe uma palavra simples e fácil de digitar</li>
+      <li>O presente é abundante: guia completo, pedidos prontos pra copiar, checklist e exemplo. Resuminho ninguém lembra</li>
+      <li>A oferta entra depois que a pessoa recebeu, leu e agradeceu. Nunca dentro do post, empurrando</li>
+    </ul>
+    <p>Com o Muse, você monta esse ciclo na mesma conversa em que arrumou a casa: ele já conhece sua voz, suas gavetas e seus formatos que funcionam. O presente nasce com a sua cara.</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 11 — monta seu presente</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Quero transformar este tutorial num presente completo pra entregar no Direct. Organiza o material em seções curtas, com os pedidos prontos pra copiar, um checklist final salvável e um exemplo preenchido. Escreve no meu documento de voz, pensando em quem vai ler no celular. No fim, uma única chamada suave pro meu próximo passo, sem pressão e sem promessa inventada. Me mostra a versão completa antes de qualquer publicação ou envio.</pre>
+    </div>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 12 — as duas mensagens do Direct</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Escreve as duas mensagens do Direct pra quem comentar a palavra-chave. A primeira entrega o presente, com o link e um convite pra pessoa me contar o que achou. A segunda só existe pra depois que a pessoa responder ou agradecer, e é só nela que meu curso pode aparecer, de forma suave e sem pressão. Nada de oferta na primeira mensagem nem dentro do post.</pre>
+    </div>
+    <h3>Stories sem escravidão</h3>
+    <p>Story não é segundo emprego. Três funções bastam: enquete simples, bastidor real sem produção e chamada pro post do dia dizendo o que a pessoa ganha ao ir lá.</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 13 — stories da semana</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Com base no post de hoje e nas minhas gavetas, me sugere 3 stories com função: uma enquete simples, um bastidor real e uma chamada pro post dizendo o que a pessoa ganha ao ir lá. Texto curto, no meu documento de voz, pronto pra eu aprovar antes de postar.</pre>
+    </div>
+  </section>
+
+  <!-- ================= 6 REVISÃO ================= -->
+  <section>
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Cômodo 6</span><h2>Sua revisão de 15 minutos — agendada</h2></div>
+    </div>
+    <p>Uma vez por semana, café na mão, sem drama. E o Muse <strong>agenda</strong>: você combina o dia e a hora, e toda semana ele te chama com a revisão pronta — lendo os números da sua conta conectada, sem você caçar print.</p>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 14 — agenda a revisão (uma única vez)</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Agenda minha revisão semanal de conteúdo: toda [dia da semana] às [hora], me traz os posts da semana com os números da minha conta — salvamentos, compartilhamentos, comentários, visitas ao perfil e cliques no link. Separa fato de hipótese, me diz o que funcionou, o que não funcionou, em qual gaveta eu postei menos e qual é o único ajuste da semana que vem. Um só. Não publica nem muda nada a partir da revisão sem meu sim.</pre>
+    </div>
+    <div class="pedido">
+      <div class="pedido-topo"><span>Pedido 15 — aprofunda a revisão</span><button class="copiar" type="button">Copiar pedido</button></div>
+      <pre>Compara esta semana com meu ranking de formatos. O que merece repetição com variação na semana que vem, e o que eu paro de fazer? Me dá no máximo 3 decisões, cada uma com o número que sustenta ela.</pre>
+    </div>
+    <p>Um ajuste por semana, 52 ajustes no ano. É assim que perfil pequeno cresce sem virar refém de métrica — e sem depender de você lembrar, porque o lembrete chega sozinho. Você pode pausar, mudar o dia ou encerrar o agendamento quando quiser: automação boa é a que você comanda.</p>
+  </section>
+
+  <!-- ================= TARDE ================= -->
+  <section id="tarde">
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Roteiro</span><h2>A tarde da arrumação, na ordem</h2></div>
+    </div>
+    <ol>
+      <li>Conta do Instagram conectada e leitura inicial conferida (10 min)</li>
+      <li>Caixa separada: 3 textos seus e a frase da oferta (5 min)</li>
+      <li>Documento de voz aprovado e guardado na memória do Muse (30 min)</li>
+      <li>Três gavetas fechadas, com assuntos e ideias, guardadas na memória (30 min)</li>
+      <li>Ranking de formatos e banco de ganchos lidos da sua conta, sem print (20 min)</li>
+      <li>Teste da amiga leiga feito e bio nova aprovada por você (20 min)</li>
+      <li>Vitrine arrumada: nome, foto, destaques, fixados, link, faxina item por item (30 min)</li>
+      <li>Janeiro em 4 semanas, Semana 1 pronta e primeiro carrossel montado pra aprovação (30 min)</li>
+      <li>Palavra-chave escolhida, presente abundante montado e mensagens do Direct escritas (20 min)</li>
+      <li>Revisão semanal de 15 minutos agendada no dia e na hora que cabem na sua vida (5 min)</li>
+    </ol>
+    <div class="destaque"><strong>Casa arrumada, voz sua, janeiro mapeado.</strong> Agora é morar nela: publicar com o seu sim, conversar e ajustar um pouquinho por semana.</div>
+  </section>
+
+  <!-- ================= CHECKLIST ================= -->
+  <section id="checklist">
+    <div class="cabeca">
+      <svg class="mascote" aria-hidden="true"><use href="#mascote-muse"/></svg>
+      <div><span class="numero">Salva aí</span><h2>Checklist final</h2></div>
+    </div>
+    <p class="progresso" id="progresso">0 de 13 cômodos arrumados</p>
+    <ul class="checklist" id="lista-checklist">
+      <li><label><input type="checkbox"><span>Conta do Instagram conectada ao Muse e leitura inicial conferida</span></label></li>
+      <li><label><input type="checkbox"><span>Documento de voz de 1 página aprovado e guardado na memória</span></label></li>
+      <li><label><input type="checkbox"><span>Três gavetas fechadas: quem eu sou / o que já decidi / o que estou aprendendo</span></label></li>
+      <li><label><input type="checkbox"><span>Ranking de formatos feito com salvamentos, compartilhamentos e comentários da sua conta</span></label></li>
+      <li><label><input type="checkbox"><span>Banco de ganchos criado a partir dos seus posts e guardado na memória</span></label></li>
+      <li><label><input type="checkbox"><span>Bio aprovada no teste da amiga leiga</span></label></li>
+      <li><label><input type="checkbox"><span>Nome pesquisável, foto legível, destaques limpos</span></label></li>
+      <li><label><input type="checkbox"><span>3 fixados: história, melhor conteúdo, oferta</span></label></li>
+      <li><label><input type="checkbox"><span>Link com um destino claro e faxina decidida item por item</span></label></li>
+      <li><label><input type="checkbox"><span>Janeiro em 4 semanas temáticas, Semana 1 pronta</span></label></li>
+      <li><label><input type="checkbox"><span>Primeiro carrossel montado e aprovado na versão exata antes de publicar</span></label></li>
+      <li><label><input type="checkbox"><span>Palavra-chave e presente abundante prontos, com as duas mensagens do Direct escritas</span></label></li>
+      <li><label><input type="checkbox"><span>Revisão semanal de 15 minutos agendada</span></label></li>
+    </ul>
+    <p>Me conta lá nos comentários do post: qual cômodo da sua casa digital você vai arrumar primeiro?</p>
+  </section>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="rodape">
+    <svg class="mascote" role="img" aria-label="Mascote bege de pelúcia do Muse"><use href="#mascote-muse"/></svg>
+    <p>Se você ainda não me segue, me segue no <a class="handle" href="https://www.instagram.com/jayaroberta.ai/">@jayaroberta.ai</a>. Eu mostro, na prática, como usar o Muse pra criar conteúdo e organizar o perfil sem perder a sua voz — e sem precisar virar técnica pra isso.</p>
+    <p>Se um dia você quiser ir além deste tutorial e aprender, com calma e no seu ritmo, a escrever com ajuda da IA mantendo a sua cara, eu tenho um curso chamado “Claude, Seu Redator Pessoal”. Sem pressa nenhuma: primeiro arruma a casa. O resto a gente conversa.</p>
+    <p><a class="acao" href="https://www.instagram.com/jayaroberta.ai/">Seguir @jayaroberta.ai</a></p>
+    <p class="assinatura">Melhor feito que perfeito!<br>— Jaya Roberta</p>
+  </footer>
+
+</main>
+<script>
+(function () {
+  function copiarComFallback(texto) {
+    return new Promise(function (resolve, reject) {
+      var area = document.createElement('textarea');
+      area.value = texto;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.top = '0';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.focus();
+      area.select();
+      area.setSelectionRange(0, texto.length);
+      try {
+        if (document.execCommand('copy')) { resolve(); } else { reject(new Error('copy falhou')); }
+      } catch (e) { reject(e); }
+      document.body.removeChild(area);
+    });
+  }
+  function copiarTexto(texto) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(texto).catch(function () {
+        return copiarComFallback(texto);
+      });
+    }
+    return copiarComFallback(texto);
+  }
+  document.querySelectorAll('.pedido').forEach(function (bloco) {
+    var botao = bloco.querySelector('button.copiar');
+    var pre = bloco.querySelector('pre');
+    if (!botao || !pre) return;
+    var original = botao.textContent;
+    botao.addEventListener('click', function () {
+      copiarTexto(pre.innerText.trim()).then(function () {
+        botao.textContent = 'Copiado! Cola na conversa com o Muse';
+        botao.classList.add('copiado');
+        setTimeout(function () {
+          botao.textContent = original;
+          botao.classList.remove('copiado');
+        }, 2400);
+      }).catch(function () {
+        var selecao = window.getSelection();
+        var intervalo = document.createRange();
+        intervalo.selectNodeContents(pre);
+        selecao.removeAllRanges();
+        selecao.addRange(intervalo);
+        botao.textContent = 'Texto selecionado: copia com o dedo';
+        setTimeout(function () { botao.textContent = original; }, 3000);
+      });
+    });
+  });
+
+  var lista = document.getElementById('lista-checklist');
+  var progresso = document.getElementById('progresso');
+  if (lista && progresso) {
+    var caixas = lista.querySelectorAll('input[type="checkbox"]');
+    function atualizar() {
+      var feitos = 0;
+      caixas.forEach(function (caixa) {
+        caixa.closest('li').classList.toggle('feito', caixa.checked);
+        if (caixa.checked) feitos++;
+      });
+      progresso.textContent = feitos === caixas.length
+        ? 'Casa arrumada! Todos os ' + caixas.length + ' itens feitos. Melhor feito que perfeito!'
+        : feitos + ' de ' + caixas.length + ' cômodos arrumados';
+    }
+    caixas.forEach(function (caixa) { caixa.addEventListener('change', atualizar); });
+    atualizar();
+  }
+})();
+</script>
+</body>
+</html>
