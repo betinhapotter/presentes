@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O mapa da minha Equipe de 13 | JAYA</title>
+<meta name="claude:search" content="Mapa gratuito das 13 ferramentas de IA que a JAYA usa no dia a dia, separadas em núcleo, estúdio de criação e bastidores, com o papel de cada uma e três prompts prontos para copiar. Página vertical para celular, com foto no topo, cartões creme e uma seção escura. Funciona como presente entregue por palavra-chave no direct do Instagram.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--page:#F3E6D6;--cream:#FBF5EC;--ink:#2B1810;--brown:#3A2014;--text:#4A3426;--muted:#7A5A46;--terra:#C4552F;--cobre:#B86A43;--amber:#F2B66B;--line:#E6D3BC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--page);color:var(--text);font:400 17px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+em{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+b{color:var(--brown);font-weight:700}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.kick{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--terra)}
+h2{font-weight:700;letter-spacing:-.02em;color:var(--ink);font-size:clamp(26px,6.4vw,32px);line-height:1.15;margin:0 0 12px}
+h2 em{color:var(--terra)}
+p{margin:0 0 14px}
+/* hero */
+.hero{position:relative;min-height:min(96vh,860px);display:flex;flex-direction:column;justify-content:space-between;color:#FFF8EE;background:url(capa-nova.webp) center 30%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.86) 0%,rgba(30,14,6,.5) 26%,rgba(30,14,6,.08) 44%,rgba(30,14,6,.72) 60%,rgba(30,14,6,.94) 78%,rgba(30,14,6,.96) 100%)}
+.hero>*{position:relative}
+.hero .in{max-width:720px;margin:0 auto;width:100%;padding:34px 22px 26px}
+.hero .kick{color:var(--amber)}
+.hero h1{font-weight:800;letter-spacing:-.025em;font-size:clamp(38px,10vw,60px);line-height:1.02;margin:12px 0 0;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero h1 em{color:var(--amber);font-weight:500}
+.hero .lead{font-size:18px;font-weight:500;max-width:520px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.selo{display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--brown);border-radius:999px;padding:6px 16px 6px 6px;font-weight:700;font-size:15px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.selo span{background:var(--terra);color:#FFF8EE;font-size:12px;letter-spacing:.12em;padding:5px 11px;border-radius:999px;font-weight:800}
+.hero .hand{display:block;color:var(--amber);font-size:26px;margin-top:12px;transform:rotate(-2deg)}
+/* roteiro card */
+.roteiro{background:var(--cream);border-radius:8px;padding:20px 22px;margin:-34px 0 0;position:relative;box-shadow:0 26px 60px -20px rgba(40,18,8,.45)}
+.roteiro ol{list-style:none;margin-top:10px}
+.roteiro li{display:flex;gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;color:var(--brown)}
+.roteiro li:first-child{border-top:0}
+.roteiro li i{flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-style:normal;font-size:14px;font-weight:800;display:grid;place-content:center}
+nav.partes{position:sticky;top:0;z-index:5;background:rgba(243,230,214,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:28px}
+nav.partes .in{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:720px;margin:0 auto;scrollbar-width:none}
+nav.partes .in::-webkit-scrollbar{display:none}
+nav.partes a{flex:none;text-decoration:none;color:var(--brown);font-size:14px;font-weight:700;padding:7px 13px;border-radius:999px;background:var(--cream);box-shadow:0 4px 12px -6px rgba(40,18,8,.35)}
+nav.partes a b{color:var(--terra);margin-right:5px}
+section{padding-top:40px}
+/* linha do tempo */
+.tl{position:relative;padding-left:30px}
+.tl:before{content:"";position:absolute;left:8px;top:52px;bottom:30px;width:2px;background:linear-gradient(var(--cobre),rgba(184,106,67,.25))}
+.tl section{position:relative}
+.tl section:before{content:"";position:absolute;left:-30px;top:44px;width:18px;height:18px;border-radius:50%;background:var(--cobre);border:3px solid var(--page);box-shadow:0 0 0 2px var(--cobre)}
+.etq{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--cobre);margin-bottom:6px}
+.tl .hand{color:var(--terra);font-size:23px;margin-left:12px;display:inline-block;transform:rotate(-3deg)}
+.prompt{background:var(--brown);border-radius:8px;margin:18px 0;overflow:hidden;box-shadow:0 20px 40px -22px rgba(40,18,8,.6)}
+.prompt .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid rgba(251,245,236,.14)}
+.prompt .hd span{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.prompt button{flex:none;font:700 14px Figtree,sans-serif;color:var(--brown);background:var(--amber);border:0;border-radius:999px;padding:7px 16px;cursor:pointer}
+.prompt button.ok{background:#9ED3A4}
+.prompt pre{white-space:pre-wrap;word-wrap:break-word;font:500 14px/1.6 'IBM Plex Mono',monospace;color:#FBF5EC;padding:14px 16px 18px}
+.box{background:var(--cream);border-radius:8px;padding:14px 16px;margin:16px 0;font-size:16px;box-shadow:0 14px 30px -20px rgba(40,18,8,.4)}
+.box .kick{display:block;margin-bottom:4px}
+.sub{font-weight:700;letter-spacing:-.01em;color:var(--ink);font-size:21px;line-height:1.2;margin:26px 0 10px}
+.dica .kick{color:var(--cobre)}
+.aten{border-left:4px solid var(--terra)}
+/* recado sobre a foto */
+.recado{position:relative;margin:44px 0 4px -30px;border-radius:8px;overflow:hidden;color:#FFF8EE;background:url(minnie.webp) center 30%/cover}
+.recado:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.5) 0%,rgba(30,14,6,.82) 35%,rgba(30,14,6,.9) 100%)}
+.recado .pad{position:relative;padding:24px 22px}
+.recado .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.recado .hd .kick{color:var(--amber)}
+.recado .hd a{color:var(--amber);font-size:14px;font-weight:600}
+.recado h3{font-weight:800;letter-spacing:-.02em;font-size:26px;line-height:1.15;color:#FFF8EE;margin-bottom:12px}
+.recado h3 em{color:var(--amber)}
+.recado b{color:var(--amber)}
+.bubs{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
+.bub{max-width:82%;border-radius:18px;padding:12px 16px;font-size:16px;line-height:1.4;box-shadow:0 12px 26px rgba(10,4,0,.35)}
+.bub small{display:block;font-size:12px;font-weight:800;margin-bottom:2px}
+.bub.me{background:#FCE9D2;color:var(--brown);align-self:flex-start}.bub.me small{color:#8A5A3C}
+.bub.ai{background:#fff;color:var(--brown);align-self:flex-end}.bub.ai small{color:var(--terra)}
+.recado ul{list-style:none;margin:6px 0 16px}
+.recado li{padding:6px 0 6px 24px;position:relative}
+.recado li:before{content:"";position:absolute;left:2px;top:13px;width:12px;height:12px;border-radius:3px;background:var(--cobre)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;color:var(--brown);background:var(--amber);border-radius:999px;padding:12px 22px;font-size:16px}
+.recado .depois{font-size:14px;color:#E6D3BC;margin:14px 0 0}
+.faz{background:var(--cream);border-radius:8px;padding:20px 22px;margin-top:44px;box-shadow:0 26px 60px -24px rgba(40,18,8,.45)}
+.faz .kick{color:var(--cobre)}
+.faz ul{list-style:none;margin-top:6px}
+.faz li{display:flex;gap:14px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-weight:600;color:var(--brown)}
+.faz li:first-child{border-top:0}
+.faz li:before{content:"✓";flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-weight:800;font-size:15px;display:grid;place-content:center;margin-top:1px}
+.faz .hand{display:block;text-align:right;color:var(--terra);font-size:24px;margin-top:6px;transform:rotate(-2deg)}
+details{background:var(--cream);border-radius:8px;padding:14px 16px;margin:10px 0;box-shadow:0 10px 24px -18px rgba(40,18,8,.4)}
+summary{cursor:pointer;font-weight:700;color:var(--brown);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--terra);font-size:22px;line-height:1;font-weight:600}
+details[open] summary:after{content:"−"}
+details p{margin:10px 0 0}
+.cta{background:linear-gradient(150deg,#4A2818,#2B1810);color:#FFF8EE;border-radius:8px;padding:24px;margin:44px 0 0;position:relative}
+.cta h2{color:#FFF8EE}.cta h2 em{color:var(--amber)}
+.cta b{color:var(--amber)}
+.cta .cl{display:block;width:130px;margin:0 0 -30px auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+footer{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-weight:600;padding:56px 0 40px}
+footer img{width:32px;height:32px;border-radius:50%}
+
+.grp{padding:44px 0 40px}
+.gs{color:var(--muted);font-weight:600;margin-top:-4px}
+.tools{display:grid;gap:12px;margin-top:18px}
+@media(min-width:640px){.tools{grid-template-columns:1fr 1fr}}
+.tool{display:flex;gap:14px;background:var(--cream);border-radius:10px;padding:16px 18px;box-shadow:0 14px 30px -20px rgba(40,18,8,.45)}
+.tool .num{flex:none;font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:28px;line-height:1;color:var(--cobre);width:38px}
+.tool .nm{font-weight:800;font-size:19px;color:var(--brown);line-height:1.2}
+.tool .cg{font-family:'Playfair Display',serif;font-style:italic;color:var(--terra);font-size:17px;margin:1px 0 6px}
+.tool p{margin:0;font-size:15.5px;line-height:1.5}
+.tool .go{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--terra);text-decoration:none}
+.estudio{position:relative;background:url(azul-blur.webp) center/cover}
+.estudio:before{content:"";position:absolute;inset:0;background:rgba(243,230,214,.8)}
+.estudio>*{position:relative}
+.bastidores{background:radial-gradient(700px 500px at 90% 0,rgba(196,85,47,.35),transparent 60%),linear-gradient(170deg,#3E2114,#1E0F08)}
+.bastidores h2{color:#FFF8EE}.bastidores h2 em{color:var(--amber)}.bastidores .gs{color:#D9C6B0}
+.bastidores .tool{background:rgba(255,248,238,.07);border:1px solid rgba(242,182,107,.28);box-shadow:none}
+.bastidores .tool .nm{color:#FFF8EE}.bastidores .tool .cg{color:var(--amber)}.bastidores .tool p{color:#E6D6C2}.bastidores .tool .go{color:var(--amber)}
+.bastidores .num{color:var(--amber)!important}
+.pblock{margin-top:30px}
+.tip{font-size:15px;color:var(--muted)}
+.comeco{background:var(--cream);border-radius:10px;padding:18px 20px;margin-top:18px;box-shadow:0 14px 30px -20px rgba(40,18,8,.45)}
+.comeco ol{margin:8px 0 0 20px}.comeco li{margin:4px 0}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="kick">presente · @jayaroberta.ai</div>
+<h1>A minha <em style="white-space:nowrap">Equipe de 13</em></h1>
+</div>
+<div class="in">
+<p class="lead">As 13 ferramentas de IA que trabalham comigo, o que cada uma faz e três prompts pra você testar hoje.</p>
+<span class="selo"><span>SETUP</span>Comentou a palavra? Aqui está o mapa!</span>
+<span class="hand">e a diretora sou eu :)</span>
+<div style="height:30px"></div>
+</div></header>
+
+<div class="wrap">
+<div class="roteiro"><div class="kick">como ler este mapa</div>
+<ol><li><i>1</i>O núcleo: quem pensa, organiza e responde</li><li><i>2</i>O estúdio: imagem e vídeo</li><li><i>3</i>Os bastidores: o que segura tudo</li><li><i>4</i>Três prompts pra você testar</li></ol></div>
+<div class="box aten" style="margin-top:22px"><span class="kick">Antes de tudo</span>Você não precisa das 13. Ninguém começa com uma equipe inteira. Eu fui contratando uma por vez, conforme a dor aparecia, e é assim que eu sugiro que você faça também.</div>
+</div>
+
+<nav class="partes" aria-label="Neste mapa"><div class="in">
+<a href="#nucleo"><b>1</b>Núcleo</a><a href="#estudio"><b>2</b>Estúdio</a><a href="#bastidores"><b>3</b>Bastidores</a><a href="#prompts"><b>4</b>Prompts</a><a href="#comece"><b>5</b>Por onde começar</a>
+</div></nav>
+<section class="grp nucleo" id="nucleo"><div class="wrap"><h2>O <em>núcleo</em></h2><p class="gs">quem pensa, organiza e responde</p><div class="tools"><div class="tool"><b class="num">01</b><div><div class="nm">Claude</div><div class="cg">o cérebro</div><p>É onde eu penso e escrevo. Tudo começa por um documento que apresenta o meu negócio, e daí pra frente ele já sabe com quem está falando.</p><a class="go" href="https://claude.ai">abrir Claude ↗</a></div></div><div class="tool"><b class="num">02</b><div><div class="nm">Claude Duet</div><div class="cg">o chefe de gabinete</div><p>Me manda o resumo da manhã, só me chama quando algo precisa de mim e separa cada assunto num canal.</p></div></div><div class="tool"><b class="num">03</b><div><div class="nm">Claude Code</div><div class="cg">a equipe de conteúdo</div><p>Aqui moram as minhas skills: legenda, carrossel, roteiro, auditoria, stories e direct. Eu chamo, ela me entrega o rascunho.</p></div></div><div class="tool"><b class="num">04</b><div><div class="nm">Automação de direct</div><div class="cg">a entrega</div><p>Foi ela que te mandou este mapa. Quem comenta a palavra recebe o presente, sem eu abrir o celular. Eu montei com o Claude Code.</p></div></div></div></div></section>
+<section class="grp estudio" id="estudio"><div class="wrap"><h2>O <em>estúdio de criação</em></h2><p class="gs">cada uma faz uma coisa só, e faz bem</p><div class="tools"><div class="tool"><b class="num">05</b><div><div class="nm">ChatGPT</div><div class="cg">as imagens</div><p>As imagens dos meus posts saem daqui.</p><a class="go" href="https://chatgpt.com">abrir ChatGPT ↗</a></div></div><div class="tool"><b class="num">06</b><div><div class="nm">Gemini</div><div class="cg">os vídeos</div><p>Os vídeos saem daqui.</p><a class="go" href="https://gemini.google.com">abrir Gemini ↗</a></div></div><div class="tool"><b class="num">07</b><div><div class="nm">Google Flow</div><div class="cg">as cenas</div><p>As cenas do vídeo curto, uma por uma.</p></div></div><div class="tool"><b class="num">08</b><div><div class="nm">Higgsfield</div><div class="cg">vídeo e imagem com IA</div><p>Vídeo e imagem com IA, com uma skill que eu mesma fiz pra ele.</p><a class="go" href="https://higgsfield.ai">abrir Higgsfield ↗</a></div></div></div></div></section>
+<section class="grp bastidores" id="bastidores"><div class="wrap"><h2>Os <em>bastidores</em></h2><p class="gs">o que ninguém vê, mas segura tudo</p><div class="tools"><div class="tool"><b class="num">09</b><div><div class="nm">Notion</div><div class="cg">as anotações</div><p>As anotações dos meus Reels e o acompanhamento de clientes.</p><a class="go" href="https://www.notion.com">abrir Notion ↗</a></div></div><div class="tool"><b class="num">10</b><div><div class="nm">Metricool</div><div class="cg">os números</div><p>Os números do Instagram, que viram auditoria do perfil.</p><a class="go" href="https://metricool.com">abrir Metricool ↗</a></div></div><div class="tool"><b class="num">11</b><div><div class="nm">Vercel</div><div class="cg">a vitrine</div><p>Publica as minhas páginas.</p><a class="go" href="https://vercel.com">abrir Vercel ↗</a></div></div><div class="tool"><b class="num">12</b><div><div class="nm">Supabase</div><div class="cg">o cofre</div><p>Guarda os dados do site e do quiz.</p><a class="go" href="https://supabase.com">abrir Supabase ↗</a></div></div><div class="tool"><b class="num">13</b><div><div class="nm">Codex</div><div class="cg">o construtor</div><p>Constrói os meus projetos.</p></div></div></div></div></section>
+
+<main class="wrap">
+<section id="prompts">
+<h2>Três prompts pra <em>testar hoje</em></h2>
+<p>Copia, cola e vê a diferença. Os três funcionam melhor nessa ordem, porque o segundo e o terceiro usam o documento que o primeiro cria.</p>
+<div class="pblock"><span class="etq">PROMPT 1 · CLAUDE</span><h3 class="sub">O documento que te apresenta</h3><div class="prompt"><div class="hd"><span>O documento que te apresenta</span><button type="button">Copiar</button></div><pre>Quero montar o documento que apresenta a mim e ao meu negócio. Ele vai ser a base de tudo o que você fizer por mim daqui pra frente.
+
+Me entreviste antes de escrever. Faça todas as perguntas de uma vez, numeradas, sobre:
+1. quem eu sou e como eu trabalho
+2. o que eu vendo, pra quem e por quanto
+3. quem é o meu cliente ideal e o que dói nele
+4. o que está em andamento agora
+5. o que eu já decidi e não quero rediscutir
+
+Com as minhas respostas, monte o documento em tópicos curtos, com um título por parte. No fim, me mostre o que ainda ficou faltando.</pre></div><p class="tip">Salva o resultado nas instruções de um Projeto no Claude. Tudo o que você fizer ali já parte de você.</p></div><div class="pblock"><span class="etq">PROMPT 2 · CLAUDE DUET</span><h3 class="sub">As suas regras de trabalho</h3><div class="prompt"><div class="hd"><span>As suas regras de trabalho</span><button type="button">Copiar</button></div><pre>Estas são as regras do nosso trabalho:
+1. Você pode rascunhar respostas, mas nada é enviado sem o meu ok.
+2. Toda manhã, me diga as 3 coisas que precisam de mim hoje, em ordem.
+3. Antes de cada compromisso, me lembre quem é a pessoa e o que eu levo.
+4. Só me chame no meio do dia quando algo depender de mim.
+5. Qualquer pagamento ou compra sempre pede a minha aprovação.
+
+Me sugira também os canais que fazem sentido pro meu negócio, um por assunto grande.</pre></div><p class="tip">Manda na primeira conversa, depois de conectar o seu e-mail e a sua agenda.</p></div><div class="pblock"><span class="etq">PROMPT 3 · CLAUDE + CHATGPT + GEMINI</span><h3 class="sub">O pedido de imagem e de vídeo</h3><div class="prompt"><div class="hd"><span>O pedido de imagem e de vídeo</span><button type="button">Copiar</button></div><pre>Vou postar sobre [o tema do post].
+Leia o meu documento base e me entregue dois pedidos prontos pra colar:
+
+1. Um pedido de imagem pro ChatGPT: o que aparece, o enquadramento, a luz, as cores da minha marca e o formato vertical do Instagram. Sem texto escrito na imagem.
+2. Um pedido de vídeo curto pro Gemini: a cena, o movimento da câmera, a duração e o clima.
+
+Escreva cada pedido em um bloco separado, sem explicação no meio.</pre></div><p class="tip">O Claude escreve, e cada pedido vai pra ferramenta certa.</p></div>
+</section>
+
+<section id="comece">
+<h2>Por onde <em>começar</em></h2>
+<div class="comeco"><ol>
+<li><b>Semana 1:</b> o Claude e o documento base. Só isso já muda a qualidade de tudo.</li>
+<li><b>Semana 2:</b> o Duet com as suas regras, pra organizar o dia.</li>
+<li><b>Depois:</b> uma ferramenta do estúdio, a que resolve a sua dor de agora.</li>
+</ol><span class="hand" style="display:block;text-align:right;color:var(--terra);font-size:23px;margin-top:6px">os bastidores vêm quando o negócio pedir</span></div>
+</section>
+
+<section>
+<h2>Dúvidas <em>rápidas</em></h2>
+<details><summary>Preciso pagar as 13?</summary><p>Não. Muitas têm plano gratuito pra você testar, e você não precisa de todas. Confere na página de cada uma antes de assinar qualquer coisa.</p></details>
+<details><summary>Preciso saber programar?</summary><p>Pro núcleo e pro estúdio, não: você conversa em português. Os bastidores são a parte mais técnica, e mesmo ali quem escreve o código é a IA.</p></details>
+<details><summary>E se a IA falar alguma besteira em meu nome?</summary><p>Ela não fala nada sozinha. Na minha equipe a regra é uma só: a IA rascunha e eu aprovo.</p></details>
+</section>
+
+<aside class="recado" id="recado" style="margin-left:0">
+<div class="pad"><div class="hd"><span class="kick">um recado meu</span></div>
+<h3>Montar uma equipe dessas dá trabalho. <em>Eu sei, porque eu montei.</em></h3>
+<div class="bubs"><div class="bub me"><small>no meu direct</small>Você faz isso pra mim?</div><div class="bub ai"><small>eu</small>Agora eu faço!</div></div>
+<p>Eu monto a IA do seu consultório, escritório ou negócio com você, do jeito que você atende: triagem, agenda, retorno ao cliente e conteúdo saindo no seu tom.</p>
+<p>Você não precisa saber de tecnologia. Precisa saber do seu negócio, e isso você já sabe.</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+</div></aside>
+
+<div class="cta">
+<h2>Qual vai ser a <em>sua primeira contratação?</em></h2>
+<p>Me conta no direct do <b>@jayaroberta.ai</b> qual ferramenta você vai testar primeiro. Eu quero saber!</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<img class="cl" src="fenix-asas.webp" alt="Fênix de asas abertas">
+</div>
+
+<footer><img src="logo.webp" alt="">@jayaroberta.ai</footer>
+</main>
+<script>
+document.querySelectorAll('.prompt button').forEach(b=>b.addEventListener('click',async()=>{
+const t=b.closest('.prompt').querySelector('pre').innerText;
+try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+b.textContent='Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1800)}));
+</script>
+</body>
+</html>

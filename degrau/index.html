@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Os 8 degraus pra usar o Claude melhor | JAYA</title>
+<meta name="claude:search" content="Guia em pt-BR com 8 degraus pra tirar mais do Claude sem programar, mais 2 extras: o que fazer, onde clicar e um pedido pronto com botão de copiar em cada degrau. Página vertical para celular, cartões creme. Presente entregue pela palavra DEGRAU no direct do Instagram.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--page:#F3E6D6;--cream:#FBF5EC;--ink:#2B1810;--brown:#3A2014;--text:#4A3426;--muted:#7A5A46;--terra:#C4552F;--cobre:#B86A43;--amber:#F2B66B;--line:#E6D3BC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--page);color:var(--text);font:400 17px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+em{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+b{color:var(--brown);font-weight:700}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.kick{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--terra)}
+h2{font-weight:700;letter-spacing:-.02em;color:var(--ink);font-size:clamp(26px,6.4vw,32px);line-height:1.15;margin:0 0 12px}
+h2 em{color:var(--terra)}
+p{margin:0 0 14px}
+/* hero */
+.hero{position:relative;min-height:min(96vh,860px);display:flex;flex-direction:column;justify-content:space-between;color:#FFF8EE;background:url(capa.webp) center 30%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.86) 0%,rgba(30,14,6,.5) 26%,rgba(30,14,6,.08) 44%,rgba(30,14,6,.72) 60%,rgba(30,14,6,.94) 78%,rgba(30,14,6,.96) 100%)}
+.hero>*{position:relative}
+.hero .in{max-width:720px;margin:0 auto;width:100%;padding:34px 22px 26px}
+.hero .kick{color:var(--amber)}
+.hero h1{font-weight:800;letter-spacing:-.025em;font-size:clamp(38px,10vw,60px);line-height:1.02;margin:12px 0 0;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero h1 em{color:var(--amber);font-weight:500}
+.hero .lead{font-size:18px;font-weight:500;max-width:520px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.selo{display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--brown);border-radius:999px;padding:6px 16px 6px 6px;font-weight:700;font-size:15px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.selo span{background:var(--terra);color:#FFF8EE;font-size:12px;letter-spacing:.12em;padding:5px 11px;border-radius:999px;font-weight:800}
+.hero .hand{display:block;color:var(--amber);font-size:26px;margin-top:12px;transform:rotate(-2deg)}
+/* roteiro card */
+.roteiro{background:var(--cream);border-radius:8px;padding:20px 22px;margin:-34px 0 0;position:relative;box-shadow:0 26px 60px -20px rgba(40,18,8,.45)}
+.roteiro ol{list-style:none;margin-top:10px}
+.roteiro li{display:flex;gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;color:var(--brown)}
+.roteiro li:first-child{border-top:0}
+.roteiro li i{flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-style:normal;font-size:14px;font-weight:800;display:grid;place-content:center}
+nav.partes{position:sticky;top:0;z-index:5;background:rgba(243,230,214,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:28px}
+nav.partes .in{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:720px;margin:0 auto;scrollbar-width:none}
+nav.partes .in::-webkit-scrollbar{display:none}
+nav.partes a{flex:none;text-decoration:none;color:var(--brown);font-size:14px;font-weight:700;padding:7px 13px;border-radius:999px;background:var(--cream);box-shadow:0 4px 12px -6px rgba(40,18,8,.35)}
+nav.partes a b{color:var(--terra);margin-right:5px}
+section{padding-top:40px}
+/* linha do tempo */
+.tl{position:relative;padding-left:30px}
+.tl:before{content:"";position:absolute;left:8px;top:52px;bottom:30px;width:2px;background:linear-gradient(var(--cobre),rgba(184,106,67,.25))}
+.tl section{position:relative}
+.tl section:before{content:"";position:absolute;left:-30px;top:44px;width:18px;height:18px;border-radius:50%;background:var(--cobre);border:3px solid var(--page);box-shadow:0 0 0 2px var(--cobre)}
+.etq{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--cobre);margin-bottom:6px}
+.tl .hand{color:var(--terra);font-size:23px;margin-left:12px;display:inline-block;transform:rotate(-3deg)}
+.prompt{background:var(--brown);border-radius:8px;margin:18px 0;overflow:hidden;box-shadow:0 20px 40px -22px rgba(40,18,8,.6)}
+.prompt .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid rgba(251,245,236,.14)}
+.prompt .hd span{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.prompt button{flex:none;font:700 14px Figtree,sans-serif;color:var(--brown);background:var(--amber);border:0;border-radius:999px;padding:7px 16px;cursor:pointer}
+.prompt button.ok{background:#9ED3A4}
+.prompt pre{white-space:pre-wrap;word-wrap:break-word;font:500 14px/1.6 'IBM Plex Mono',monospace;color:#FBF5EC;padding:14px 16px 18px}
+.box{background:var(--cream);border-radius:8px;padding:14px 16px;margin:16px 0;font-size:16px;box-shadow:0 14px 30px -20px rgba(40,18,8,.4)}
+.box .kick{display:block;margin-bottom:4px}
+.sub{font-weight:700;letter-spacing:-.01em;color:var(--ink);font-size:21px;line-height:1.2;margin:26px 0 10px}
+.dica .kick{color:var(--cobre)}
+.aten{border-left:4px solid var(--terra)}
+/* recado sobre a foto */
+.recado{position:relative;margin:44px 0 4px -30px;border-radius:8px;overflow:hidden;color:#FFF8EE;background:url(minnie.webp) center 30%/cover}
+.recado:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.5) 0%,rgba(30,14,6,.82) 35%,rgba(30,14,6,.9) 100%)}
+.recado .pad{position:relative;padding:24px 22px}
+.recado .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.recado .hd .kick{color:var(--amber)}
+.recado .hd a{color:var(--amber);font-size:14px;font-weight:600}
+.recado h3{font-weight:800;letter-spacing:-.02em;font-size:26px;line-height:1.15;color:#FFF8EE;margin-bottom:12px}
+.recado h3 em{color:var(--amber)}
+.recado b{color:var(--amber)}
+.bubs{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
+.bub{max-width:82%;border-radius:18px;padding:12px 16px;font-size:16px;line-height:1.4;box-shadow:0 12px 26px rgba(10,4,0,.35)}
+.bub small{display:block;font-size:12px;font-weight:800;margin-bottom:2px}
+.bub.me{background:#FCE9D2;color:var(--brown);align-self:flex-start}.bub.me small{color:#8A5A3C}
+.bub.ai{background:#fff;color:var(--brown);align-self:flex-end}.bub.ai small{color:var(--terra)}
+.recado ul{list-style:none;margin:6px 0 16px}
+.recado li{padding:6px 0 6px 24px;position:relative}
+.recado li:before{content:"";position:absolute;left:2px;top:13px;width:12px;height:12px;border-radius:3px;background:var(--cobre)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;color:var(--brown);background:var(--amber);border-radius:999px;padding:12px 22px;font-size:16px}
+.recado .depois{font-size:14px;color:#E6D3BC;margin:14px 0 0}
+.faz{background:var(--cream);border-radius:8px;padding:20px 22px;margin-top:44px;box-shadow:0 26px 60px -24px rgba(40,18,8,.45)}
+.faz .kick{color:var(--cobre)}
+.faz ul{list-style:none;margin-top:6px}
+.faz li{display:flex;gap:14px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-weight:600;color:var(--brown)}
+.faz li:first-child{border-top:0}
+.faz li:before{content:"✓";flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-weight:800;font-size:15px;display:grid;place-content:center;margin-top:1px}
+.faz .hand{display:block;text-align:right;color:var(--terra);font-size:24px;margin-top:6px;transform:rotate(-2deg)}
+details{background:var(--cream);border-radius:8px;padding:14px 16px;margin:10px 0;box-shadow:0 10px 24px -18px rgba(40,18,8,.4)}
+summary{cursor:pointer;font-weight:700;color:var(--brown);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--terra);font-size:22px;line-height:1;font-weight:600}
+details[open] summary:after{content:"−"}
+details p{margin:10px 0 0}
+.cta{background:linear-gradient(150deg,#4A2818,#2B1810);color:#FFF8EE;border-radius:8px;padding:24px;margin:44px 0 0;position:relative}
+.cta h2{color:#FFF8EE}.cta h2 em{color:var(--amber)}
+.cta b{color:var(--amber)}
+.cta .cl{display:block;width:130px;margin:0 0 -30px auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+footer{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-weight:600;padding:56px 0 40px}
+footer img{width:32px;height:32px;border-radius:50%}
+</style><style>.it{display:flex;gap:12px;align-items:center;margin:4px 0 10px}.it .ic{width:46px;height:46px;border-radius:10px;background:#fff;display:grid;place-content:center;box-shadow:0 0 0 1px var(--line)}.tg{font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:4px 10px;background:#F6E2CF;color:var(--terra)}.tg.v{background:#E3EEDC;color:#3E6B3A}.tg.p{background:var(--brown);color:var(--amber)}ol.passos{margin:4px 0 14px 22px}ol.passos li{margin:4px 0}.pula{list-style:none}.pula li{padding:10px 0;border-top:1px solid var(--line)}.pula li:first-child{border-top:0}.credito{font-size:14px;color:var(--muted);margin-top:30px}.credito a{color:var(--terra)}</style><style>.deg{display:flex;align-items:flex-end;gap:4px;height:46px;margin:14px 0 4px}.deg i{flex:1;border-radius:5px 5px 2px 2px;background:#E9D6BD}.deg i.on{background:var(--terra)}.antes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.antes div{background:var(--cream);border-radius:8px;padding:12px 14px;font-size:15px;box-shadow:0 10px 24px -18px rgba(40,18,8,.4)}.antes b{display:block;margin-bottom:2px}.pula{list-style:none}.credito{font-size:14px;color:var(--muted);margin-top:30px}.tg{font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:4px 10px;background:#F6E2CF;color:var(--terra);margin-left:8px}.tg.v{background:#E3EEDC;color:#3E6B3A}.tg.p{background:var(--brown);color:var(--amber)}ol.passos{margin:4px 0 14px 22px}ol.passos li{margin:4px 0}.ruim{background:#EADBC6;color:#8C735E;border-radius:8px;padding:10px 14px;margin:12px 0 0;font-size:15px}.ruim s{text-decoration-color:rgba(196,85,47,.7)}.ruim small{display:block;font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#9A7B63}</style></head>
+<body>
+<header class="hero"><div class="in">
+<div class="kick">presente · @jayaroberta.ai</div>
+<h1>Os 8 degraus pra usar o Claude <em>melhor</em></h1>
+</div>
+<div class="in">
+<p class="lead">Quem tira mais do Claude não decora prompt mágico. Conta o contexto, guarda o que se repete e confere a resposta. Aqui está cada degrau com onde clicar e um pedido pronto pra copiar, e mais 2 extras.</p>
+<span class="selo"><span>DEGRAU</span>Comentou a palavra? É este guia!</span>
+<span class="hand">um degrau por dia, combinado?</span>
+<div style="height:30px"></div>
+</div></header>
+<div class="wrap">
+<div class="roteiro"><div class="kick">os 8 degraus</div><ol><li><i>1</i>Conte o contexto</li><li><i>2</i>Ensine o seu negócio uma vez</li><li><i>3</i>Um especialista por função</li><li><i>4</i>Ensine uma vez, use sempre</li><li><i>5</i>Ligue no seu trabalho</li><li><i>6</i>Peça pronto, não explicado</li><li><i>7</i>Mande derrubar a sua ideia</li><li><i>8</i>Peça a prova</li><li><i>+</i>2 extras: rodar sozinho e central</li></ol></div></div>
+<nav class="partes" aria-label="Neste guia"><div class="in"><a href="#d1"><b>1</b>Contexto</a><a href="#d2"><b>2</b>Negócio</a><a href="#d3"><b>3</b>Especialistas</a><a href="#d4"><b>4</b>Skill</a><a href="#d5"><b>5</b>Conectores</a><a href="#d6"><b>6</b>Pronto</a><a href="#d7"><b>7</b>Derrubar</a><a href="#d8"><b>8</b>Prova</a><a href="#x1"><b>+</b>Extras</a></div></nav>
+<main class="wrap">
+<section>
+<h2>Antes de <em>começar</em></h2>
+<p>Os 8 degraus funcionam no plano grátis do Claude, que tem limite de uso menor e até 5 Projetos. Só o extra 1 pede plano pago. Troque sempre o que está entre [colchetes] pelo seu caso.</p>
+<div class="antes"><div><b>Um degrau por dia</b>Comece pelo 1 e pelo 2. Os outros ficam melhores quando o Claude já conhece o seu negócio.</div><div><b>Rascunho, não envio</b>E-mail, pagamento e publicação passam por você.</div><div><b>Cuidado com dado de cliente</b>Não cole senha, documento, cartão nem prontuário.</div><div><b>Skill de fora, só de confiança</b>Antes de instalar uma pronta, leia o que ela manda fazer.</div></div>
+<div class="box dica"><span class="kick">Dica</span>Os nomes dos menus mudam de vez em quando. Eu conferi na central de ajuda do Claude em dezembro de 2026. Se algo estiver diferente na sua tela, procure pelo mesmo nome na barra lateral ou em Configurações.</div>
+</section>
+<div class="tl">
+<section id="d1"><span class="etq">DEGRAU 1 DE 8</span><span class=hand>comece por aqui!</span><div class="deg"><i class="on" style="height:14px"></i><i class="" style="height:18px"></i><i class="" style="height:22px"></i><i class="" style="height:26px"></i><i class="" style="height:30px"></i><i class="" style="height:34px"></i><i class="" style="height:38px"></i><i class="" style="height:42px"></i></div><h2>Conte o <em>contexto</em></h2><p>O Claude é muito capaz, mas não conhece o seu negócio. A própria Anthropic compara ele a alguém novo na equipe: quanto mais você conta, melhor ele trabalha. Pedido curto vira resposta genérica.</p><div class="ruim"><small>assim não</small><s>Faz um plano de marketing pra mim.</s></div><div class="prompt"><div class="hd"><span>Pedido com contexto</span><button type="button">Copiar</button></div><pre>Preciso de: [ex.: um plano de conteúdo pra 30 dias]
+
+O que eu vendo: [o que é e quanto custa]
+Pra quem: [quem compra e por que compra]
+Minha meta: [ex.: 10 clientes novos até março]
+Quanto tempo e dinheiro eu tenho: [ex.: 4 horas por semana, R$ 300]
+O que eu não faço: [ex.: não apareço em vídeo]
+
+Antes de começar, me faça até 5 perguntas sobre o que estiver faltando. Espere as minhas respostas.</pre></div><div class="box dica"><span class="kick">Dica</span>A última linha é a mais importante. Quando ele pergunta antes, você descobre o que esqueceu de contar.</div></section>
+<section id="d2"><span class="etq">DEGRAU 2 DE 8</span><div class="deg"><i class="on" style="height:14px"></i><i class="on" style="height:18px"></i><i class="" style="height:22px"></i><i class="" style="height:26px"></i><i class="" style="height:30px"></i><i class="" style="height:34px"></i><i class="" style="height:38px"></i><i class="" style="height:42px"></i></div><h2>Ensine o seu negócio <em>uma vez</em></h2><p>Cansou de explicar quem você é em toda conversa nova? Crie um <b>Projeto</b>. Tudo o que você guarda nele vale pra todas as conversas daquele Projeto.</p><h3 class="sub">Onde clicar</h3><ol class="passos"><li>Na barra lateral, abra <b>Projetos</b> (ou entre em claude.ai/projects).</li><li>Toque em <b>Novo projeto</b> e dê um nome.</li><li>Em <b>instruções do projeto</b>, cole o texto abaixo preenchido.</li><li>No <b>+</b> da área de conhecimento, envie: tabela de preços, as perguntas que os clientes mais fazem e 3 trabalhos seus que você amou.</li></ol><div class="prompt"><div class="hd"><span>Instruções do projeto</span><button type="button">Copiar</button></div><pre>Você me ajuda no dia a dia do meu negócio.
+
+Quem eu sou: [uma frase]
+O que eu vendo: [produtos e preços]
+Pra quem: [o meu cliente ideal]
+Meu jeito de falar: [ex.: simples, direto, acolhedor, sem palavra difícil]
+O que nunca fazer: [ex.: prometer resultado, dar desconto]
+
+Use os arquivos deste projeto antes de responder. Se a informação não estiver neles, me avise em vez de inventar.</pre></div><div class="box dica"><span class="kick">No plano grátis</span>Dá pra ter até 5 Projetos. Uma conversa não enxerga a outra: o que precisa valer pra todas fica nas instruções ou nos arquivos.</div></section>
+<section id="d3"><span class="etq">DEGRAU 3 DE 8</span><div class="deg"><i class="on" style="height:14px"></i><i class="on" style="height:18px"></i><i class="on" style="height:22px"></i><i class="" style="height:26px"></i><i class="" style="height:30px"></i><i class="" style="height:34px"></i><i class="" style="height:38px"></i><i class="" style="height:42px"></i></div><h2>Um especialista <em>por função</em></h2><p>Um chat só pra tudo vira bagunça. Comece com 3 Projetos, cada um com uma função só: <b>pesquisa</b>, <b>texto</b> e <b>vendas</b>. Cada um recebe as instruções abaixo e os arquivos daquela função. Quem passa o trabalho de um pro outro é você.</p><div class="prompt"><div class="hd"><span>Instruções de cada especialista</span><button type="button">Copiar</button></div><pre>Você é o especialista em [pesquisa / texto / vendas] do meu negócio.
+
+Sua única função: [ex.: escrever os meus posts e e-mails]
+O que você recebe: [ex.: a pesquisa pronta]
+O que você entrega: [ex.: 3 opções de texto curto]
+Como é um trabalho bom: [cole um exemplo real seu]
+
+Se eu pedir algo fora da sua função, me avise e diga qual especialista deveria fazer.</pre></div><div class="box dica"><span class="kick">Dica</span>No plano grátis são 5 Projetos. Com o do degrau 2 e esses 3, ainda sobra um.</div></section>
+<section id="d4"><span class="etq">DEGRAU 4 DE 8</span><span class=hand>a minha preferida</span><div class="deg"><i class="on" style="height:14px"></i><i class="on" style="height:18px"></i><i class="on" style="height:22px"></i><i class="on" style="height:26px"></i><i class="" style="height:30px"></i><i class="" style="height:34px"></i><i class="" style="height:38px"></i><i class="" style="height:42px"></i></div><h2>Ensine uma vez, <em>use sempre</em></h2><p>Faça a tarefa uma vez com o Claude até ficar do jeito que você gosta. Aí, na mesma conversa, peça pra ele transformar aquilo numa <b>skill</b>: uma receita que ele segue igual sempre que você pedir. Aqui em casa, legenda, roteiro e revisão já viraram skill.</p><div class="ruim"><small>assim não</small><s>Colar o mesmo prompt gigante toda semana.</s></div><div class="prompt"><div class="hd"><span>Cole no fim da conversa</span><button type="button">Copiar</button></div><pre>Transforme o que acabamos de fazer numa skill.
+
+Ela precisa ter:
+1. Um nome curto e uma descrição de quando usar, com até 200 caracteres.
+2. O passo a passo, na ordem.
+3. O resultado que eu aprovei, como exemplo.
+4. Uma lista do que conferir antes de me entregar.
+
+Me entregue um arquivo .zip com a pasta da skill e o SKILL.md dentro dela.</pre></div><h3 class="sub">Onde guardar a skill</h3><ol class="passos"><li>Em <b>Configurações › Capacidades</b>, ligue <b>criar e editar arquivos</b>.</li><li>Na barra lateral, abra <b>Plugins</b>, toque em <b>Adicionar</b> e em <b>Enviar plugin</b>, e escolha o .zip.</li><li>Se a sua barra ainda mostra <b>Personalizar</b>, vá em <b>Personalizar › Skills › +</b> e envie por lá.</li></ol><div class="box dica"><span class="kick">Funciona no grátis?</span>Sim. Skills funcionam em todos os planos, desde que a criação de arquivos esteja ligada.</div></section>
+<aside class="recado" id="recado">
+<div class="pad"><div class="hd"><span class="kick">pausa rápida · um recado meu</span><a href="#d5">pular ↓</a></div>
+<h3>Subir os degraus sozinha leva tempo. <em>E tempo é o que mais falta pra quem atende.</em></h3>
+<p>Contexto, Projeto, especialistas, skills: quando isso está montado, o Claude trabalha do seu jeito sem você explicar tudo de novo. E toda vez que eu mostro o meu funcionando, chega uma mensagem assim:</p>
+<div class="bubs"><div class="bub me"><small>no meu direct</small>Você monta isso pra mim?</div><div class="bub ai"><small>eu</small>Monto!</div></div>
+<p>Eu monto a IA do seu consultório, escritório ou negócio com você, do jeito que você atende:</p>
+<ul><li>o seu Projeto com o seu tom, preços e materiais</li><li>as tarefas que se repetem virando skill</li><li>agenda e e-mail organizados sem você caçar nada</li></ul>
+<p>Você não precisa saber de tecnologia. Precisa saber do seu negócio, e isso você já sabe.</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<p class="depois">Prefere subir por conta própria? Tudo bem! Os degraus 5 a 8 estão aqui embaixo.</p>
+</div></aside>
+<section id="d5"><span class="etq">DEGRAU 5 DE 8</span><div class="deg"><i class="on" style="height:14px"></i><i class="on" style="height:18px"></i><i class="on" style="height:22px"></i><i class="on" style="height:26px"></i><i class="on" style="height:30px"></i><i class="" style="height:34px"></i><i class="" style="height:38px"></i><i class="" style="height:42px"></i></div><h2>Ligue o Claude <em>no seu trabalho</em></h2><p>Em vez de copiar e colar e-mail no chat, conecte o Claude aos apps que você já usa: Gmail, Google Agenda, Notion. Ele só enxerga o que a sua conta já enxerga.</p><h3 class="sub">Onde clicar</h3><ol class="passos"><li>No chat, toque no <b>+</b>.</li><li>Entre em <b>Conectores</b> e ligue o que você usa.</li><li>Se o app não aparecer, adicione em <b>Gerenciar conectores</b> e entre com a sua conta.</li></ol><div class="prompt"><div class="hd"><span>Comece por um pedido que só lê</span><button type="button">Copiar</button></div><pre>Olhe a minha agenda de amanhã e os e-mails dos últimos 3 dias.
+
+Pra cada compromisso, me diga:
+1. Com quem é e sobre o quê.
+2. O que ficou combinado por e-mail.
+3. O que eu preciso levar pronto.
+
+Só leia. Não responda, não mude e não apague nada. Se não achar a informação, escreva "não achei".</pre></div><div class="box aten"><span class="kick">Cuidado</span>Atende cliente? Não peça pra ele abrir ficha, prontuário ou documento com dado sensível. E ligue só os conectores que for usar.</div></section>
+<section id="d6"><span class="etq">DEGRAU 6 DE 8</span><div class="deg"><i class="on" style="height:14px"></i><i class="on" style="height:18px"></i><i class="on" style="height:22px"></i><i class="on" style="height:26px"></i><i class="on" style="height:30px"></i><i class="on" style="height:34px"></i><i class="" style="height:38px"></i><i class="" style="height:42px"></i></div><h2>Peça pronto, <em>não explicado</em></h2><p>Quando você pergunta "como eu faço", ele explica. Quando você pede pronto, ele monta. No Claude isso se chama <b>artefato</b>: uma calculadora, um painel ou uma página que abre do lado da conversa e você já usa.</p><div class="ruim"><small>assim não</small><s>Como eu calculo o preço da minha sessão?</s></div><div class="prompt"><div class="hd"><span>Peça o artefato</span><button type="button">Copiar</button></div><pre>Crie um artefato: uma calculadora de preço da minha [sessão / consulta / serviço].
+
+Campos: custo do material, horas de trabalho, quanto vale a minha hora, taxa do cartão e margem de lucro.
+Resultado: preço final e quanto sobra por venda, atualizando na hora.
+
+Deixe simples, em português, em reais e fácil de usar no celular. Mostre a conta embaixo.</pre></div><div class="box dica"><span class="kick">Dica</span>Teste com um caso que você já sabe a resposta. Se a conta bater, pode confiar nas outras. Se não abrir do lado, ligue a criação de arquivos em Configurações › Capacidades.</div></section>
+<section id="d7"><span class="etq">DEGRAU 7 DE 8</span><div class="deg"><i class="on" style="height:14px"></i><i class="on" style="height:18px"></i><i class="on" style="height:22px"></i><i class="on" style="height:26px"></i><i class="on" style="height:30px"></i><i class="on" style="height:34px"></i><i class="on" style="height:38px"></i><i class="" style="height:42px"></i></div><h2>Mande derrubar <em>a sua ideia</em></h2><p>Se você pergunta "gostou?", é fácil ganhar um elogio. Antes de gastar tempo e dinheiro numa ideia, peça o contrário: que ele procure o furo.</p><div class="ruim"><small>assim não</small><s>Gostou da minha ideia?</s></div><div class="prompt"><div class="hd"><span>O investidor desconfiado</span><button type="button">Copiar</button></div><pre>Minha ideia: [explique em 3 linhas]
+
+Aja como um investidor desconfiado.
+1. Quais são os 10 motivos mais prováveis pra isso dar errado? Comece pelo mais provável.
+2. Quais deles são fato e quais são palpite seu?
+3. O que te faria mudar de ideia?
+4. Qual teste barato eu faço esta semana pra descobrir?
+
+Não suavize e não elogie.</pre></div></section>
+<section id="d8"><span class="etq">DEGRAU 8 DE 8</span><div class="deg"><i class="on" style="height:14px"></i><i class="on" style="height:18px"></i><i class="on" style="height:22px"></i><i class="on" style="height:26px"></i><i class="on" style="height:30px"></i><i class="on" style="height:34px"></i><i class="on" style="height:38px"></i><i class="on" style="height:42px"></i></div><h2>Peça <em>a prova</em></h2><p>Resposta confiante também erra. A própria Anthropic recomenda deixar o Claude dizer "não sei" e pedir a fonte do que ele afirma. Isso diminui o erro, mas não zera. Abra a fonte do que for importante.</p><div class="ruim"><small>assim não</small><s>Aceitar a primeira resposta só porque ela veio confiante.</s></div><div class="prompt"><div class="hd"><span>Cole depois da resposta</span><button type="button">Copiar</button></div><pre>Revise a sua última resposta:
+1. Separe o que é fato do que é suposição.
+2. Pra cada fato, mostre a fonte e o trecho. Sem fonte, retire.
+3. Mostre as contas, passo a passo.
+4. Diga o que faltou e o quanto você confia em cada parte (alto, médio ou baixo).
+
+Se não souber, escreva "não sei".</pre></div></section>
+<section id="x1"><span class="etq">EXTRA 1</span><h2>Ponha pra rodar <em>sozinho</em></h2><p><span class="tg p" style="margin-left:0">planos pagos</span></p><p>Com uma tarefa pronta e testada, dá pra marcar dia e hora pra ela rodar sem você pedir: as <b>tarefas agendadas</b>. Procure por elas na barra lateral do Claude.</p><div class="prompt"><div class="hd"><span>Pedido da tarefa</span><button type="button">Copiar</button></div><pre>Toda segunda, às 8h:
+1. Leia a minha agenda da semana e os e-mails sem resposta.
+2. Liste as 3 coisas mais importantes e o que está atrasado.
+3. Escreva um rascunho de resposta pra cada e-mail urgente.
+
+Não envie nada. Termine com as decisões que só eu posso tomar.</pre></div></section>
+<section id="x2"><span class="etq">EXTRA 2</span><h2>Junte tudo <em>numa central</em></h2><p>Projeto guarda o que o Claude precisa saber. Skill guarda como fazer. Conector traz a informação do dia. E você aprova o que importa. Este pedido desenha a sua:</p><div class="prompt"><div class="hd"><span>Cole no Claude</span><button type="button">Copiar</button></div><pre>Quero organizar o meu trabalho no Claude.
+
+O que eu faço toda semana: [liste de 5 a 10 tarefas]
+Ferramentas que eu uso: [ex.: Gmail, Agenda, Notion]
+Meu plano do Claude: [grátis ou pago]
+
+Monte uma tabela com: tarefa, em qual Projeto fica, se vale virar skill, qual conector usa e o que precisa da minha aprovação.
+No fim, diga por qual tarefa eu começo e por quê. Uma só.</pre></div></section>
+</div>
+<section>
+<h2>Dúvidas <em>rápidas</em></h2>
+<details><summary>Preciso pagar pra usar?</summary><p>Não pros 8 degraus. Projetos, skills, conectores e artefatos funcionam no plano grátis, com limite de uso menor. Só as tarefas agendadas do extra 1 pedem plano pago.</p></details>
+<details><summary>Não sou de tecnologia. Vou conseguir?</summary><p>Vai. Nenhum degrau pede programação. É escrever do jeito que você já fala, só que contando mais. Se travar em algum, me chama no direct e me conta qual.</p></details>
+<details><summary>Não tenho tempo pra 8 degraus.</summary><p>Então suba um por dia. O 1 leva o tempo de escrever um pedido. O 2 você monta uma vez e usa pra sempre. Depois disso, você para de se explicar do zero.</p></details>
+<details><summary>Ele vai mexer no meu e-mail sozinho?</summary><p>Não se você pedir só leitura, como no degrau 5. E antes de enviar qualquer coisa, ele te pede aprovação. Mantenha isso e peça sempre rascunho primeiro.</p></details>
+<details><summary>Posso usar com dado de paciente ou cliente?</summary><p>Evite. Use o Claude pro seu material de trabalho, conteúdo e organização. Ficha, prontuário e documento com dado sensível ficam fora do chat.</p></details>
+</section>
+<div class="cta">
+<h2>Quer subir os degraus <em>com alguém do lado?</em></h2>
+<p>Me chama no direct do <b>@jayaroberta.ai</b> e me conta em qual degrau você está hoje. Eu te digo como eu faria o próximo.</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<img class="cl" src="fenix-asas.webp" alt="Fênix de asas abertas">
+</div>
+<p class="credito">Inspirado no carrossel do João Lucato (@joaolucato) e no guia da Avora AI. Aqui eu reescrevi os pedidos em português do jeito que eu uso e conferi os caminhos na central de ajuda do Claude.</p>
+<footer><img src="logo.webp" alt="">@jayaroberta.ai</footer>
+</main>
+<script>
+document.querySelectorAll('.prompt button').forEach(b=>b.addEventListener('click',async()=>{
+const t=b.closest('.prompt').querySelector('pre').innerText;
+try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+b.textContent='Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1800)}));
+</script>
+</body>
+</html>

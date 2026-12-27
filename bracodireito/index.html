@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O seu Braço Direito virando app | JAYA</title>
+<meta name="claude:search" content="Guia em pt-BR para montar o painel Braço Direito com o Claude e instalar como app no computador: pedido pronto, ajustes e passo a passo.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--page:#F3E6D6;--cream:#FBF5EC;--ink:#2B1810;--brown:#3A2014;--text:#4A3426;--muted:#7A5A46;--terra:#C4552F;--cobre:#B86A43;--amber:#F2B66B;--line:#E6D3BC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--page);color:var(--text);font:400 17px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+em{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+b{color:var(--brown);font-weight:700}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.kick{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--terra)}
+h2{font-weight:700;letter-spacing:-.02em;color:var(--ink);font-size:clamp(26px,6.4vw,32px);line-height:1.15;margin:0 0 12px}
+h2 em{color:var(--terra)}
+p{margin:0 0 14px}
+/* hero */
+.hero{position:relative;min-height:min(96vh,860px);display:flex;flex-direction:column;justify-content:space-between;color:#FFF8EE;background:url(capa.webp) center 18%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.86) 0%,rgba(30,14,6,.5) 26%,rgba(30,14,6,.08) 44%,rgba(30,14,6,.72) 60%,rgba(30,14,6,.94) 78%,rgba(30,14,6,.96) 100%)}
+.hero>*{position:relative}
+.hero .in{max-width:720px;margin:0 auto;width:100%;padding:34px 22px 26px}
+.hero .kick{color:var(--amber)}
+.hero h1{font-weight:800;letter-spacing:-.025em;font-size:clamp(38px,10vw,60px);line-height:1.02;margin:12px 0 0;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero h1 em{color:var(--amber);font-weight:500}
+.hero .lead{font-size:18px;font-weight:500;max-width:520px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.selo{display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--brown);border-radius:999px;padding:6px 16px 6px 6px;font-weight:700;font-size:15px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.selo span{background:var(--terra);color:#FFF8EE;font-size:12px;letter-spacing:.12em;padding:5px 11px;border-radius:999px;font-weight:800}
+.hero .hand{display:block;color:var(--amber);font-size:26px;margin-top:12px;transform:rotate(-2deg)}
+/* roteiro card */
+.roteiro{background:var(--cream);border-radius:8px;padding:20px 22px;margin:-34px 0 0;position:relative;box-shadow:0 26px 60px -20px rgba(40,18,8,.45)}
+.roteiro ol{list-style:none;margin-top:10px}
+.roteiro li{display:flex;gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;color:var(--brown)}
+.roteiro li:first-child{border-top:0}
+.roteiro li i{flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-style:normal;font-size:14px;font-weight:800;display:grid;place-content:center}
+nav.partes{position:sticky;top:0;z-index:5;background:rgba(243,230,214,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:28px}
+nav.partes .in{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:720px;margin:0 auto;scrollbar-width:none}
+nav.partes .in::-webkit-scrollbar{display:none}
+nav.partes a{flex:none;text-decoration:none;color:var(--brown);font-size:14px;font-weight:700;padding:7px 13px;border-radius:999px;background:var(--cream);box-shadow:0 4px 12px -6px rgba(40,18,8,.35)}
+nav.partes a b{color:var(--terra);margin-right:5px}
+section{padding-top:40px}
+/* linha do tempo */
+.tl{position:relative;padding-left:30px}
+.tl:before{content:"";position:absolute;left:8px;top:52px;bottom:30px;width:2px;background:linear-gradient(var(--cobre),rgba(184,106,67,.25))}
+.tl section{position:relative}
+.tl section:before{content:"";position:absolute;left:-30px;top:44px;width:18px;height:18px;border-radius:50%;background:var(--cobre);border:3px solid var(--page);box-shadow:0 0 0 2px var(--cobre)}
+.etq{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--cobre);margin-bottom:6px}
+.tl .hand{color:var(--terra);font-size:23px;margin-left:12px;display:inline-block;transform:rotate(-3deg)}
+.prompt{background:var(--brown);border-radius:8px;margin:18px 0;overflow:hidden;box-shadow:0 20px 40px -22px rgba(40,18,8,.6)}
+.prompt .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid rgba(251,245,236,.14)}
+.prompt .hd span{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.prompt button{flex:none;font:700 14px Figtree,sans-serif;color:var(--brown);background:var(--amber);border:0;border-radius:999px;padding:7px 16px;cursor:pointer}
+.prompt button.ok{background:#9ED3A4}
+.prompt pre{white-space:pre-wrap;word-wrap:break-word;font:500 14px/1.6 'IBM Plex Mono',monospace;color:#FBF5EC;padding:14px 16px 18px}
+.box{background:var(--cream);border-radius:8px;padding:14px 16px;margin:16px 0;font-size:16px;box-shadow:0 14px 30px -20px rgba(40,18,8,.4)}
+.box .kick{display:block;margin-bottom:4px}
+.sub{font-weight:700;letter-spacing:-.01em;color:var(--ink);font-size:21px;line-height:1.2;margin:26px 0 10px}
+.dica .kick{color:var(--cobre)}
+.aten{border-left:4px solid var(--terra)}
+/* recado sobre a foto */
+.recado{position:relative;margin:44px 0 4px -30px;border-radius:8px;overflow:hidden;color:#FFF8EE;background:url(minnie.webp) center 30%/cover}
+.recado:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.5) 0%,rgba(30,14,6,.82) 35%,rgba(30,14,6,.9) 100%)}
+.recado .pad{position:relative;padding:24px 22px}
+.recado .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.recado .hd .kick{color:var(--amber)}
+.recado .hd a{color:var(--amber);font-size:14px;font-weight:600}
+.recado h3{font-weight:800;letter-spacing:-.02em;font-size:26px;line-height:1.15;color:#FFF8EE;margin-bottom:12px}
+.recado h3 em{color:var(--amber)}
+.recado b{color:var(--amber)}
+.bubs{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
+.bub{max-width:82%;border-radius:18px;padding:12px 16px;font-size:16px;line-height:1.4;box-shadow:0 12px 26px rgba(10,4,0,.35)}
+.bub small{display:block;font-size:12px;font-weight:800;margin-bottom:2px}
+.bub.me{background:#FCE9D2;color:var(--brown);align-self:flex-start}.bub.me small{color:#8A5A3C}
+.bub.ai{background:#fff;color:var(--brown);align-self:flex-end}.bub.ai small{color:var(--terra)}
+.recado ul{list-style:none;margin:6px 0 16px}
+.recado li{padding:6px 0 6px 24px;position:relative}
+.recado li:before{content:"";position:absolute;left:2px;top:13px;width:12px;height:12px;border-radius:3px;background:var(--cobre)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;color:var(--brown);background:var(--amber);border-radius:999px;padding:12px 22px;font-size:16px}
+.recado .depois{font-size:14px;color:#E6D3BC;margin:14px 0 0}
+.faz{background:var(--cream);border-radius:8px;padding:20px 22px;margin-top:44px;box-shadow:0 26px 60px -24px rgba(40,18,8,.45)}
+.faz .kick{color:var(--cobre)}
+.faz ul{list-style:none;margin-top:6px}
+.faz li{display:flex;gap:14px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-weight:600;color:var(--brown)}
+.faz li:first-child{border-top:0}
+.faz li:before{content:"✓";flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-weight:800;font-size:15px;display:grid;place-content:center;margin-top:1px}
+.faz .hand{display:block;text-align:right;color:var(--terra);font-size:24px;margin-top:6px;transform:rotate(-2deg)}
+details{background:var(--cream);border-radius:8px;padding:14px 16px;margin:10px 0;box-shadow:0 10px 24px -18px rgba(40,18,8,.4)}
+summary{cursor:pointer;font-weight:700;color:var(--brown);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--terra);font-size:22px;line-height:1;font-weight:600}
+details[open] summary:after{content:"−"}
+details p{margin:10px 0 0}
+.cta{background:linear-gradient(150deg,#4A2818,#2B1810);color:#FFF8EE;border-radius:8px;padding:24px;margin:44px 0 0;position:relative}
+.cta h2{color:#FFF8EE}.cta h2 em{color:var(--amber)}
+.cta b{color:var(--amber)}
+.cta .cl{display:block;width:130px;margin:0 0 -30px auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+footer{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-weight:600;padding:56px 0 40px}
+footer img{width:32px;height:32px;border-radius:50%}
+</style>
+<style>.it{display:flex;gap:12px;align-items:center;margin:4px 0 10px}.it .ic{width:46px;height:46px;border-radius:10px;background:#fff;display:grid;place-content:center;box-shadow:0 0 0 1px var(--line)}.tg{font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:4px 10px;background:#F6E2CF;color:var(--terra)}.tg.v{background:#E3EEDC;color:#3E6B3A}.tg.p{background:var(--brown);color:var(--amber)}ol.passos{margin:4px 0 14px 22px}ol.passos li{margin:4px 0}.pula{list-style:none}.pula li{padding:10px 0;border-top:1px solid var(--line)}.pula li:first-child{border-top:0}.credito{font-size:14px;color:var(--muted);margin-top:30px}.credito a{color:var(--terra)}</style><style>
+.passos{margin:6px 0 14px 22px}.passos li{margin:6px 0}
+.mock{background:#fff;border-radius:12px;box-shadow:0 18px 40px -20px rgba(40,18,8,.5);overflow:hidden;margin:18px 0}
+.mock .bar{display:flex;align-items:center;gap:8px;background:#F1E4D2;padding:9px 12px;font-weight:700;font-size:14px;color:var(--brown)}
+.mock .bar i{width:18px;height:18px;border-radius:5px;background:var(--terra)}
+.mock .bar span{margin-left:auto;color:var(--muted);font-weight:400;letter-spacing:.2em}
+.mock .bd{padding:12px;background:var(--cream);display:grid;gap:8px}
+.mock .row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mock .c{background:#fff;border-radius:8px;padding:8px;font-size:12px;font-weight:700;color:var(--muted);border-top:4px solid var(--k)}
+.mock .c b{display:block;font-size:20px;color:var(--ink);font-weight:600}
+.mock .t{background:#fff;border-radius:8px;padding:8px 10px;font-size:13px;color:var(--brown);font-weight:600}
+.mock .t em{font-size:11px;background:var(--terra);color:#fff;font-style:normal;font-family:Figtree;border-radius:99px;padding:2px 8px;margin-left:6px}
+.mock .ex{font-size:11px;color:var(--cobre);font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.credito{font-size:14px;color:var(--muted);margin-top:28px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+.tbl td{padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+.tbl td:first-child{font-weight:700;color:var(--brown);width:42%}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="kick">presente · @jayaroberta.ai</div>
+<h1>O seu braço direito <em>virando app</em></h1>
+</div>
+<div class="in">
+<p class="lead">Um painel com a agenda de hoje, as 3 coisas que não podem escapar e a sua semana inteira. Você pede em português, o Claude monta e você instala no computador como um programa.</p>
+<span class="selo"><span>PAINEL</span>Comentou a palavra? É este guia!</span>
+<span class="hand">começa pequeno, tá?</span>
+<div style="height:30px"></div>
+</div></header>
+<div class="wrap">
+<div class="roteiro"><div class="kick">o caminho</div>
+<ol><li><i>1</i>Atualize o app do Claude</li><li><i>2</i>Conecte a agenda e o e-mail (opcional)</li><li><i>3</i>Cole o pedido pronto</li><li><i>4</i>Ajuste conversando</li><li><i>5</i>Instale como app</li><li><i>6</i>Deixe à mão</li><li><i>7</i>Permissões, com calma</li></ol>
+</div></div>
+<nav class="partes" aria-label="Neste guia"><div class="in">
+<a href="#p1"><b>1</b>App</a><a href="#p2"><b>2</b>Conectar</a><a href="#p3"><b>3</b>Pedido</a><a href="#p4"><b>4</b>Ajustes</a><a href="#p5"><b>5</b>Instalar</a><a href="#p6"><b>6</b>Abrir</a><a href="#p7"><b>7</b>Permissões</a><a href="#duvidas"><b>?</b>Dúvidas</a>
+</div></nav>
+<main class="wrap">
+<section>
+<h2>Antes de <em>começar</em></h2>
+<p>O painel é um <b>artifact</b>: uma página que o Claude cria ao lado da conversa. Você descreve o que quer, ele monta, e você vai ajustando com pedidos simples. Sem escrever código.</p>
+<p>A parte nova é que agora dá pra <b>instalar o artifact como app</b> no computador. Ele ganha janela e ícone próprios e abre como qualquer programa. E continua sendo o mesmo artifact: mudou lá, o app muda junto.</p>
+<div class="mock" aria-hidden="true"><div class="bar"><i></i>Braço Direito<span>_ ☐ ✕</span></div><div class="bd">
+<div class="ex">dados de exemplo</div>
+<div class="row"><div class="c" style="--k:#7FA7D9">HOJE<b>4</b></div><div class="c" style="--k:#E9A08A">SEMANA<b>12</b></div><div class="c" style="--k:#8FBF8A">E-MAILS<b>3</b></div><div class="c" style="--k:#B79AD6">A RECEBER<b>2</b></div></div>
+<div class="t">1. Enviar a proposta da Ana <em>Faça primeiro</em></div><div class="t">2. Confirmar os horários de amanhã</div><div class="t">3. Gravar o Reels da semana</div>
+</div></div>
+<table class="tbl"><tr><td>Plano grátis</td><td>Monta o painel e instala como app, com os dados que você escreve na conversa.</td></tr>
+<tr><td>Pro, Max, Ultra, Team ou Enterprise</td><td>O painel também puxa dados dos seus apps conectados (agenda, e-mail, Notion) e guarda o que você marca de um uso pro outro.</td></tr></table>
+<div class="box dica"><span class="kick">Dica</span>Os nomes dos menus podem aparecer em inglês ou em português, dependendo do idioma do seu Claude. O lugar é o mesmo.</div>
+</section>
+<div class="tl">
+<section id="p1">
+<span class="etq">PASSO 1</span>
+<h2>O app do Claude <em>no computador</em></h2>
+<p>Instalar como app só existe no <b>app do Claude pra Windows, Mac ou Linux</b>. No navegador e no celular a opção não aparece. Ela está em beta em todos os planos, inclusive no grátis.</p>
+<ol class="passos"><li>Baixe o app do Claude pro seu computador e entre com a sua conta.</li><li>Confira se está atualizado. No Windows: menu <b>☰</b> &gt; <b>Help</b> &gt; <b>Check for Updates</b>. No Mac: menu <b>Claude</b> &gt; <b>Check for Updates</b>.</li></ol>
+<div class="box dica"><span class="kick">Versão</span>Windows e Mac: 6.28899.0 ou mais nova. Linux: 18.19841.1 ou mais nova.</div>
+</section>
+<section id="p2">
+<span class="etq">PASSO 2</span><span class="hand">opcional</span>
+<h2>Conecte a agenda <em>e o e-mail</em></h2>
+<p>Pra o painel mostrar a sua agenda e os seus e-mails de verdade, conecte os apps que você usa. Se pular este passo, ele monta com dados de exemplo e você escreve o resto.</p>
+<ol class="passos"><li>No chat do Claude, toque no <b>+</b>.</li><li>Vá em <b>Conectores</b> e depois em <b>Gerenciar conectores</b>.</li><li>Toque no <b>+</b>, procure o app (Google Agenda, Gmail, Notion) e conecte com a sua conta.</li></ol>
+<div class="box aten"><span class="kick">Lembra</span>Puxar dados dos apps conectados pra dentro do painel é dos planos pagos. No grátis, o painel funciona com o que você escreve.</div>
+</section>
+<section id="p3">
+<span class="etq">PASSO 3</span><span class="hand">o coração do guia!</span>
+<h2>Cole o <em>pedido pronto</em></h2>
+<p>Abra uma conversa nova no app do Claude e cole o pedido abaixo. Troque o que está entre [colchetes] pelo seu caso. Eu já adaptei pra quem atende cliente e toca um negócio pequeno.</p>
+<div class="prompt"><div class="hd"><span>Pedido do Braço Direito</span><button type="button">Copiar</button></div><pre>Crie um artifact interativo chamado "Braço Direito": um painel pra eu ver num lugar só tudo o que precisa da minha atenção no dia.
+
+Eu trabalho com [o que você faz: atendo clientes no consultório, tenho um escritório, vendo pelo Instagram].
+Áreas que eu quero organizar: [atendimentos, conteúdo, financeiro, casa].
+Ferramentas que ele deve puxar, se estiverem conectadas: [Google Agenda, Gmail, Notion]. Se alguma não estiver conectada, use dados de exemplo e deixe um botão "Zerar exemplo".
+
+O painel tem:
+1. Uma faixa no topo com 4 cartões de resumo: Hoje (atendimentos e compromissos), Semana (tarefas), E-mails que pedem resposta e A receber.
+2. Um campo "Anota aqui" pra eu escrever coisas como "mandar proposta pra Ana sexta" ou "postar o carrossel quarta", e você coloca no lugar certo.
+3. Agenda de hoje em lista, com horário e local ou link. Se aparecer convite suspeito (pedindo pra ligar num número ou pagar algo), avise em vermelho.
+4. Top 3 de hoje: as 3 coisas que mais custam caro se escaparem, escolhidas por você, com "Faça primeiro" na mais urgente e um botão pra marcar como feita.
+5. Conteúdo da semana: o que está planejado pra postar e em que dia.
+6. A minha semana: 7 colunas, uma por dia, com uma cor por área.
+7. Minhas regras: regras que eu ligo e desligo, como "nada de atendimento depois das 19h" ou "responder e-mail só depois do almoço".
+
+Cliente aparece no painel só pelo primeiro nome e pelo horário. Nada de dado de saúde ou detalhe de atendimento.
+
+Visual: fundo creme, cartões brancos com cantos arredondados, cores suaves por área (azul, salmão, verde, lilás e verde-água), títulos com fonte serifada. Tudo em português e fácil de ler. Guarde o que eu marcar e escrever pra continuar lá na próxima vez.
+
+Antes de montar, me faça até 5 perguntas sobre a minha rotina, se precisar.</pre></div>
+<div class="box dica"><span class="kick">Dica</span>Viu um painel bonito por aí? Mande o print junto e escreva: "use esse como ponto de partida pro visual".</div>
+</section>
+<aside class="recado" id="recado">
+<div class="pad"><div class="hd"><span class="kick">pausa rápida · um recado meu</span><a href="#p4">pular ↓</a></div>
+<h3>Montar o painel é a parte fácil. <em>Fazer a sua rotina caber nele é outra história.</em></h3>
+<p>A agenda conversando com o e-mail, o lembrete de quem está esperando resposta, o conteúdo da semana aparecendo sozinho. E toda vez que eu mostro o meu funcionando, chega uma mensagem assim:</p>
+<div class="bubs"><div class="bub me"><small>no meu direct</small>Você faz isso pra mim?</div><div class="bub ai"><small>eu</small>Agora eu faço!</div></div>
+<p>Eu monto a IA do seu consultório, escritório ou negócio com você, do jeito que você atende:</p>
+<ul><li>agenda e retorno ao cliente sem te prender no WhatsApp</li><li>e-mail e documentos organizados sem você caçar nada</li><li>um painel como este, com os seus dados de verdade</li></ul>
+<p>Você não precisa saber de tecnologia. Precisa saber do seu negócio, e isso você já sabe.</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<p class="depois">Prefere seguir por conta própria? Tudo bem! O passo 4 está aqui embaixo.</p>
+</div></aside>
+<section id="p4">
+<span class="etq">PASSO 4</span>
+<h2>Ajuste <em>conversando</em></h2>
+<p>O painel melhora com o uso. Peça uma mudança por vez e confira o resultado antes da próxima.</p>
+<div class="prompt"><div class="hd"><span>Ajuste 1</span><button type="button">Copiar</button></div><pre>No Top 3, explique em uma frase por que cada tarefa foi escolhida.</pre></div><div class="prompt"><div class="hd"><span>Ajuste 2</span><button type="button">Copiar</button></div><pre>Adicione um cartão "Quem está esperando resposta" com os e-mails parados há mais de 2 dias, do mais antigo pro mais novo.</pre></div><div class="prompt"><div class="hd"><span>Ajuste 3</span><button type="button">Copiar</button></div><pre>Junte o conteúdo da semana com a agenda: quando eu marcar um dia de gravação, ele aparece na semana com a cor de conteúdo.</pre></div><div class="prompt"><div class="hd"><span>Ajuste 4</span><button type="button">Copiar</button></div><pre>Deixe o painel mais limpo: esconda o que já foi feito e mostre só o que falta hoje.</pre></div>
+</section>
+<section id="p5">
+<span class="etq">PASSO 5</span><span class="hand">poucos cliques</span>
+<h2>Instale <em>como app</em></h2>
+<ol class="passos"><li>Abra o painel na janela principal do app do Claude.</li><li>Clique no título do painel, no alto, ou clique nele com o botão direito.</li><li>Escolha <b>Instalar como app</b> (em inglês, <b>Install as app</b>). Se não achar, procure dentro de <b>Detalhes</b>. Também aparece em <b>Compartilhar</b>.</li><li>Confirme a instalação.</li></ol>
+<div class="box dica"><span class="kick">Não apareceu?</span>Atualize o app (passo 1). A opção está em beta e pode demorar a chegar em algumas contas.</div>
+</section>
+<section id="p6">
+<span class="etq">PASSO 6</span>
+<h2>Abra e <em>deixe à mão</em></h2>
+<p><b>Windows:</b> menu Iniciar, na pasta <b>Claude Apps</b>, ou no atalho da área de trabalho.</p>
+<p><b>Mac:</b> pasta <b>Claude Apps</b>, dentro de Aplicativos. Também aparece no Spotlight.</p>
+<p><b>Dentro do Claude:</b> menu <b>File</b> &gt; <b>Apps</b> (no Windows, o File fica dentro do ☰).</p>
+<div class="box aten"><span class="kick">Importante</span>Pra abrir o app, você precisa estar com internet e com a sua conta aberta no app do Claude. Montar o painel e os pedidos que ele faz ao Claude contam no limite de uso do seu plano.</div>
+</section>
+<section id="p7">
+<span class="etq">PASSO 7</span>
+<h2>Permissões, <em>com calma</em></h2>
+<p>O app pede antes de usar cada recurso: notificações, atalhos de teclado, ficar por cima das outras janelas, ícone na bandeja do Windows ou na barra de menus do Mac e acesso total ao computador. Você responde <b>Allow</b> ou <b>Don't allow</b>.</p>
+<div class="box aten"><span class="kick">Cuidado</span>Acesso total deixa o app rodar programas e mexer nos seus arquivos. Pra um painel como este, não precisa. Só libere em app que foi você que fez ou de quem você confia.</div>
+<p><b>Mudar depois:</b> no Windows, clique com o botão direito na barra de título do app (ou Alt+Espaço) &gt; <b>Permissions</b>. No Mac, clique no nome do app na barra de menus &gt; <b>Permissions</b>.</p>
+<p><b>Desinstalar:</b> no Claude, <b>File</b> &gt; <b>Apps</b>, escolha o app e clique em <b>Uninstall</b>. O painel continua salvo como artifact.</p>
+</section>
+</div>
+<div class="faz">
+<div class="kick">o combinado da primeira semana</div>
+<ul>
+<li>Monte só o Top 3 de hoje e a agenda.</li>
+<li>Instale como app e abra todo dia de manhã.</li>
+<li>Anote o que fez falta.</li>
+<li>No fim da semana, peça pro Claude acrescentar uma coisa só.</li>
+</ul>
+<span class="hand">painel que nasce do seu uso é o que fica aberto!</span>
+</div>
+<section id="duvidas">
+<h2>Dúvidas <em>rápidas</em></h2>
+<details><summary>Preciso saber programar?</summary><p>Não. Você escreve em português o que quer ver e ajusta conversando. O Claude escreve o código, você nem precisa olhar pra ele.</p></details>
+<details><summary>Preciso pagar?</summary><p>Montar o painel e instalar como app funciona também no plano grátis, com os dados que você escreve. Pra puxar agenda e e-mail sozinho e guardar o que você marca de um dia pro outro, precisa de plano pago (Pro, Max, Ultra, Team ou Enterprise).</p></details>
+<details><summary>Funciona no celular?</summary><p>Instalar como app, não. É só no app do Claude pro computador (Windows, Mac ou Linux).</p></details>
+<details><summary>Posso colocar dado de paciente ou cliente?</summary><p>Evite. No pedido eu já deixei a regra: cliente aparece só pelo primeiro nome e horário, sem dado de saúde ou detalhe de atendimento. Prontuário e ficha ficam fora.</p></details>
+<details><summary>E se eu não tiver tempo de montar tudo?</summary><p>Monta só o Top 3 e a agenda. Leva o tempo de colar o pedido e responder as perguntas. O resto você acrescenta aos poucos. E se quiser montado por mim, me chama no direct.</p></details>
+</section>
+<div class="cta">
+<h2>Quer o seu painel <em>com os seus dados?</em></h2>
+<p>Me chama no direct do <b>@jayaroberta.ai</b> e me conta o que mais escapa da sua rotina hoje. Eu te digo como eu montaria.</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<img class="cl" src="fenix-asas.webp" alt="Fênix de asas abertas">
+</div>
+<p class="credito">A ideia original e o guia em que eu me inspirei são do Gutin (@gut1n), da Avora AI. Aqui eu adaptei o pedido pra quem atende cliente e toca um negócio pequeno. Informações sobre instalar como app conferidas na central de ajuda do Claude em 20/12/2026; a função está em beta e pode mudar.</p>
+<footer><img src="logo.webp" alt="">@jayaroberta.ai</footer>
+</main>
+<script>
+document.querySelectorAll('.prompt button').forEach(b=>b.addEventListener('click',async()=>{
+const t=b.closest('.prompt').querySelector('pre').innerText;
+try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+b.textContent='Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1800)}));
+</script>
+</body>
+</html>

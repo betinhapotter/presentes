@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>As 3 instruções · Jay.AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Marcellus+SC&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<!--
+  Presente do funil REGRAS (@jayaroberta.ai). Visual SAND, tokens copiados de
+  claude-by-jaya/public/aulas/guia-time-de-conteudo.html (tema claro da página de vendas).
+  Mobile primeiro: uma coluna até 760px.
+  As três instruções são citadas literalmente na DM (src/campanhas.js, funil regras)
+  e conferidas pelo teste-guarda. Mudou a frase aqui, muda lá.
+-->
+<style>
+  :root{
+    --bg:#F6F5F0; --bg-alt:#EFEDE4; --card:#FFFFFF; --text:#292929; --title:#152D38; --text-2:#3B4246; --muted:#606864;
+    --sec:#517D86; --sec2:#3F6670; --line:#E5E3DA; --line-2:#D8D5C9; --hl:#225572; --gold:#F4CF85; --amber:#FCB655; --ink-dark:#0A2229;
+    --band:#0A2229; --dark-card:#152D38;
+    --font-h:'Marcellus',Georgia,serif; --font-b:'Open Sans',system-ui,sans-serif; --font-sc:'Marcellus SC',Georgia,serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;min-width:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--text);font-family:var(--font-b);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:var(--font-h);font-weight:400;line-height:1.15;color:var(--title);text-wrap:balance}
+  h1{font-size:34px}
+  h2{font-size:27px}
+  h3{font-size:22px}
+  strong{font-weight:600;color:var(--title)}
+  a{color:var(--hl)}
+  section{padding:44px 0}
+  section + section{border-top:1px solid var(--line)}
+  .rot{display:block;width:fit-content;padding-bottom:8px;margin-bottom:14px;border-bottom:1px solid var(--line-2);font-weight:600;font-size:12px;line-height:1.5;text-transform:uppercase;letter-spacing:.18em;color:var(--sec)}
+  .lead{color:var(--text-2);font-size:17px;margin-top:12px;max-width:640px}
+
+  /* capa */
+  .capa{background:var(--band);color:#F6F5F0;padding:36px 0 44px}
+  .capa .logo{display:block;width:150px;height:auto;margin-bottom:28px}
+  .capa .rot{color:var(--gold);border-color:#1d4452}
+  .capa h1{color:#F6F5F0}
+  .capa h1 em{font-style:normal;color:var(--gold)}
+  .capa p{color:#c9d5d8;font-size:17px;margin-top:16px;max-width:600px}
+  .capa .meta{margin-top:22px;font-size:13px;letter-spacing:.08em;color:#8fa6ab}
+
+  /* por que */
+  .porque p{color:var(--text-2);margin-top:14px;max-width:660px}
+  .porque .ancora{font-family:var(--font-h);font-size:22px;line-height:1.35;color:var(--title);border-left:3px solid var(--amber);padding:4px 0 4px 16px;margin-top:22px}
+
+  /* instruções */
+  .lista{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:24px}
+  .inst{background:var(--card);border:1px solid var(--line);padding:22px 18px;display:flex;flex-direction:column;gap:14px}
+  .inst .topo{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 12px}
+  .inst .n{font-family:var(--font-sc);font-size:15px;letter-spacing:.12em;color:var(--sec2)}
+  .inst .quando{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .frase{background:var(--bg-alt);border-left:3px solid var(--amber);padding:14px 16px;font-size:16.5px;line-height:1.55;color:var(--title);overflow-wrap:anywhere}
+  .inst ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+  .inst li{padding-left:18px;position:relative;color:var(--text-2);font-size:15.5px}
+  .inst li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--amber)}
+  .copiar{align-self:flex-start;appearance:none;border:1px solid var(--title);border-radius:0;background:transparent;color:var(--title);font:600 12px/1.4 var(--font-b);letter-spacing:.12em;text-transform:uppercase;padding:10px 16px;min-height:44px;cursor:pointer}
+  .copiar:hover{background:var(--title);color:var(--bg)}
+  .copiar:focus-visible,.botao:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+  /* bloco pronto */
+  .bloco{background:var(--band);color:#F6F5F0;padding:20px 18px;margin-top:22px;display:flex;flex-direction:column;gap:14px}
+  .bloco pre{font-family:var(--font-b);font-size:15.5px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere;color:#F6F5F0}
+  .bloco pre span{color:var(--gold)}
+  .bloco .copiar{border-color:var(--gold);color:var(--gold)}
+  .bloco .copiar:hover{background:var(--gold);color:var(--ink-dark)}
+  .ex{margin-top:12px;font-size:15px;color:var(--muted)}
+  .dicas{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:22px}
+  .dicas li{padding-left:18px;position:relative;color:var(--text-2)}
+  .dicas li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--sec)}
+
+  /* onde salvar */
+  .ferr{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:22px}
+  .ferr div{background:var(--card);border:1px solid var(--line);padding:18px}
+  .ferr b{display:block;font-family:var(--font-h);font-weight:400;font-size:21px;color:var(--title);margin-bottom:4px}
+  .ferr span{color:var(--text-2);font-size:15.5px}
+
+  /* fim */
+  .fim{background:var(--band);color:#F6F5F0;border-top:0}
+  .fim h2{color:#F6F5F0}
+  .fim p{color:#c9d5d8;margin-top:14px;max-width:620px}
+  .botao{display:inline-flex;align-items:center;justify-content:center;width:100%;margin-top:24px;padding:16px 22px;min-height:52px;background:var(--amber);color:var(--ink-dark);border:2px solid var(--amber);font:700 13px/1.4 var(--font-b);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;text-align:center}
+  .botao:hover{background:#F6F5F0;border-color:#F6F5F0}
+  .rodape{padding:28px 0 40px;text-align:center}
+  .rodape img{width:120px;height:auto;display:block;margin:0 auto 10px}
+  .rodape p{font-size:13px;color:var(--muted)}
+
+  @media (min-width:760px){
+    .wrap{padding:0 32px}
+    h1{font-size:50px}
+    h2{font-size:34px}
+    section{padding:64px 0}
+    .capa{padding:48px 0 64px}
+    .capa .logo{width:190px}
+    .capa p{font-size:19px}
+    .porque .ancora{font-size:26px}
+    .inst{padding:28px}
+    .bloco{padding:28px}
+    .ferr{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .botao{width:auto}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="capa">
+  <div class="wrap">
+    <img class="logo" src="logo-jayai-dourado.webp" alt="Jay.AI" width="600" height="345">
+    <span class="rot">Presente do REGRAS</span>
+    <h1>As <em>3 instruções</em> que eu dou pra IA antes de qualquer tarefa</h1>
+    <p>Para quem quer a ajuda da IA sem deixar ela decidir sozinha o que sai com o seu nome. Você copia, cola antes do pedido e pronto.</p>
+    <div class="meta">@jayaroberta.ai · dezembro 2026</div>
+  </div>
+</header>
+
+<section class="porque">
+  <div class="wrap">
+    <span class="rot">01 · Por que isso importa</span>
+    <h2>O problema aparece quando a IA age sozinha</h2>
+    <p>As notícias de IA que mais viralizaram lá fora nas últimas semanas falam da mesma coisa: um sistema automático que bloqueou uma conta inteira, fundadores dizendo que o Claude "sabota" tarefas longas, uma companhia aérea barrando agentes que compram sozinhos.</p>
+    <p>Quando você não diz o que quer, <strong>a IA preenche o espaço com uma decisão dela</strong>. Na maioria das vezes ela decide errado em silêncio, e você só descobre depois.</p>
+    <p class="ancora">As três instruções abaixo fecham esse espaço. A IA pergunta antes, para quando não sabe e te mostra o que decidiu. Quem aprova é você.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="rot">02 · As três instruções</span>
+    <h2>Cole antes de qualquer pedido</h2>
+    <p class="lead">Funcionam no Claude, no ChatGPT e no Gemini. Você pode usar uma de cada vez ou as três juntas, no bloco pronto mais abaixo.</p>
+
+    <div class="lista">
+      <article class="inst">
+        <div class="topo"><span class="n">Instrução 01</span><span class="quando">Antes de começar</span></div>
+        <h3>Pergunte antes de fazer</h3>
+        <p class="frase" id="i1">Antes de começar, me faça as perguntas que você precisa pra fazer isso do jeito que eu quero.</p>
+        <ul>
+          <li>A IA para de chutar público, tom e tamanho do texto.</li>
+          <li>Você descobre o que esqueceu de explicar antes de receber um resultado genérico.</li>
+        </ul>
+        <button class="copiar" type="button" data-alvo="i1">Copiar instrução</button>
+      </article>
+
+      <article class="inst">
+        <div class="topo"><span class="n">Instrução 02</span><span class="quando">No meio da tarefa</span></div>
+        <h3>Pare quando não souber</h3>
+        <p class="frase" id="i2">Se aparecer uma decisão que eu não expliquei, pare e me pergunte. Não invente regra.</p>
+        <ul>
+          <li>A IA para de criar regra própria no meio de uma tarefa longa.</li>
+          <li>Dado, preço, data e nome de cliente deixam de aparecer do nada.</li>
+        </ul>
+        <button class="copiar" type="button" data-alvo="i2">Copiar instrução</button>
+      </article>
+
+      <article class="inst">
+        <div class="topo"><span class="n">Instrução 03</span><span class="quando">Na entrega</span></div>
+        <h3>Entregue como rascunho</h3>
+        <p class="frase" id="i3">Me entregue como rascunho e me diga o que você decidiu sozinha, pra eu aprovar antes de usar.</p>
+        <ul>
+          <li>Você enxerga as escolhas que a IA fez e corrige só o que precisa.</li>
+          <li>Nada sai com o seu nome sem passar pelo seu olho.</li>
+        </ul>
+        <button class="copiar" type="button" data-alvo="i3">Copiar instrução</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="rot">03 · O bloco pronto</span>
+    <h2>As três juntas, pra copiar de uma vez</h2>
+    <p class="lead">Cole este bloco no começo da conversa e escreva o seu pedido logo embaixo.</p>
+    <div class="bloco">
+<pre id="bloco">Antes de começar, me faça as perguntas que você precisa pra fazer isso do jeito que eu quero.
+Se aparecer uma decisão que eu não expliquei, pare e me pergunte. Não invente regra.
+Me entregue como rascunho e me diga o que você decidiu sozinha, pra eu aprovar antes de usar.
+
+<span>Meu pedido:</span> [escreva aqui o que você quer]</pre>
+      <button class="copiar" type="button" data-alvo="bloco">Copiar o bloco</button>
+    </div>
+    <p class="ex">Exemplo de pedido: "Escreva a legenda do meu post de sexta sobre a promoção de fim de ano da minha loja."</p>
+    <ul class="dicas">
+      <li>Responda as perguntas da IA com calma. É nessa hora que o resultado melhora.</li>
+      <li>Leia a lista do que ela decidiu sozinha antes de usar o texto.</li>
+      <li>Gostou do jeito? Salve o bloco nas instruções fixas da sua ferramenta pra não colar toda vez.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="rot">04 · Onde salvar</span>
+    <h2>Deixe as regras fixas</h2>
+    <p class="lead">As três ferramentas deixam você salvar uma instrução que vale pra todas as conversas.</p>
+    <div class="ferr">
+      <div><b>Claude</b><span>Crie um projeto (recurso dos planos pagos) e cole o bloco nas instruções do projeto.</span></div>
+      <div><b>ChatGPT</b><span>Cole o bloco nas instruções personalizadas, nas configurações.</span></div>
+      <div><b>Gemini</b><span>Crie um Gem e cole o bloco nas instruções dele.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="fim">
+  <div class="wrap">
+    <h2>A IA prepara. Você aprova.</h2>
+    <p>É assim que eu uso IA todo dia: ela faz o trabalho pesado e eu decido o que sai. Três frases e você passa a mandar na conversa.</p>
+    <p>Testa na próxima tarefa e me conta o que mudou!</p>
+    <a class="botao" href="https://instagram.com/jayaroberta.ai">Me conta no direct como foi</a>
+  </div>
+</section>
+
+<footer class="rodape">
+  <img src="logo-jayai-teal.webp" alt="Jay.AI" width="600" height="345" loading="lazy">
+  <p>As 3 instruções · @jayaroberta.ai</p>
+</footer>
+
+<script>
+{
+  for (const b of document.querySelectorAll('.copiar')) {
+    b.addEventListener('click', async () => {
+      const alvo = document.getElementById(b.dataset.alvo);
+      const original = b.textContent;
+      try {
+        await navigator.clipboard.writeText(alvo.innerText.trim());
+        b.textContent = 'Copiado!';
+      } catch (e) {
+        const r = document.createRange(); r.selectNodeContents(alvo);
+        const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+        b.textContent = 'Selecionado, é só copiar';
+      }
+      setTimeout(() => { b.textContent = original; }, 2200);
+    });
+  }
+}
+</script>
+</body>
+</html>

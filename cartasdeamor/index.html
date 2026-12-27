@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartas de Amor · Ritual + Mapa do Amor dos 5 Elementos · Jaya Roberta</title>
+<meta name="description" content="Um ritual de escrita para casais e o Mapa do Amor dos 5 Elementos. Material gratuito de Jaya Roberta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Caveat:wght@500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#F6EEE3; --creme-fundo:#FBF6EF; --papel:#FFFDFA;
+  --terracota:#C0522F; --terracota-claro:#D97B52; --terracota-fraca:#EFDCD0;
+  --tinta:#2B2622; --tinta-suave:#6B5F55;
+  --serif:'Petrona',Georgia,serif; --script:'Caveat',cursive; --sans:'Jost',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--creme-fundo);color:var(--tinta);font-family:var(--serif);
+     font-size:18px;line-height:1.72;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 26px}
+em{font-style:italic;color:var(--terracota)}
+strong{font-weight:600}
+
+/* GLIFOS DOS ELEMENTOS (SVG — não dependem de fonte com suporte alquímico) */
+svg.el{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.5;
+       stroke-linejoin:round;stroke-linecap:round;vertical-align:-.1em}
+
+/* HERO */
+.hero{background:var(--terracota);color:#fff;text-align:center;padding:78px 26px 66px;position:relative}
+.hero .simbolo{font-size:34px;opacity:.85;margin-bottom:22px;display:flex;
+     justify-content:center;align-items:center;gap:26px}
+.hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(42px,9vw,68px);line-height:1.03;letter-spacing:-.02em}
+.hero h1 span{display:block;font-family:var(--script);font-weight:500;
+     font-size:clamp(48px,10vw,74px);line-height:1.05;margin-top:6px;opacity:.95}
+.hero .risco{width:88px;height:1px;background:rgba(255,255,255,.45);margin:30px auto}
+.hero p{font-size:17px;font-style:italic;color:rgba(255,255,255,.94);max-width:460px;margin:0 auto;line-height:1.6}
+.hero .credito{font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;
+     color:rgba(255,255,255,.72);margin-top:34px}
+
+/* ABERTURA */
+.abertura{padding:64px 0 10px}
+.abertura p{margin-bottom:22px}
+.abertura p:first-child{font-size:22px;line-height:1.62}
+
+/* ESTRUTURA */
+.parte{margin-top:78px}
+.eyebrow{font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.34em;
+     text-transform:uppercase;color:var(--terracota);margin-bottom:14px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,6.5vw,44px);line-height:1.15;
+   letter-spacing:-.015em;margin-bottom:20px}
+h2 em{font-family:var(--script);font-weight:500;font-size:1.3em;font-style:normal;line-height:1}
+h3{font-family:var(--serif);font-weight:600;font-size:23px;margin:38px 0 12px;line-height:1.3}
+.linha{width:100%;height:1px;background:var(--terracota-fraca);margin:44px 0}
+
+/* MOVIMENTOS DO RITUAL */
+.mov{background:var(--papel);border:1px solid var(--terracota-fraca);border-radius:5px;
+     padding:34px 32px;margin-bottom:20px;position:relative}
+.mov .cab{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+.mov .nm{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.22em;
+     text-transform:uppercase;color:var(--terracota)}
+.mov .tempo{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-suave)}
+.mov h4{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.24;margin-bottom:14px}
+.mov p{margin-bottom:14px;color:#3B3530}
+.mov p:last-child{margin-bottom:0}
+.frases{list-style:none;margin:18px 0 6px;padding-left:0}
+.frases li{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--terracota);
+     padding:9px 0 9px 22px;border-left:2px solid var(--terracota-fraca);margin-bottom:6px;line-height:1.5}
+
+/* AVISO */
+.aviso{background:var(--terracota-fraca);border-radius:5px;padding:26px 28px;margin:30px 0}
+.aviso .t{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.22em;
+     text-transform:uppercase;color:var(--terracota);margin-bottom:12px}
+.aviso ul{list-style:none;padding:0}
+.aviso li{padding-left:20px;position:relative;margin-bottom:9px;font-size:16.5px;line-height:1.6}
+.aviso li::before{content:'—';position:absolute;left:0;color:var(--terracota)}
+.aviso li:last-child{margin-bottom:0}
+
+/* ELEMENTOS */
+.elem{background:var(--papel);border:1px solid var(--terracota-fraca);border-radius:5px;
+      padding:36px 32px;margin-bottom:22px}
+.elem .topo{display:flex;align-items:center;gap:16px;margin-bottom:6px}
+.elem .glifo{font-size:30px;color:var(--terracota);line-height:1}
+.elem .nome{font-family:var(--serif);font-weight:600;font-size:31px;letter-spacing:-.01em}
+.elem .rege{font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.26em;
+      text-transform:uppercase;color:var(--terracota);margin-left:auto}
+.elem .essencia{font-size:17.5px;color:var(--tinta-suave);margin:10px 0 22px;line-height:1.62}
+.elem .desastre{background:#FAEFE8;border-left:3px solid var(--terracota);padding:14px 18px;
+      margin-bottom:24px;font-size:16px;line-height:1.6}
+.elem .desastre b{color:var(--terracota);font-weight:600}
+.elem .rot{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.22em;
+      text-transform:uppercase;color:var(--tinta-suave);margin-bottom:14px}
+.perg{list-style:none;counter-reset:p;padding:0;margin-bottom:26px}
+.perg li{counter-increment:p;position:relative;padding-left:38px;margin-bottom:15px;
+      font-size:18px;line-height:1.55}
+.perg li::before{content:counter(p);position:absolute;left:0;top:1px;width:24px;height:24px;
+      border:1px solid var(--terracota);border-radius:50%;color:var(--terracota);
+      font-family:var(--sans);font-size:11px;display:flex;align-items:center;justify-content:center}
+.gesto{border-top:1px dashed var(--terracota-fraca);padding-top:18px}
+.gesto .rot{margin-bottom:8px}
+.gesto p{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--terracota);line-height:1.5}
+
+/* CRONOGRAMA */
+.semanas{list-style:none;padding:0;margin-top:24px}
+.semanas li{display:flex;gap:18px;padding:15px 0;border-bottom:1px solid var(--terracota-fraca);align-items:baseline}
+.semanas li:last-child{border-bottom:none}
+.semanas .s{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.2em;
+      text-transform:uppercase;color:var(--terracota);min-width:86px}
+
+/* RODAPE */
+footer{text-align:center;padding:66px 26px 64px;margin-top:80px;background:var(--creme)}
+footer .marca{font-family:var(--serif);font-weight:300;font-size:34px;line-height:1;color:var(--tinta)}
+footer .marca span{display:block;font-family:var(--script);font-weight:500;font-size:38px;
+     color:var(--terracota);margin-top:4px;line-height:1.1}
+footer .tag{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--tinta-suave);margin-top:16px}
+footer .legal{font-family:var(--sans);font-size:12px;line-height:1.75;color:#8B7D70;
+     max-width:520px;margin:34px auto 0}
+.imprimir{position:fixed;bottom:20px;right:20px;font-family:var(--sans);font-size:11px;font-weight:600;
+     letter-spacing:.16em;text-transform:uppercase;background:var(--tinta);color:#fff;border:none;
+     padding:14px 22px;border-radius:3px;cursor:pointer;z-index:50;opacity:.9}
+.imprimir:hover{background:var(--terracota);opacity:1}
+
+@media(max-width:600px){
+  body{font-size:17px}
+  .elem,.mov{padding:28px 22px}
+  .elem .rege{margin-left:0;width:100%;margin-top:4px}
+  .elem .topo{flex-wrap:wrap}
+  .semanas li{flex-direction:column;gap:4px}
+}
+@media print{
+  .imprimir{display:none}
+  body{background:#fff;font-size:12pt}
+  .hero{background:#fff !important;color:var(--tinta) !important;padding:30px 0}
+  .hero h1,.hero p{color:var(--tinta) !important}
+  .elem,.mov{break-inside:avoid;border:1px solid #ddd}
+  .parte{break-before:page}
+}
+</style>
+</head>
+<body>
+
+<button class="imprimir" onclick="window.print()">Imprimir · Salvar PDF</button>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="g-terra" viewBox="0 0 20 20"><polygon points="10,18 19,2 1,2"/><line x1="3.8" y1="7" x2="16.2" y2="7"/></symbol>
+  <symbol id="g-agua"  viewBox="0 0 20 20"><polygon points="10,18 19,2 1,2"/></symbol>
+  <symbol id="g-ar"    viewBox="0 0 20 20"><polygon points="10,2 19,18 1,18"/><line x1="3.8" y1="13" x2="16.2" y2="13"/></symbol>
+  <symbol id="g-fogo"  viewBox="0 0 20 20"><polygon points="10,2 19,18 1,18"/></symbol>
+  <symbol id="g-eter"  viewBox="0 0 20 20"><circle cx="10" cy="10" r="8"/></symbol>
+</defs></svg>
+
+<header class="hero">
+  <div class="simbolo">
+    <svg class="el"><use href="#g-terra"/></svg>
+    <svg class="el"><use href="#g-agua"/></svg>
+    <svg class="el"><use href="#g-ar"/></svg>
+    <svg class="el"><use href="#g-fogo"/></svg>
+    <svg class="el"><use href="#g-eter"/></svg>
+  </div>
+  <h1>Cartas<span>de Amor</span></h1>
+  <div class="risco"></div>
+  <p>Um ritual de escrita para duas pessoas que já andaram bastante — e o Mapa do Amor dos 5 Elementos.</p>
+  <div class="credito">Jaya Roberta · Terapeuta Integrativa</div>
+</header>
+
+<div class="wrap">
+
+  <section class="abertura">
+    <p>Você comentou <em>CARTAS DE AMOR</em>. Então vou direto ao ponto.</p>
+    <p>A maioria dos casais que chega até mim não está brigando. Está administrando. Contas, agenda, filhos, logística. Duas pessoas competentes tocando uma empresa chamada casa — e nenhuma das duas lembra da última conversa que não foi sobre resolver alguma coisa.</p>
+    <p>Isso não é falta de amor. É falta de <strong>parada</strong>. Ninguém olha pra trás porque a lista de amanhã nunca acaba. E o que não é olhado, apaga.</p>
+    <p>Este material tem duas partes. A primeira é uma prática — pra fazer <em>essa semana</em>, não pra guardar. A segunda é um mapa, pra você descobrir o quanto ainda conhece a pessoa que dorme do seu lado.</p>
+    <p>Não precisa acreditar em nada. Só precisa de uma noite, duas canetas e coragem de escutar sem se defender.</p>
+  </section>
+
+  <div class="linha"></div>
+
+  <!-- PARTE I -->
+  <section class="parte">
+    <div class="eyebrow">Parte I · A prática</div>
+    <h2>O Ritual das <em>Cartas de Amor</em></h2>
+    <p style="margin-bottom:8px">Quarenta minutos. Duas folhas de papel — papel mesmo, não celular. A mão escreve mais devagar que a cabeça, e é exatamente disso que a gente precisa aqui.</p>
+    <p><strong>Antes de começar:</strong> celular em outro cômodo. Sem música com letra. Sem álcool. Sem plateia.</p>
+
+    <div class="mov">
+      <div class="cab"><span class="nm">Movimento 1</span><span class="tempo">15 minutos · separados</span></div>
+      <h4>A carta do que ficou</h4>
+      <p>Cada um vai pra um cômodo diferente. Sem combinar o que vai escrever. Cada carta tem três blocos — comece cada bloco literalmente com estas frases:</p>
+      <ul class="frases">
+        <li>"Eu me lembro de quando..."</li>
+        <li>"O que eu aprendi com você foi..."</li>
+        <li>"O que eu nunca te disse sobre aquele momento foi..."</li>
+      </ul>
+      <p>Sem revisar. Sem apagar. Se travar, escreva "travei" e continue. Letra feia é permitida. Erro de português também.</p>
+    </div>
+
+    <div class="mov">
+      <div class="cab"><span class="nm">Movimento 2</span><span class="tempo">15 minutos · frente a frente</span></div>
+      <h4>A leitura</h4>
+      <p>Sentem de frente, joelho encostando em joelho. Um lê a carta inteira, em voz alta, do começo ao fim.</p>
+      <p><strong>Quem escuta não responde.</strong> Não comenta, não corrige a memória, não explica o próprio lado, não pede desculpa. Só escuta. Quando terminar, diz uma única frase: <em>"Eu te escutei."</em></p>
+      <p>Aí inverte. O outro lê a dele inteira. Mesma regra.</p>
+      <p>Essa é a parte difícil. É também a parte que funciona. Todo casal que quebra esse ritual quebra aqui — porque escutar sem se defender é a coisa mais rara que existe dentro de uma casa.</p>
+    </div>
+
+    <div class="mov">
+      <div class="cab"><span class="nm">Movimento 3</span><span class="tempo">3 minutos · em silêncio</span></div>
+      <h4>O silêncio depois</h4>
+      <p>Mãos dadas. Olhos nos olhos ou testa com testa — o que for suportável hoje. Três minutos sem falar nada, só respirando junto.</p>
+      <p>Depois guardem as duas cartas no mesmo lugar. Marquem na agenda pra reler daqui a um ano. Vocês vão precisar delas num dia em que não vão querer ler.</p>
+    </div>
+
+    <div class="aviso">
+      <div class="t">As quatro regras que sustentam o ritual</div>
+      <ul>
+        <li>Isso <strong>não</strong> é hora de resolver conflito. Se surgir pauta, anote num papel separado e trate em outro dia.</li>
+        <li>A carta do outro nunca vira munição. O que foi dito ali não volta numa briga. Se voltar, o ritual morreu.</li>
+        <li>Se alguém chorar, não corre pra consolar. Fica. Choro atravessado é passagem, não emergência.</li>
+        <li>Se vier defensividade — "não foi assim que aconteceu" — parem, respirem dez vezes, retomem. Ou remarquem. Sem culpa.</li>
+      </ul>
+    </div>
+
+    <h3>Se você está sozinha</h3>
+    <p>Metade das pessoas que vão ler isso não tem pra quem entregar carta agora. Então faça a versão de uma pessoa só: escreva os três blocos para a relação que você viveu — ou para a mulher que você era há dez anos. Leia em voz alta pra você mesma, de pé, na frente do espelho. Depois queime ou guarde. As duas escolhas são válidas. O que não é válido é não escrever.</p>
+  </section>
+
+  <div class="linha"></div>
+
+  <!-- PARTE II -->
+  <section class="parte">
+    <div class="eyebrow">Parte II · O mapa</div>
+    <h2>O Mapa do Amor dos <em>5 Elementos</em></h2>
+    <p>Todo relacionamento se sustenta em cinco vetores. Terra, Água, Ar, Fogo e Éter. Uma planta morre se faltar um deles. Um relacionamento entra em modo sobrevivência exatamente quando um desequilibra — e ninguém percebe, porque a casa continua funcionando.</p>
+    <p style="margin-top:16px">Cada elemento abaixo tem cinco perguntas. <strong>Você responde pelo outro.</strong> Não pergunta pra ele — responde você, do que você acha que sabe. Depois mostra e confere. A distância entre a sua resposta e a resposta real dele é o tamanho exato do território que você parou de visitar.</p>
+    <p style="margin-top:16px">Sem nota, sem placar. Só olhe onde você errou mais.</p>
+
+    <!-- TERRA -->
+    <div class="elem">
+      <div class="topo"><span class="glifo"><svg class="el"><use href="#g-terra"/></svg></span><span class="nome">Terra</span><span class="rege">Estrutura</span></div>
+      <div class="essencia">Acordos, previsibilidade, constância, segurança material e logística. Quando a Terra racha, o vínculo perde chão — mesmo com amor.</div>
+      <div class="desastre"><b>Em desequilíbrio: Terremoto.</b> A crítica. Comentários incisivos que abalam a base e deixam fissuras na confiança. Restaurar é transformar terremoto em terra fértil: palavra construtiva no lugar de ataque à pessoa.</div>
+      <div class="rot">Cinco perguntas</div>
+      <ol class="perg">
+        <li>Qual é a maior preocupação prática dele(a) neste mês?</li>
+        <li>Qual acordo nosso ele(a) sente que eu quebro com frequência?</li>
+        <li>Que rotina da nossa casa faz ele(a) se sentir seguro(a)?</li>
+        <li>Do que ele(a) tem medo de perder?</li>
+        <li>Quando foi a última vez que ele(a) se sentiu sozinho(a) dentro da nossa casa?</li>
+      </ol>
+      <div class="gesto"><div class="rot">O gesto da semana</div>
+        <p>Cumpra um acordo pequeno — sem anunciar que cumpriu.</p></div>
+    </div>
+
+    <!-- ÁGUA -->
+    <div class="elem">
+      <div class="topo"><span class="glifo"><svg class="el"><use href="#g-agua"/></svg></span><span class="nome">Água</span><span class="rege">Emoção</span></div>
+      <div class="essencia">Vulnerabilidade, acolhimento, intimidade afetiva, expressão do que se sente. Quando a Água estagna, o vínculo congela em ressentimento.</div>
+      <div class="desastre"><b>Em desequilíbrio: Tsunami.</b> A defensividade. Sobe de repente e varre qualquer tentativa de diálogo, inundando tudo com justificativa. Restaurar é virar rio tranquilo: sinceridade, aceitação, responsabilidade.</div>
+      <div class="rot">Cinco perguntas</div>
+      <ol class="perg">
+        <li>Qual emoção ele(a) tem mais dificuldade de mostrar?</li>
+        <li>O que faz ele(a) chorar?</li>
+        <li>Qual perda ele(a) ainda não elaborou?</li>
+        <li>Quando ele(a) fica quieto(a), o que costuma estar sentindo de verdade?</li>
+        <li>Quando ele(a) está mal, precisa de colo, de solução ou de espaço?</li>
+      </ol>
+      <div class="gesto"><div class="rot">O gesto da semana</div>
+        <p>Pergunte "como você está de verdade?" — e fique trinta segundos em silêncio depois.</p></div>
+    </div>
+
+    <!-- AR -->
+    <div class="elem">
+      <div class="topo"><span class="glifo"><svg class="el"><use href="#g-ar"/></svg></span><span class="nome">Ar</span><span class="rege">Linguagem</span></div>
+      <div class="essencia">Comunicação, escuta, clareza, a capacidade de nomear o que está acontecendo. Quando o Ar fica viciado, a conversa vira logística.</div>
+      <div class="desastre"><b>Em desequilíbrio: Tornado.</b> A evasão. O silêncio, a fuga, o afastamento — gira descontrolado e cria vácuo onde deveria haver conexão. Restaurar é virar brisa: presença e disposição pro diálogo.</div>
+      <div class="rot">Cinco perguntas</div>
+      <ol class="perg">
+        <li>Qual assunto vocês evitam há mais de seis meses?</li>
+        <li>Qual frase sua machuca ele(a) mais do que você imagina?</li>
+        <li>Como ele(a) prefere receber uma notícia difícil?</li>
+        <li>O que ele(a) queria te dizer e não diz?</li>
+        <li>Qual foi a última conversa de vocês que não era logística?</li>
+      </ol>
+      <div class="gesto"><div class="rot">O gesto da semana</div>
+        <p>Vinte minutos de conversa sem falar de filhos, dinheiro ou agenda.</p></div>
+    </div>
+
+    <!-- FOGO -->
+    <div class="elem">
+      <div class="topo"><span class="glifo"><svg class="el"><use href="#g-fogo"/></svg></span><span class="nome">Fogo</span><span class="rege">Desejo</span></div>
+      <div class="essencia">Erotismo, vitalidade, coragem de querer e coragem de ser querida. Quando o Fogo apaga, o casal vira sociedade administrativa.</div>
+      <div class="desastre"><b>Em desequilíbrio: Incêndio.</b> O desprezo. Sarcasmo, ironia, superioridade — consome a admiração e deixa cinza no lugar do amor. Restaurar é virar chama acolhedora: apreciação genuína, dita em voz alta.</div>
+      <div class="rot">Cinco perguntas</div>
+      <ol class="perg">
+        <li>O que ele(a) acha mais atraente em você — você sabe ou está supondo?</li>
+        <li>Qual desejo ele(a) tem vergonha de nomear?</li>
+        <li>Quando foi a última vez que você o(a) admirou em voz alta?</li>
+        <li>Qual sonho individual dele(a) você está sustentando — ou atrapalhando?</li>
+        <li>O que apaga o desejo dele(a) mais rápido?</li>
+      </ol>
+      <div class="gesto"><div class="rot">O gesto da semana</div>
+        <p>Elogie caráter, não utilidade. "Você é generoso" vale mais que "obrigada por lavar a louça".</p></div>
+    </div>
+
+    <!-- ÉTER -->
+    <div class="elem">
+      <div class="topo"><span class="glifo"><svg class="el"><use href="#g-eter"/></svg></span><span class="nome">Éter</span><span class="rege">Propósito</span></div>
+      <div class="essencia">Sentido compartilhado, visão de futuro, o porquê de continuarem juntos. É o elemento que costura os outros quatro — o arco-íris depois da tempestade.</div>
+      <div class="desastre"><b>Em desequilíbrio: o vazio.</b> Ninguém briga, ninguém se procura. Duas pessoas educadas dividindo endereço. É o desequilíbrio mais silencioso e o mais perigoso, porque não dói o suficiente pra pedir ajuda.</div>
+      <div class="rot">Cinco perguntas</div>
+      <ol class="perg">
+        <li>Por que vocês continuam juntos — a resposta real, não a bonita?</li>
+        <li>O que vocês construíram que ninguém de fora vê?</li>
+        <li>Qual valor vocês compartilham de verdade — não o que vocês dizem compartilhar?</li>
+        <li>Como vocês querem estar daqui a dez anos? Isso já foi dito em voz alta?</li>
+        <li>O que dessa história vocês querem que sobreviva a vocês?</li>
+      </ol>
+      <div class="gesto"><div class="rot">O gesto da semana</div>
+        <p>Escrevam juntos uma frase que resuma o porquê de vocês. Colem na geladeira.</p></div>
+    </div>
+  </section>
+
+  <div class="linha"></div>
+
+  <!-- COMO USAR -->
+  <section class="parte" style="margin-top:56px">
+    <div class="eyebrow">Como usar sem abandonar na terceira página</div>
+    <h2>Cinco semanas. <em>Uma por elemento.</em></h2>
+    <p>Não faça tudo hoje. Mapa lido de uma vez vira entretenimento; mapa caminhado vira mudança.</p>
+    <ul class="semanas">
+      <li><span class="s">Semana 0</span><span>Façam o Ritual das Cartas de Amor. É a abertura de tudo.</span></li>
+      <li><span class="s">Semana 1</span><span>Terra — responda as cinco perguntas, confira com ele(a), faça o gesto.</span></li>
+      <li><span class="s">Semana 2</span><span>Água — mesmo procedimento.</span></li>
+      <li><span class="s">Semana 3</span><span>Ar.</span></li>
+      <li><span class="s">Semana 4</span><span>Fogo.</span></li>
+      <li><span class="s">Semana 5</span><span>Éter — e releiam as cartas da semana 0.</span></li>
+    </ul>
+    <p style="margin-top:26px">Se pular uma semana, retome na seguinte. Sem recomeçar do zero, sem culpa. O que constrói relação é retorno, não desempenho.</p>
+  </section>
+
+</div>
+
+<footer>
+  <div class="marca">jayaroberta<span>shakti</span></div>
+  <div class="tag">Relacionamentos que se tornam casa.</div>
+  <div class="legal">
+    Material educativo de Jaya Roberta — Terapeuta Integrativa, pós-graduada em Sexualidade Humana.
+    Não substitui psicoterapia, terapia de casal ou acompanhamento médico. Se você está em situação de
+    violência, ou se algum exercício abrir algo que você não consegue sustentar sozinha, procure ajuda profissional.
+    <br><br>@jayaroberta.shakti · Brasília, DF
+  </div>
+</footer>
+
+</body>
+</html>

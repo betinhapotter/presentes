@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O mapa dos 10 apps do consultório | JAYA</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Open+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6EBDA;--card:#FFF8EE;--ink:#3A2418;--text:#4A3426;--muted:#7A6556;--terra:#D97757;--brasa:#C4552F;--amber:#FCB655;--gold:#F4CF85;--brown:#2B1810;--line:#E8D5BC}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(700px 500px at 100% 0,rgba(252,182,85,.4),transparent 60%),var(--bg);color:var(--text);font:400 17px/1.6 'Open Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+.kick{font-family:'IBM Plex Mono',monospace;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--brasa)}
+h1{font-family:'Marcellus',serif;font-weight:400;color:var(--ink);font-size:clamp(32px,8vw,50px);line-height:1.08;margin:10px 0 16px}
+h1 em{font-style:normal;color:var(--brasa)}
+h2{font-family:'Marcellus',serif;font-weight:400;color:var(--ink);font-size:28px;line-height:1.15;margin:44px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:19px}
+.how{background:var(--brown);color:#F6EBDA;border-radius:20px;padding:20px 22px;margin:24px 0}
+.how b{color:var(--amber)}
+.list{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+label.dor{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;cursor:pointer;transition:.15s}
+label.dor:has(input:checked){border-color:var(--terra);background:#FDEBDD}
+label.dor input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--terra);border-radius:7px;margin-top:2px;display:grid;place-content:center}
+label.dor input:checked{background:var(--terra)}
+label.dor input:checked::after{content:"";width:10px;height:6px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px)}
+.dor span{display:block;font-weight:600;color:var(--ink)}
+.dor small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+.dor small b{color:var(--brasa);font-weight:600}
+#res{margin-top:22px;background:var(--card);border:2px solid var(--terra);border-radius:20px;padding:20px 22px;display:none}
+#res .kick{margin-bottom:6px}
+#res strong{font-family:'Marcellus',serif;font-weight:400;font-size:26px;color:var(--ink);display:block;line-height:1.2}
+.apps{display:grid;gap:10px;margin-top:14px}
+.app{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px}
+.app b{color:var(--ink)} .app i{font-style:normal;color:var(--muted);font-size:14px;display:block}
+.n{font-family:'IBM Plex Mono',monospace;color:var(--brasa);font-weight:600;font-size:13px;margin-right:6px}
+.cta{background:linear-gradient(150deg,#5A3222,#2B1810);color:#F6EBDA;border-radius:22px;padding:24px;margin-top:44px}
+.cta h2{color:#FFF8EE;margin-top:0}
+.cta b{color:var(--amber)}
+.foot{margin-top:36px;font-size:14px;color:var(--muted)}
+a{color:var(--brasa)}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:18px}.top img{width:46px;height:46px}
+.hero{display:grid;grid-template-columns:1fr 150px;gap:8px;align-items:end}.hero img{width:150px;filter:drop-shadow(0 12px 18px rgba(90,40,20,.25))}
+.sec{display:flex;align-items:flex-end;gap:10px}.sec img{width:84px;margin-bottom:6px;filter:drop-shadow(0 8px 12px rgba(90,40,20,.2))}
+#res{position:relative;padding-right:110px}#res img{position:absolute;right:10px;bottom:10px;width:92px}
+.cta{position:relative;padding-right:24px}.cta .cl{display:block;width:120px;margin:8px 0 -24px auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+@media(max-width:420px){.hero{grid-template-columns:1fr 110px}.hero img{width:110px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="top"><img src="logo.webp" alt=""><div class="kick">presente da JAYA · @jayaroberta.ai</div></div>
+<div class="hero"><div><h1>O mapa dos 10 apps <em>do seu consultório</em></h1>
+<p class="lead">Você não precisa dos 10. Precisa do primeiro certo. E quem sabe qual dor dói mais é você.</p></div><img src="fenix-asas.webp" alt="Fênix de asas abertas"></div>
+
+<div class="how"><b>Como usar:</b> marca abaixo tudo o que aconteceu com você nas últimas semanas. No fim, o mapa te mostra qual app resolve mais coisas de uma vez. Esse é o seu primeiro passo.</div>
+
+<div class="sec"><h2 style="flex:1">O que pesou na sua semana?</h2><img src="fenix-lupa.webp" alt="Fênix com lupa"></div>
+<div class="list" id="dores"></div>
+<div id="res"><img src="fenix-joinha.webp" alt="Fênix fazendo joinha"><div class="kick">o seu primeiro passo</div><strong id="first"></strong><p id="why" style="margin:8px 0 0"></p></div>
+
+<h2>Os 10 apps, em uma linha cada</h2>
+<div class="apps" id="apps"></div>
+
+<h2>Como escolher sem se perder</h2>
+<p><b>Um por vez.</b> Começa pelo app que resolve a dor que mais apareceu. Usa por algumas semanas antes de pensar no próximo.</p>
+<p><b>Dado de paciente e de cliente é dado sensível.</b> Diário, triagem e processo guardam informação que a LGPD protege. Antes de colocar no ar, vale saber onde esses dados ficam e quem acessa.</p>
+<p><b>O ganho grande vem quando eles conversam.</b> A agenda avisa o pagamento, o pagamento libera o diário, o WhatsApp lembra quem sumiu. Cada app sozinho resolve um pedaço.</p>
+
+<div class="cta">
+<h2>Quer isso funcionando no seu consultório?</h2>
+<p>Se você quer o primeiro passo funcionando sem perder as suas noites, me chama no direct do <b>@jayaroberta.ai</b> e me conta qual dor apareceu mais aqui no mapa. Eu te digo como eu faria.</p>
+<img class="cl" src="claude.webp" alt="Mascote do Claude">
+</div>
+
+</main>
+<script>
+const APPS={agenda:'Agenda que confirma sozinha',triagem:'Triagem antes da conversa',pacotes:'Pacotes e pagamentos',diario:'Diário entre sessões',exercicio:'Exercício guiado',processo:'Meu processo em português',documentos:'Checklist de documentos',prazos:'Painel de prazos',combinados:'Combinados do atendimento',volta:'Volta de quem sumiu'};
+const DESC={agenda:'A pessoa escolhe o horário, confirma e recebe lembrete.',triagem:'Poucas perguntas antes de marcar, e você chega sabendo o caso.',pacotes:'Quantas sessões faltam, quem renova e quem está em aberto.',diario:'O cliente registra a semana, e você lê antes de atender.',exercicio:'A prática da sessão, com timer, pra repetir em casa.',processo:'O cliente vê em que pé está o caso, em linguagem simples.',documentos:'O cliente marca o que já tem e manda o que falta.',prazos:'Todos os prazos numa tela, com aviso antes de vencer.',combinados:'Falta, remarcação e pagamento combinados antes de começar.',volta:'Quem não aparece há um tempo, com mensagem pronta.'};
+const DORES=[
+['Passo a noite no WhatsApp marcando e desmarcando horário',['agenda']],
+['Paciente falta e não avisa',['agenda','combinados']],
+['Fico sem graça de cobrar falta ou sessão em aberto',['combinados','pacotes']],
+['Não sei direito quem está devendo nem quantas sessões faltam no pacote',['pacotes']],
+['Chego na primeira conversa sem saber nada do caso',['triagem']],
+['Atendo gente que não era o meu perfil e só descubro na sessão',['triagem']],
+['Boa parte da sessão vai embora contando o que aconteceu na semana',['diario']],
+['O cliente esquece o exercício que a gente fez na sessão',['exercicio','diario']],
+['Toda semana alguém me pergunta "e aí, como está o meu caso?"',['processo']],
+['Caso parado porque falta documento do cliente',['documentos']],
+['Tenho medo de perder um prazo',['prazos']],
+['Tem gente que sumiu e eu não sei se chamo de volta',['volta']],
+];
+const d=document.getElementById('dores');
+DORES.forEach(([t,a],i)=>{d.insertAdjacentHTML('beforeend',`<label class="dor"><input type="checkbox" data-i="${i}"><div><span>${t}</span><small>resolve: ${a.map(x=>'<b>'+APPS[x]+'</b>').join(' e ')}</small></div></label>`)});
+document.getElementById('apps').innerHTML=Object.keys(APPS).map((k,i)=>`<div class="app"><span class="n">${String(i+1).padStart(2,'0')}</span><b>${APPS[k]}</b><i>${DESC[k]}</i></div>`).join('');
+d.addEventListener('change',()=>{const c={};document.querySelectorAll('#dores input:checked').forEach(el=>DORES[el.dataset.i][1].forEach(a=>c[a]=(c[a]||0)+1));
+const k=Object.keys(c).sort((a,b)=>c[b]-c[a]);const r=document.getElementById('res');
+if(!k.length){r.style.display='none';return}
+r.style.display='block';document.getElementById('first').textContent=APPS[k[0]];
+document.getElementById('why').textContent=`Ele resolve ${c[k[0]]} ${c[k[0]]>1?'das dores que você marcou':'dor que você marcou'}.`+(k[1]?` Depois dele, olha o ${APPS[k[1]]}.`:'');});
+</script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O cérebro do seu negócio no Claude | JAYA</title>
+<meta name="claude:search" content="Guia em pt-BR para montar o cérebro do seu negócio num Projeto do Claude, sem Terminal e sem instalar nada: bilhete pronto, modelos dos 3 arquivos e teste.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--page:#F3E6D6;--cream:#FBF5EC;--ink:#2B1810;--brown:#3A2014;--text:#4A3426;--muted:#7A5A46;--terra:#C4552F;--cobre:#B86A43;--amber:#F2B66B;--line:#E6D3BC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--page);color:var(--text);font:400 17px/1.65 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+em{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+b{color:var(--brown);font-weight:700}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.kick{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--terra)}
+h2{font-weight:700;letter-spacing:-.02em;color:var(--ink);font-size:clamp(26px,6.4vw,32px);line-height:1.15;margin:0 0 12px}
+h2 em{color:var(--terra)}
+p{margin:0 0 14px}
+/* hero */
+.hero{position:relative;min-height:min(96vh,860px);display:flex;flex-direction:column;justify-content:space-between;color:#FFF8EE;background:url(capa.webp) center 18%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.86) 0%,rgba(30,14,6,.5) 26%,rgba(30,14,6,.08) 44%,rgba(30,14,6,.72) 60%,rgba(30,14,6,.94) 78%,rgba(30,14,6,.96) 100%)}
+.hero>*{position:relative}
+.hero .in{max-width:720px;margin:0 auto;width:100%;padding:34px 22px 26px}
+.hero .kick{color:var(--amber)}
+.hero h1{font-weight:800;letter-spacing:-.025em;font-size:clamp(38px,10vw,60px);line-height:1.02;margin:12px 0 0;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero h1 em{color:var(--amber);font-weight:500}
+.hero .lead{font-size:18px;font-weight:500;max-width:520px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.selo{display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--brown);border-radius:999px;padding:6px 16px 6px 6px;font-weight:700;font-size:15px;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.selo span{background:var(--terra);color:#FFF8EE;font-size:12px;letter-spacing:.12em;padding:5px 11px;border-radius:999px;font-weight:800}
+.hero .hand{display:block;color:var(--amber);font-size:26px;margin-top:12px;transform:rotate(-2deg)}
+/* roteiro card */
+.roteiro{background:var(--cream);border-radius:8px;padding:20px 22px;margin:-34px 0 0;position:relative;box-shadow:0 26px 60px -20px rgba(40,18,8,.45)}
+.roteiro ol{list-style:none;margin-top:10px}
+.roteiro li{display:flex;gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;color:var(--brown)}
+.roteiro li:first-child{border-top:0}
+.roteiro li i{flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-style:normal;font-size:14px;font-weight:800;display:grid;place-content:center}
+nav.partes{position:sticky;top:0;z-index:5;background:rgba(243,230,214,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:28px}
+nav.partes .in{display:flex;gap:6px;overflow-x:auto;padding:10px 20px;max-width:720px;margin:0 auto;scrollbar-width:none}
+nav.partes .in::-webkit-scrollbar{display:none}
+nav.partes a{flex:none;text-decoration:none;color:var(--brown);font-size:14px;font-weight:700;padding:7px 13px;border-radius:999px;background:var(--cream);box-shadow:0 4px 12px -6px rgba(40,18,8,.35)}
+nav.partes a b{color:var(--terra);margin-right:5px}
+section{padding-top:40px}
+/* linha do tempo */
+.tl{position:relative;padding-left:30px}
+.tl:before{content:"";position:absolute;left:8px;top:52px;bottom:30px;width:2px;background:linear-gradient(var(--cobre),rgba(184,106,67,.25))}
+.tl section{position:relative}
+.tl section:before{content:"";position:absolute;left:-30px;top:44px;width:18px;height:18px;border-radius:50%;background:var(--cobre);border:3px solid var(--page);box-shadow:0 0 0 2px var(--cobre)}
+.etq{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--cobre);margin-bottom:6px}
+.tl .hand{color:var(--terra);font-size:23px;margin-left:12px;display:inline-block;transform:rotate(-3deg)}
+.prompt{background:var(--brown);border-radius:8px;margin:18px 0;overflow:hidden;box-shadow:0 20px 40px -22px rgba(40,18,8,.6)}
+.prompt .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid rgba(251,245,236,.14)}
+.prompt .hd span{font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.prompt button{flex:none;font:700 14px Figtree,sans-serif;color:var(--brown);background:var(--amber);border:0;border-radius:999px;padding:7px 16px;cursor:pointer}
+.prompt button.ok{background:#9ED3A4}
+.prompt pre{white-space:pre-wrap;word-wrap:break-word;font:500 14px/1.6 'IBM Plex Mono',monospace;color:#FBF5EC;padding:14px 16px 18px}
+.box{background:var(--cream);border-radius:8px;padding:14px 16px;margin:16px 0;font-size:16px;box-shadow:0 14px 30px -20px rgba(40,18,8,.4)}
+.box .kick{display:block;margin-bottom:4px}
+.sub{font-weight:700;letter-spacing:-.01em;color:var(--ink);font-size:21px;line-height:1.2;margin:26px 0 10px}
+.dica .kick{color:var(--cobre)}
+.aten{border-left:4px solid var(--terra)}
+/* recado sobre a foto */
+.recado{position:relative;margin:44px 0 4px -30px;border-radius:8px;overflow:hidden;color:#FFF8EE;background:url(minnie.webp) center 30%/cover}
+.recado:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,14,6,.5) 0%,rgba(30,14,6,.82) 35%,rgba(30,14,6,.9) 100%)}
+.recado .pad{position:relative;padding:24px 22px}
+.recado .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.recado .hd .kick{color:var(--amber)}
+.recado .hd a{color:var(--amber);font-size:14px;font-weight:600}
+.recado h3{font-weight:800;letter-spacing:-.02em;font-size:26px;line-height:1.15;color:#FFF8EE;margin-bottom:12px}
+.recado h3 em{color:var(--amber)}
+.recado b{color:var(--amber)}
+.bubs{display:flex;flex-direction:column;gap:10px;margin:6px 0 16px}
+.bub{max-width:82%;border-radius:18px;padding:12px 16px;font-size:16px;line-height:1.4;box-shadow:0 12px 26px rgba(10,4,0,.35)}
+.bub small{display:block;font-size:12px;font-weight:800;margin-bottom:2px}
+.bub.me{background:#FCE9D2;color:var(--brown);align-self:flex-start}.bub.me small{color:#8A5A3C}
+.bub.ai{background:#fff;color:var(--brown);align-self:flex-end}.bub.ai small{color:var(--terra)}
+.recado ul{list-style:none;margin:6px 0 16px}
+.recado li{padding:6px 0 6px 24px;position:relative}
+.recado li:before{content:"";position:absolute;left:2px;top:13px;width:12px;height:12px;border-radius:3px;background:var(--cobre)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;color:var(--brown);background:var(--amber);border-radius:999px;padding:12px 22px;font-size:16px}
+.recado .depois{font-size:14px;color:#E6D3BC;margin:14px 0 0}
+.faz{background:var(--cream);border-radius:8px;padding:20px 22px;margin-top:44px;box-shadow:0 26px 60px -24px rgba(40,18,8,.45)}
+.faz .kick{color:var(--cobre)}
+.faz ul{list-style:none;margin-top:6px}
+.faz li{display:flex;gap:14px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);font-weight:600;color:var(--brown)}
+.faz li:first-child{border-top:0}
+.faz li:before{content:"✓";flex:none;width:26px;height:26px;border-radius:6px;background:var(--cobre);color:#fff;font-weight:800;font-size:15px;display:grid;place-content:center;margin-top:1px}
+.faz .hand{display:block;text-align:right;color:var(--terra);font-size:24px;margin-top:6px;transform:rotate(-2deg)}
+details{background:var(--cream);border-radius:8px;padding:14px 16px;margin:10px 0;box-shadow:0 10px 24px -18px rgba(40,18,8,.4)}
+summary{cursor:pointer;font-weight:700;color:var(--brown);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--terra);font-size:22px;line-height:1;font-weight:600}
+details[open] summary:after{content:"−"}
+details p{margin:10px 0 0}
+.cta{background:linear-gradient(150deg,#4A2818,#2B1810);color:#FFF8EE;border-radius:8px;padding:24px;margin:44px 0 0;position:relative}
+.cta h2{color:#FFF8EE}.cta h2 em{color:var(--amber)}
+.cta b{color:var(--amber)}
+.cta .cl{display:block;width:130px;margin:0 0 -30px auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+footer{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-weight:600;padding:56px 0 40px}
+footer img{width:32px;height:32px;border-radius:50%}
+</style>
+<style>.it{display:flex;gap:12px;align-items:center;margin:4px 0 10px}.it .ic{width:46px;height:46px;border-radius:10px;background:#fff;display:grid;place-content:center;box-shadow:0 0 0 1px var(--line)}.tg{font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:4px 10px;background:#F6E2CF;color:var(--terra)}.tg.v{background:#E3EEDC;color:#3E6B3A}.tg.p{background:var(--brown);color:var(--amber)}ol.passos{margin:4px 0 14px 22px}ol.passos li{margin:4px 0}.pula{list-style:none}.pula li{padding:10px 0;border-top:1px solid var(--line)}.pula li:first-child{border-top:0}.credito{font-size:14px;color:var(--muted);margin-top:30px}.credito a{color:var(--terra)}</style><style>
+.passos{margin:6px 0 14px 22px}.passos li{margin:6px 0}
+.mock{background:#fff;border-radius:12px;box-shadow:0 18px 40px -20px rgba(40,18,8,.5);overflow:hidden;margin:18px 0}
+.mock .bar{display:flex;align-items:center;gap:8px;background:#F1E4D2;padding:9px 12px;font-weight:700;font-size:14px;color:var(--brown)}
+.mock .bar i{width:18px;height:18px;border-radius:5px;background:var(--terra)}
+.mock .bar span{margin-left:auto;color:var(--muted);font-weight:400;letter-spacing:.2em}
+.mock .bd{padding:12px;background:var(--cream);display:grid;gap:8px}
+.mock .row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.mock .c{background:#fff;border-radius:8px;padding:8px;font-size:12px;font-weight:700;color:var(--muted);border-top:4px solid var(--k)}
+.mock .c b{display:block;font-size:20px;color:var(--ink);font-weight:600}
+.mock .t{background:#fff;border-radius:8px;padding:8px 10px;font-size:13px;color:var(--brown);font-weight:600}
+.mock .t em{font-size:11px;background:var(--terra);color:#fff;font-style:normal;font-family:Figtree;border-radius:99px;padding:2px 8px;margin-left:6px}
+.mock .ex{font-size:11px;color:var(--cobre);font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.credito{font-size:14px;color:var(--muted);margin-top:28px}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+.tbl td{padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+.tbl td:first-child{font-weight:700;color:var(--brown);width:42%}
+</style>
+<style>.docs{display:grid;gap:10px;margin:16px 0}.dc{display:flex;gap:14px;align-items:center;background:#fff;border-radius:10px;padding:12px 14px;box-shadow:0 10px 24px -18px rgba(40,18,8,.45);font-weight:700;color:var(--brown)}.dc i{flex:none;width:30px;height:38px;border-radius:5px;background:var(--k)}.dc span{margin-left:auto;font-weight:500;font-size:14px;color:var(--muted)}</style>
+<style>.niv{background:linear-gradient(160deg,#2B1810,#160C07);color:#EADBC8;border-radius:10px;padding:26px 22px;margin:44px 0 0;position:relative;box-shadow:0 30px 60px -24px rgba(20,8,2,.7);background-image:linear-gradient(rgba(242,182,107,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(242,182,107,.06) 1px,transparent 1px),linear-gradient(160deg,#2B1810,#160C07);background-size:32px 32px,32px 32px,auto}
+.niv h2{color:#FFF8EE}.niv h2 em{color:var(--amber)}.niv b{color:var(--amber)}.niv .etq{color:var(--amber)}.niv .hand{color:var(--amber)}
+.niv .box{background:rgba(251,245,236,.06);color:#EADBC8;box-shadow:none;border:1px solid rgba(242,182,107,.25)}.niv .box .kick{color:var(--amber)}
+.niv .tbl td{border-color:rgba(242,182,107,.2)}.niv .tbl td:first-child{color:var(--amber)}.niv .tbl th{text-align:left;font-size:13px;letter-spacing:.1em;color:#C9B49F;padding:6px}
+.term{background:#0F0805;border:1px solid rgba(242,182,107,.3);border-radius:10px;font:500 14px/1.7 'IBM Plex Mono',monospace;color:#EADBC8;padding:12px 14px;margin:16px 0;overflow-x:auto}
+.term .g{color:#9ED3A4}.term .a{color:var(--amber)}.term .m{color:#9C8470}
+.niv .sub{color:#FFF8EE}.niv ol.passos li{color:#EADBC8}</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div class="kick">presente · @jayaroberta.ai</div>
+<h1>O cérebro do seu negócio <em>dentro do Claude</em></h1>
+</div>
+<div class="in">
+<p class="lead">Um lugar com quem você é, o que você vende e como você fala. O Claude lê antes de escrever, e você para de se explicar em toda conversa nova. Sem Terminal e sem instalar nada!</p>
+<span class="selo"><span>CEREBRO</span>Comentou a palavra? É este guia!</span>
+<span class="hand">começa com 3 arquivos</span>
+<div style="height:30px"></div>
+</div></header>
+<div class="wrap">
+<div class="roteiro"><div class="kick">o caminho</div>
+<ol><li><i>1</i>Crie o Projeto</li><li><i>2</i>Cole o bilhete pro Claude</li><li><i>3</i>Escreva os 3 arquivos</li><li><i>4</i>Coloque os arquivos no Projeto</li><li><i>5</i>Faça o teste</li><li><i>6</i>Mantenha vivo</li><li><i>+</i>Nível 2: a versão que eu uso</li></ol>
+</div></div>
+<nav class="partes" aria-label="Neste guia"><div class="in">
+<a href="#p1"><b>1</b>Projeto</a><a href="#p2"><b>2</b>Bilhete</a><a href="#p3"><b>3</b>Arquivos</a><a href="#p4"><b>4</b>Subir</a><a href="#p5"><b>5</b>Teste</a><a href="#p6"><b>6</b>Manter</a><a href="#nivel2"><b>+</b>Nível 2</a><a href="#duvidas"><b>?</b>Dúvidas</a>
+</div></nav>
+<main class="wrap">
+<section>
+<h2>Por que o Claude <em>esquece?</em></h2>
+<p>Toda conversa nova do Claude começa vazia. Ele não lembra que você é terapeuta, que atende online ou que odeia texto cheio de emoji. Aí você explica tudo de novo, toda vez!</p>
+<p>O <b>Projeto</b> resolve isso. É um espaço dentro do Claude com instruções e arquivos que valem pra todas as conversas abertas ali dentro. Você escreve uma vez e ele lê sempre.</p>
+<div class="docs" aria-hidden="true">
+<div class="dc" style="--k:#7FA7D9"><i></i>Quem eu sou<span>história e público</span></div>
+<div class="dc" style="--k:#E9A08A"><i></i>O que eu vendo<span>serviços e produtos</span></div>
+<div class="dc" style="--k:#8FBF8A"><i></i>Como eu falo<span>o seu jeito de escrever</span></div>
+</div>
+<table class="tbl"><tr><td>Plano grátis</td><td>Funciona! Você pode criar até 5 projetos.</td></tr>
+<tr><td>Planos pagos</td><td>Mais projetos e mais espaço pra arquivos. Quando os arquivos ficam grandes, o Claude passa a buscar só o trecho que precisa.</td></tr></table>
+<div class="box dica"><span class="kick">Dica</span>Os menus podem aparecer em inglês ou em português, dependendo do idioma do seu Claude. Eu coloco os dois nomes.</div>
+</section>
+<div class="tl">
+<section id="p1">
+<span class="etq">PASSO 1</span>
+<h2>Crie <em>o Projeto</em></h2>
+<p>Faça isso no computador, pelo navegador em claude.ai ou pelo app do Claude. É mais confortável do que no celular.</p>
+<ol class="passos"><li>Na barra lateral, clique em <b>Projetos</b> (<b>Projects</b>).</li><li>Clique em <b>+ Novo projeto</b> (<b>+ New Project</b>), no canto de cima.</li><li>Dê o nome <b>Cérebro do meu negócio</b> e crie.</li></ol>
+<div class="box dica"><span class="kick">Bom saber</span>O Claude não lê o nome nem a descrição do projeto. Quem ensina são o bilhete (passo 2) e os arquivos (passo 3). Se aparecer uma opção chamada <b>Project coordinator</b>, deixe desligada.</div>
+</section>
+<section id="p2">
+<span class="etq">PASSO 2</span><span class="hand">o coração do guia!</span>
+<h2>Cole o <em>bilhete pro Claude</em></h2>
+<p>Dentro do projeto, clique em <b>Definir instruções do projeto</b> (<b>Set project instructions</b>), cole o texto abaixo e salve. Ele vale pra toda conversa que você abrir dentro do projeto.</p>
+<div class="prompt"><div class="hd"><span>Bilhete pro Claude</span><button type="button">Copiar</button></div><pre>Você é o meu braço direito de escrita e de negócio.
+
+Antes de responder qualquer coisa, leia os arquivos deste projeto: Quem eu sou, O que eu vendo e Como eu falo.
+
+Regras:
+1. Use só o que está nos arquivos ou o que eu disser na conversa. Quando usar uma informação, diga de qual arquivo tirou.
+2. Se faltar uma informação (data, preço, número, nome), não invente. Deixe [entre colchetes] e me avise o que está faltando.
+3. Escreva do jeito que está em Como eu falo.
+4. Antes de uma tarefa grande, me mostre o plano em 3 tópicos e espere o meu ok.
+5. Nunca escreva nome completo, dado de saúde ou detalhe de atendimento de cliente.
+6. Fale comigo em português, direto, sem enrolação.</pre></div>
+<div class="box dica"><span class="kick">Por que funciona</span>A regra 2 ajuda o Claude a não inventar número. A regra 1 faz ele mostrar de onde tirou cada coisa, e aí fica fácil conferir.</div>
+</section>
+<section id="p3">
+<span class="etq">PASSO 3</span>
+<h2>Escreva os <em>3 arquivos</em></h2>
+<p>Cada arquivo é um texto simples. Copie o modelo, troque o que está entre [colchetes] e salve com o nome do arquivo. Pode ser no Word, no Google Docs ou no Bloco de Notas.</p>
+<h3 class="sub">Arquivo 1: Quem eu sou</h3>
+<div class="prompt"><div class="hd"><span>Modelo: Quem eu sou</span><button type="button">Copiar</button></div><pre>QUEM EU SOU
+
+Nome: [seu nome, do jeito que você assina]
+O que eu faço: [ex.: sou psicóloga, atendo adultos online e presencial em [sua cidade]]
+Pra quem: [quem é o seu cliente ideal, em 2 linhas]
+A dor que eu resolvo: [o que a pessoa sente antes de te procurar]
+Minha história em 3 linhas: [como você chegou até aqui]
+O que me diferencia: [o que só você faz ou faz do seu jeito]
+O que eu não faço: [ex.: não atendo casal, não dou diagnóstico por mensagem]</pre></div>
+<h3 class="sub">Arquivo 2: O que eu vendo</h3>
+<div class="prompt"><div class="hd"><span>Modelo: O que eu vendo</span><button type="button">Copiar</button></div><pre>O QUE EU VENDO
+
+Serviço 1: [nome]
+Pra quem: [quem compra]
+O que resolve: [o resultado que a pessoa busca, sem promessa de cura]
+Como funciona: [sessões, duração, online ou presencial]
+Preço: [valor, ou escreva "não divulgar nos textos"]
+Como a pessoa compra ou agenda: [link, WhatsApp, direct]
+
+(repita o bloco pra cada serviço ou produto)
+
+Perguntas que os clientes sempre fazem:
+- [pergunta 1] Resposta: [...]
+- [pergunta 2] Resposta: [...]</pre></div>
+<h3 class="sub">Arquivo 3: Como eu falo</h3>
+<div class="prompt"><div class="hd"><span>Modelo: Como eu falo</span><button type="button">Copiar</button></div><pre>COMO EU FALO
+
+Eu trato quem me lê por: [você / tu]
+Meu tom: [ex.: acolhedor e direto, sem linguagem técnica]
+Palavras e expressões que eu uso: [...]
+Palavras que eu nunca uso: [ex.: "gratidão", "jornada", "transformação"]
+Emoji: [sim, pouco / não uso]
+Tamanho dos meus textos: [curtos / médios]
+Nunca prometo: [ex.: cura, resultado garantido]
+
+3 textos meus que eu gosto (cole abaixo):
+1. [...]
+2. [...]
+3. [...]</pre></div>
+<div class="box dica"><span class="kick">Sem tempo pra escrever?</span>Abra uma conversa com o Claude e cole o pedido abaixo. Ele te entrevista e devolve o arquivo pronto.</div>
+<div class="prompt"><div class="hd"><span>Pedido: me entrevista</span><button type="button">Copiar</button></div><pre>Me entreviste pra montar o meu arquivo [Quem eu sou / O que eu vendo / Como eu falo]. Faça uma pergunta por vez e espere a minha resposta. Quando tiver o suficiente, me entregue o texto pronto, organizado em tópicos, pra eu salvar como arquivo. Não invente nada que eu não tenha dito.</pre></div>
+</section>
+<aside class="recado" id="recado">
+<div class="pad"><div class="hd"><span class="kick">pausa rápida · um recado meu</span><a href="#p4">pular ↓</a></div>
+<h3>Montar o cérebro é o começo. <em>Fazer ele trabalhar pra você é outra história.</em></h3>
+<p>O meu cérebro lê a minha pasta antes de escrever post, legenda, e-mail e roteiro. E toda vez que eu mostro funcionando, chega uma mensagem assim:</p>
+<div class="bubs"><div class="bub me"><small>no meu direct</small>Você monta o meu?</div><div class="bub ai"><small>eu</small>Monto!</div></div>
+<p>Eu monto a IA do seu consultório, escritório ou negócio com você, do jeito que você atende:</p>
+<ul><li>o cérebro do seu negócio escrito com você, na sua voz</li><li>textos, respostas e conteúdo saindo com a sua cara</li><li>agenda, e-mail e documentos organizados sem você caçar nada</li></ul>
+<p>Você não precisa saber de tecnologia. Precisa saber do seu negócio, e isso você já sabe.</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<p class="depois">Prefere seguir por conta própria? Tudo bem! O passo 4 está aqui embaixo.</p>
+</div></aside>
+<section id="p4">
+<span class="etq">PASSO 4</span>
+<h2>Coloque os arquivos <em>no Projeto</em></h2>
+<ol class="passos"><li>Abra o projeto <b>Cérebro do meu negócio</b>.</li><li>Do lado direito fica o espaço de arquivos do projeto (<b>Project knowledge</b>). Clique no <b>+</b>.</li><li>Envie os 3 arquivos que você salvou.</li></ol>
+<div class="box aten"><span class="kick">Cuidado</span>Nada de dado de paciente ou de cliente aqui: nome completo, ficha, prontuário, conversa de atendimento. O cérebro guarda o seu negócio. A vida das pessoas que você atende fica fora dele.</div>
+</section>
+<section id="p5">
+<span class="etq">PASSO 5</span><span class="hand">a hora da verdade</span>
+<h2>Faça <em>o teste</em></h2>
+<p>Abra uma conversa nova <b>dentro do projeto</b> (conversa aberta fora dele não lê os arquivos) e peça:</p>
+<div class="prompt"><div class="hd"><span>Teste</span><button type="button">Copiar</button></div><pre>Faça um post pro meu Instagram sobre [um serviço seu]. Me diga de qual arquivo tirou cada informação e marque o que está faltando.</pre></div>
+<p>Confira três coisas:</p>
+<ol class="passos"><li>Ele disse de onde tirou cada informação?</li><li>Deixou [entre colchetes] o que não estava nos arquivos, em vez de inventar?</li><li>O texto soa como você?</li></ol>
+<p>Se o texto não soou como você, o ajuste mora no arquivo <b>Como eu falo</b>. Cole mais exemplos seus lá.</p>
+</section>
+<section id="p6">
+<span class="etq">PASSO 6</span>
+<h2>Mantenha <em>vivo</em></h2>
+<p>Mudou o preço, abriu turma nova, decidiu parar de atender sábado? Atualize o arquivo e troque no projeto. Cérebro desatualizado escreve coisa velha.</p>
+<div class="prompt"><div class="hd"><span>Pedido do fim da conversa</span><button type="button">Copiar</button></div><pre>Antes de terminar: o que eu disse nesta conversa que deveria entrar nos arquivos do projeto? Me mostre em tópicos, separado por arquivo.</pre></div>
+</section>
+</div>
+<section class="niv" id="nivel2">
+<span class="etq">NÍVEL 2</span><span class="hand">pra quem quer ir além</span>
+<h2>A versão <em>que eu uso</em></h2>
+<p>No meu dia a dia, o cérebro mora numa pasta no meu computador. Quem lê é o <b>Claude Code</b>, a versão do Claude que trabalha direto com os seus arquivos. Em toda sessão nova ele abre a pasta antes de escrever, procura o arquivo certo e me mostra o que leu.</p>
+<div class="term" aria-hidden="true"><span class="a">&gt;</span> Faça um post do curso<br><span class="g">●</span> <span class="m">Read</span> <span class="a">cerebro/README.md</span> <span class="g">✓</span><br><span class="g">●</span> <span class="m">Read</span> <span class="a">cerebro/mapa.md</span> <span class="g">✓</span><br><span class="g">●</span> <span class="m">Read</span> <span class="a">cerebro/marketing/voz.md</span> <span class="g">✓</span><br><span class="m">✳ Rascunho pronto. Fontes: README.md, voz.md. Falta: data da próxima turma.</span></div>
+<table class="tbl"><tr><th></th><th>Nível 1: Projeto</th><th>Nível 2: pasta + Claude Code</th></tr>
+<tr><td>Onde mora</td><td>Dentro do Claude</td><td>Numa pasta no seu computador, com quantos arquivos você quiser</td></tr>
+<tr><td>Quem lê</td><td>O Claude, nas conversas do projeto</td><td>O Claude Code, em qualquer sessão, abrindo só o arquivo que precisa</td></tr>
+<tr><td>Plano</td><td>Funciona no grátis</td><td>Pro, Max, Ultra, Team ou Enterprise</td></tr>
+<tr><td>Instalar</td><td>Nada</td><td>O Claude Code, uma vez só</td></tr></table>
+<h3 class="sub">1. Instale o Claude Code</h3>
+<p>Siga o passo a passo oficial em code.claude.com. No Windows, abra o PowerShell, cole a linha abaixo e espere terminar:</p>
+<div class="prompt"><div class="hd"><span>PowerShell (Windows)</span><button type="button">Copiar</button></div><pre>irm https://claude.ai/install.ps1 | iex</pre></div>
+<p>Depois abra uma janela nova, digite <b>claude</b> e entre com a sua conta. O Claude Code também existe no app do Claude pro computador, se você preferir não usar a tela preta.</p>
+<h3 class="sub">2. Monte a pasta do cérebro</h3>
+<div class="term" aria-hidden="true"><span class="a">cerebro/</span><br>├ README.md <span class="m">quem eu sou e o que eu vendo</span><br>├ mapa.md <span class="m">onde está cada coisa</span><br>└ marketing/<br>&nbsp;&nbsp;├ voz.md <span class="m">como eu falo</span><br>&nbsp;&nbsp;└ ofertas.md <span class="m">serviços, preços, como comprar</span></div>
+<p>Você não precisa criar na mão. Abra o Claude Code e peça:</p>
+<div class="prompt"><div class="hd"><span>Pedido: monte a pasta</span><button type="button">Copiar</button></div><pre>Crie uma pasta chamada cerebro na minha pasta de usuário, com estes arquivos: README.md (quem eu sou e o que eu vendo), mapa.md (lista de cada arquivo da pasta e o que tem nele), marketing/voz.md (como eu falo) e marketing/ofertas.md (serviços, preços e como comprar).
+
+Depois me entreviste, uma pergunta por vez, pra preencher cada arquivo. Use só o que eu responder. Onde eu não souber, deixe [entre colchetes].</pre></div>
+<p>Os modelos do passo 3 servem de base pro README, pra voz e pras ofertas.</p>
+<h3 class="sub">3. Ligue o cérebro no CLAUDE.md</h3>
+<p>O <b>CLAUDE.md</b> é o bilhete que o Claude Code lê no começo de toda sessão. O que fica na sua pasta de usuário vale pra todos os projetos: no Windows, <b>C:\Users\SEU-USUARIO\.claude\CLAUDE.md</b>, e no Mac, <b>~/.claude/CLAUDE.md</b>. Dentro do Claude Code, o comando <b>/memory</b> abre esse arquivo pra você editar.</p>
+<div class="prompt"><div class="hd"><span>CLAUDE.md</span><button type="button">Copiar</button></div><pre># Cérebro do meu negócio
+
+Antes de escrever qualquer texto (post, legenda, e-mail, roteiro, proposta):
+1. Leia C:/Users/SEU-USUARIO/cerebro/README.md e C:/Users/SEU-USUARIO/cerebro/mapa.md.
+2. Pelo mapa, abra os outros arquivos que a tarefa pedir (ex.: marketing/voz.md).
+3. Diga de qual arquivo tirou cada informação.
+4. Se faltar data, preço, número ou nome, não invente: deixe [entre colchetes] e me avise.
+5. Nunca escreva nome completo, dado de saúde ou detalhe de atendimento de cliente.</pre></div>
+<div class="box"><span class="kick">Dica</span>Troque SEU-USUARIO pelo nome da sua pasta de usuário e use barras <b>/</b> no caminho. Mantenha o CLAUDE.md curto: a documentação do Claude Code recomenda até umas 200 linhas. O que for grande mora na pasta do cérebro, e o mapa aponta.</div>
+<h3 class="sub">4. Teste numa sessão nova</h3>
+<p>Abra o Claude Code em qualquer pasta e peça um post sobre um serviço seu. Ele tem que mostrar os arquivos que leu antes de escrever, como na tela lá em cima.</p>
+</section>
+<div class="faz">
+<div class="kick">o combinado da primeira semana</div>
+<ul>
+<li>Crie o projeto e cole o bilhete.</li>
+<li>Escreva o Como eu falo primeiro. É ele que dá a sua cara.</li>
+<li>Faça o teste do post e anote o que não soou como você.</li>
+<li>Ajuste o arquivo e teste de novo.</li>
+</ul>
+<span class="hand">cérebro bom é o que você usa todo dia!</span>
+</div>
+<section id="duvidas">
+<h2>Dúvidas <em>rápidas</em></h2>
+<details><summary>Preciso saber programar?</summary><p>Não. Tudo aqui é texto em português e clique. Você não abre Terminal e não instala nada.</p></details>
+<details><summary>Preciso pagar?</summary><p>Não. Projetos funcionam no plano grátis, com até 5 projetos. Os planos pagos dão mais projetos e mais espaço pra arquivos.</p></details>
+<details><summary>O meu Claude vai continuar esquecendo fora do projeto?</summary><p>Vai. O cérebro vale pras conversas abertas dentro do projeto. Pra escrever do seu negócio, abra a conversa lá dentro.</p></details>
+<details><summary>Você usa assim?</summary><p>Eu uso o nível 2: a pasta no meu computador lida pelo Claude Code. O Projeto faz o mesmo papel pra quem não quer instalar nada. Comece pelo nível 1 e suba quando sentir falta de mais espaço.</p></details>
+<details><summary>Posso colocar dado de paciente ou cliente?</summary><p>Não coloque. O bilhete já tem a regra, mas o mais seguro é o dado nem entrar. Prontuário e ficha ficam fora.</p></details>
+<details><summary>E se eu não tiver tempo de montar?</summary><p>Comece pelo Como eu falo e use o pedido "me entrevista". E se quiser montado por mim, me chama no direct.</p></details>
+</section>
+<div class="cta">
+<h2>Quer o cérebro do seu negócio <em>montado por mim?</em></h2>
+<p>Me chama no direct do <b>@jayaroberta.ai</b> e me conta o que você mais repete pro Claude hoje. Eu te digo como eu montaria o seu.</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<img class="cl" src="fenix-asas.webp" alt="Fênix de asas abertas">
+</div>
+<p class="credito">Informações sobre Projetos conferidas na central de ajuda do Claude e sobre o Claude Code na documentação oficial (code.claude.com) em 21/12/2026. Os nomes dos menus podem mudar.</p>
+<footer><img src="logo.webp" alt="">@jayaroberta.ai</footer>
+</main>
+<script>
+document.querySelectorAll('.prompt button').forEach(b=>b.addEventListener('click',async()=>{
+const t=b.closest('.prompt').querySelector('pre').innerText;
+try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+b.textContent='Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},1800)}));
+</script>
+</body>
+</html>

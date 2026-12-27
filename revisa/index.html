@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 pedidos prontos de revisão cruzada | JAYA Roberta</title>
+<meta name="claude:search" content="Página de presente com 5 pedidos prontos de revisão cruzada entre duas IAs, em português, para código, copy e página de vendas. Cada pedido fica num cartão escuro com brilho e botão de copiar. Lembra uma página de prompts ou um guia de revisão.">
+<meta name="description" content="Uma IA escreve, a outra procura o erro, e quem decide é você. 5 pedidos prontos, em português.">
+<!--
+  Presente do funil REVISA (@jayaroberta.ai, carrossel "Coloquei uma IA pra vigiar a outra", 11/12/2026).
+  Mesmo visual escuro da tela dividida do carrossel. Mobile primeiro: uma coluna.
+  Página no ar antes do funil: a keyword REVISA só é ligada quando o post existir.
+  Quando o funil for criado, as frases citadas na DM entram no teste-guarda.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#070d0f; --bg2:#0c181b; --panel:#0d1417; --cream:#f6eee2; --muted:#8a989b;
+    --acc:#de7852; --gold:#e8b048; --teal:#48b6be; --red:#ec5c48; --line:rgba(255,255,255,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--cream);
+    background:linear-gradient(180deg,var(--bg),var(--bg2)); min-height:100vh; line-height:1.55;
+    position:relative; overflow-x:hidden;
+  }
+  body::before{ /* grade */
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:40px 40px;opacity:.35;
+  }
+  body::after{ /* brilho quente e frio */
+    content:"";position:fixed;inset:0;pointer-events:none;
+    background:radial-gradient(40vmax 40vmax at 0% 45%,rgba(222,120,82,.22),transparent 60%),
+               radial-gradient(40vmax 40vmax at 100% 60%,rgba(72,182,190,.2),transparent 60%);
+  }
+  main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:40px 18px 64px}
+  .perfil{display:inline-flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border:1px solid rgba(222,120,82,.6);
+    border-radius:999px;font-weight:600;font-size:15px;background:rgba(255,255,255,.03)}
+  .perfil img{width:30px;height:30px;border-radius:50%}
+  h1{font-size:clamp(32px,8.5vw,54px);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:26px 0 16px}
+  .destaque{position:relative;padding:0 .14em;margin:0 .04em;color:#fff;background:rgba(222,120,82,.28);
+    outline:2px solid var(--acc);box-shadow:0 0 28px rgba(222,120,82,.45);white-space:nowrap}
+  .destaque::before,.destaque::after{content:"";position:absolute;width:8px;height:8px;background:var(--cream);border:2px solid var(--acc)}
+  .destaque::before{left:-6px;top:-6px}.destaque::after{right:-6px;bottom:-6px}
+  .lead{font-size:18px;color:#d3d8d5;max-width:600px}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:28px 0 8px}
+  .lado{border-radius:14px;padding:14px 16px;font-size:14px;background:var(--panel)}
+  .lado b{display:block;font-size:12px;letter-spacing:.08em;margin-bottom:4px}
+  .lado.c{border:1px solid var(--acc);box-shadow:0 0 22px rgba(222,120,82,.25)} .lado.c b{color:var(--acc)}
+  .lado.x{border:1px solid var(--teal);box-shadow:0 0 22px rgba(72,182,190,.22)} .lado.x b{color:var(--teal)}
+  .guia{margin:26px 0 8px;padding:18px;border-radius:14px;border:1px solid var(--line);background:rgba(13,20,23,.7);font-size:15.5px}
+  .guia li{margin:6px 0 6px 18px}
+  .pedido{margin-top:34px;border-radius:18px;background:rgba(13,20,23,.92);border:1px solid rgba(255,255,255,.1);overflow:hidden}
+  .pedido.codigo{border-color:rgba(222,120,82,.55);box-shadow:0 0 30px rgba(222,120,82,.12)}
+  .pedido.texto{border-color:rgba(72,182,190,.55);box-shadow:0 0 30px rgba(72,182,190,.12)}
+  .pedido.ponte{border-color:rgba(232,176,72,.6);box-shadow:0 0 30px rgba(232,176,72,.12)}
+  .barra{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .barra i{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .barra .num{margin-left:auto;font-family:"JetBrains Mono",monospace;font-weight:600}
+  .codigo .num{color:var(--acc)} .texto .num{color:var(--teal)} .ponte .num{color:var(--gold)}
+  .corpo{padding:18px 18px 20px}
+  .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;padding:4px 10px;border-radius:6px;color:var(--bg);margin-bottom:10px}
+  .codigo .tag{background:var(--acc)} .texto .tag{background:var(--teal)} .ponte .tag{background:var(--gold)}
+  h2{font-size:23px;line-height:1.2;margin-bottom:8px}
+  .quando{color:#c9cfcc;font-size:15.5px;margin-bottom:14px}
+  .bloco{position:relative;margin:12px 0}
+  pre{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word;
+    background:#060b0d;border:1px solid var(--line);border-radius:12px;padding:16px 16px 56px;color:#e9e3d8}
+  .copiar{position:absolute;right:10px;bottom:10px;border:0;border-radius:999px;padding:9px 18px;font:700 14px Inter,sans-serif;
+    background:var(--acc);color:var(--bg);cursor:pointer;box-shadow:0 6px 18px rgba(222,120,82,.35)}
+  .texto .copiar{background:var(--teal);box-shadow:0 6px 18px rgba(72,182,190,.3)}
+  .ponte .copiar{background:var(--gold);box-shadow:0 6px 18px rgba(232,176,72,.3)}
+  .copiar.ok{background:var(--cream)}
+  .nota{font-size:14.5px;color:#b9c1be;margin-top:10px}
+  .nota b{color:var(--cream)}
+  .cuidados{margin-top:40px;padding:20px;border-radius:16px;border:1px dashed rgba(232,176,72,.55);background:rgba(232,176,72,.05)}
+  .cuidados h3{font-size:18px;margin-bottom:8px;color:var(--gold)}
+  .cuidados li{margin:8px 0 8px 18px;font-size:15.5px}
+  .selo{display:block;width:fit-content;margin:44px auto 0;transform:rotate(-3deg);background:var(--acc);color:var(--bg);
+    font-weight:800;letter-spacing:.02em;font-size:clamp(17px,4.6vw,22px);padding:14px 26px;border-radius:14px;box-shadow:0 12px 34px rgba(222,120,82,.35)}
+  footer{text-align:center;margin-top:34px;color:var(--muted);font-size:14px}
+  footer a{color:var(--acc);text-decoration:none;font-weight:600}
+  @media (min-width:720px){ main{padding-top:64px} .corpo{padding:22px 26px 26px} pre{font-size:14.5px} }
+</style>
+</head>
+<body>
+<main>
+  <span class="perfil"><img src="data:image/png;base64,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" alt="">@jayaroberta.ai</span>
+  <h1>5 pedidos prontos de revisão <span class="destaque">cruzada</span></h1>
+  <p class="lead">Uma IA escreve, a outra procura o erro, e quem decide é você. Copia, cola e troca o que está entre colchetes!</p>
+
+  <div class="split">
+    <div class="lado c"><b>QUEM CONSTRÓI</b>O Claude escreve o código, a copy ou a página.</div>
+    <div class="lado x"><b>QUEM REVISA</b>Outra IA procura o ponto fraco.</div>
+  </div>
+
+  <div class="guia">
+    <ul>
+      <li><b>Pedidos 1 e 2:</b> pra quem usa o Claude Code com o plugin oficial do Codex, da OpenAI. As revisões do Codex só leem: ele aponta o problema e não mexe no seu código.</li>
+      <li><b>Pedidos 4 e 5:</b> pra quem não programa. Funcionam com o Claude e qualquer outra IA que você já usa no navegador.</li>
+      <li><b>Pedido 3:</b> fecha o ciclo nos dois casos.</li>
+    </ul>
+  </div>
+
+  <section class="pedido codigo">
+    <div class="barra"><i style="background:#ec5c48"></i><i style="background:#e8b048"></i><i style="background:#6ebe78"></i> Claude Code <span class="num">01</span></div>
+    <div class="corpo">
+      <span class="tag">CÓDIGO</span>
+      <h2>A revisão de todo dia</h2>
+      <p class="quando">Antes de salvar a mudança (o commit), rode no Claude Code:</p>
+      <div class="bloco"><pre>/codex:review</pre><button class="copiar">Copiar</button></div>
+      <p class="quando">Pra revisar o branch inteiro antes de abrir o pull request, em segundo plano:</p>
+      <div class="bloco"><pre>/codex:review --base main --background
+/codex:status
+/codex:result</pre><button class="copiar">Copiar</button></div>
+      <p class="nota">Esse comando não aceita texto de foco. Quando você quer mirar num risco específico, use o pedido 2.</p>
+    </div>
+  </section>
+
+  <section class="pedido codigo">
+    <div class="barra"><i style="background:#ec5c48"></i><i style="background:#e8b048"></i><i style="background:#6ebe78"></i> Claude Code <span class="num">02</span></div>
+    <div class="corpo">
+      <span class="tag">CÓDIGO</span>
+      <h2>A revisão que ataca</h2>
+      <p class="quando">Pra tudo que mexe com dinheiro, login ou dado de cliente. O texto depois das opções pode ser em português.</p>
+      <div class="bloco"><pre>/codex:adversarial-review --base main [o que te preocupa nesta mudança]. Procure o que quebra quando o usuário faz o inesperado, o que acontece se a conexão cair no meio, quem consegue ver dado que não é dele e qual suposição do código pode estar errada. Liste em ordem de gravidade e responda em português.</pre><button class="copiar">Copiar</button></div>
+    </div>
+  </section>
+
+  <section class="pedido ponte">
+    <div class="barra"><i style="background:#ec5c48"></i><i style="background:#e8b048"></i><i style="background:#6ebe78"></i> Claude <span class="num">03</span></div>
+    <div class="corpo">
+      <span class="tag">CÓDIGO OU TEXTO</span>
+      <h2>O Claude responde ao revisor</h2>
+      <p class="quando">Cole no Claude depois do /codex:result, ou junto com as críticas que a outra IA fez.</p>
+      <div class="bloco"><pre>Outra IA revisou o que você fez. As críticas estão abaixo [ou: rode /codex:result e leia a última revisão].
+Pra cada ponto:
+1. Diga se concorda, discorda ou precisa de mais informação, e explique por quê.
+2. Se concordar, proponha a menor correção possível, sem mexer em mais nada.
+3. Se discordar, me mostre a evidência: o trecho, a regra ou o dado que sustenta a sua posição.
+No fim, separe em três listas: corrigir agora, deixar pra depois e ignorar. Não mude nada antes do meu ok.
+
+[cole aqui as críticas]</pre><button class="copiar">Copiar</button></div>
+      <p class="nota"><b>E quando os dois discordam?</b> No código, peça um teste:</p>
+      <div class="bloco"><pre>Escreva um teste que falhe se a crítica estiver certa e passe se ela estiver errada. Rode e me mostre o resultado, sem mexer no código ainda.</pre><button class="copiar">Copiar</button></div>
+      <p class="nota">No texto, quem desempata é gente: coloque as duas versões numa enquete dos stories ou mostre pra algumas clientes.</p>
+    </div>
+  </section>
+
+  <section class="pedido texto">
+    <div class="barra"><i style="background:#ec5c48"></i><i style="background:#e8b048"></i><i style="background:#6ebe78"></i> Segunda IA <span class="num">04</span></div>
+    <div class="corpo">
+      <span class="tag">COPY</span>
+      <h2>A revisora exigente</h2>
+      <p class="quando">Cole na segunda IA, junto com o texto que o Claude escreveu.</p>
+      <div class="bloco"><pre>Você vai revisar um texto que outra IA escreveu pra mim. Seja exigente e não elogie.
+Meu público: [quem lê, em uma frase].
+O que eu quero que a pessoa faça no fim: [comentar, salvar, comprar, me chamar no direct].
+Aponte:
+1. A frase em que a pessoa provavelmente para de ler, e por quê.
+2. A objeção que ela vai pensar e que o texto não responde.
+3. Toda frase genérica, que serviria pra qualquer pessoa do meu nicho.
+4. Qualquer promessa exagerada ou dado sem fonte.
+5. Onde o texto soa como IA e não como eu.
+Não reescreva o texto. Me dê a lista dos problemas, do mais grave pro menos grave, com a frase exata de cada um.
+
+[cole aqui o texto]</pre><button class="copiar">Copiar</button></div>
+      <p class="nota">Depois leve a lista pro Claude com o pedido 3.</p>
+    </div>
+  </section>
+
+  <section class="pedido texto">
+    <div class="barra"><i style="background:#ec5c48"></i><i style="background:#e8b048"></i><i style="background:#6ebe78"></i> Segunda IA <span class="num">05</span></div>
+    <div class="corpo">
+      <span class="tag">PÁGINA DE VENDAS</span>
+      <h2>A cliente desconfiada</h2>
+      <p class="quando">Cole na segunda IA, junto com o texto da sua página.</p>
+      <div class="bloco"><pre>Finja que você é [descreva a sua cliente ideal] e acabou de chegar nesta página pelo Instagram. Você está desconfiada e com pouco tempo.
+Me responda na voz dessa cliente:
+1. Em 5 segundos, o que você entendeu que eu vendo? Se não entendeu, diga.
+2. Qual foi a primeira dúvida que te deu vontade de fechar a página?
+3. Que pergunta você faria antes de comprar e a página não responde?
+4. O que te faz acreditar e o que te faz desconfiar?
+5. O botão de compra aparece na hora em que você já quer comprar?
+No fim, dê as 3 mudanças que mais aumentariam a sua vontade de comprar, em ordem.
+
+[cole aqui o texto da página]</pre><button class="copiar">Copiar</button></div>
+      <p class="nota">Depois leve as respostas pro Claude com o pedido 3. Quem conhece a sua oferta é ele, e a última palavra é sua.</p>
+    </div>
+  </section>
+
+  <div class="cuidados">
+    <h3>Antes de começar</h3>
+    <ul>
+      <li>O uso do Codex pelo plugin conta no limite do seu plano do ChatGPT, ou é cobrado à parte se você usar uma chave de API.</li>
+      <li>Crítica que soou inteligente ainda é só crítica. Ela passa pelo Claude ou por um teste antes de virar mudança.</li>
+      <li>Revisão cruzada funciona melhor no que pesa: código que mexe com dinheiro, página que vende, texto que vai pra muita gente.</li>
+    </ul>
+  </div>
+
+  <span class="selo">ELE APONTA. QUEM DECIDE É VOCÊ.</span>
+  <footer><p>Feito por JAYA Roberta · <a href="https://www.instagram.com/jayaroberta.ai/">@jayaroberta.ai</a></p></footer>
+</main>
+<script>
+document.querySelectorAll('.copiar').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.previousElementSibling.innerText;
+    var done=function(){b.textContent='Copiado!';b.classList.add('ok');setTimeout(function(){b.textContent='Copiar';b.classList.remove('ok')},1800)};
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done)}
+    else{var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done()}
+  });
+});
+</script>
+</body>
+</html>
