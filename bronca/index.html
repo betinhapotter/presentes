@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caderno de broncas pro Claude | JAYA</title>
+<meta name="claude:search" content="Modelo em pt-BR de um caderno de broncas pro Claude: cada correção vira uma regra escrita que ele lê antes de trabalhar. Traz o modelo pra copiar, 3 pedidos prontos com botão de copiar e onde colar, sem Terminal ou no Claude Code. Visual de caderno espiral em creme e terracota. Presente da palavra BRONCA no direct do Instagram.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Caveat+Brush&family=Caveat:wght@700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--creme:#FBF4E6;--ink:#2B1810;--terra:#A8431F;--caneta:#C4552F;--ambar:#FCB655;--noite:#123B46;--linha:rgba(81,125,134,.26)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{background:linear-gradient(165deg,#D9764B,#A8431F 900px);color:var(--ink);font:400 17px/1.6 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:clip;padding:22px 12px 40px}
+.cad{max-width:760px;margin:0 auto;background:var(--creme);border-radius:8px 18px 18px 8px;position:relative;padding:34px 22px 30px 52px;box-shadow:6px 7px 0 #EBDCBF,0 26px 60px rgba(60,20,5,.45)}
+.cad:before{content:"";position:absolute;left:-8px;top:26px;bottom:26px;width:34px;background:repeating-linear-gradient(180deg,#F1CE8C 0 3px,#B9782C 7px,#7A4A17 10px,transparent 11px 44px);border-radius:7px}
+.cad:after{content:"";position:absolute;left:38px;top:0;bottom:0;width:2px;background:rgba(196,85,47,.38)}
+.pen{font-family:'Caveat Brush',cursive;font-weight:400;color:var(--caneta)}
+.aba{display:inline-block;background:var(--noite);color:var(--creme);font-weight:700;font-size:15px;padding:5px 14px 6px;border-radius:5px;transform:rotate(-1.5deg)}
+h1{font-weight:800;letter-spacing:-.035em;line-height:.98;font-size:clamp(42px,12.4vw,76px);margin:18px 0 18px}
+h1 .pen{display:block;font-size:1.5em;line-height:.86;letter-spacing:-.01em;transform:rotate(-2deg);transform-origin:left}
+h2{font-weight:800;letter-spacing:-.025em;line-height:1.08;font-size:clamp(27px,7vw,36px);margin:0 0 12px}
+h3{font-weight:800;letter-spacing:-.01em;font-size:20px;line-height:1.2;margin:22px 0 8px}
+p{margin:0 0 14px}b{font-weight:750}a{color:var(--terra)}
+.topo{display:grid;gap:22px}
+.pol{background:#FFFDF8;padding:12px 12px 10px;width:min(270px,82%);margin:4px auto 0;transform:rotate(3deg);box-shadow:0 16px 30px rgba(60,20,5,.32);position:relative}
+.pol img{display:block;width:100%;height:auto}.pol em{display:block;text-align:center;font:700 22px/1 Caveat,cursive;padding-top:10px}
+.pol:before{content:"";position:absolute;width:90px;height:28px;background:rgba(252,182,85,.82);left:50%;margin-left:-45px;top:-14px;transform:rotate(-4deg)}
+@media(min-width:680px){.topo{grid-template-columns:1fr 250px;align-items:center}.cad{padding:46px 44px 40px 72px}.cad:after{left:52px}}
+section{padding-top:42px}
+.etq{font:600 14px 'IBM Plex Mono',monospace;color:#3F6A73;display:block;margin-bottom:4px}
+.linha{display:grid;gap:4px;padding:14px 0;border-top:2px solid var(--linha)}
+.linha .pen{font-size:27px;line-height:1.05}.linha span:last-child{font-weight:600}
+@media(min-width:560px){.linha{grid-template-columns:1fr 1fr;gap:22px;align-items:center}}
+.copia{background:var(--ink);border-radius:10px;margin:18px 0;overflow:hidden;box-shadow:0 16px 30px -14px rgba(40,18,8,.7)}
+.copia .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px 10px 16px;border-bottom:1px solid rgba(251,244,230,.16)}
+.copia .hd span{font-weight:700;font-size:15px;color:var(--ambar)}
+.copia button{flex:none;min-height:44px;font:700 15px 'Bricolage Grotesque',sans-serif;color:var(--ink);background:var(--ambar);border:0;border-radius:8px;padding:0 18px;cursor:pointer}
+.copia button.ok{background:#A9D8B0}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #517D86;outline-offset:3px}
+.copia pre{white-space:pre-wrap;overflow-wrap:anywhere;font:500 14px/1.6 'IBM Plex Mono',monospace;color:var(--creme);padding:14px 16px 18px}
+.post{padding:18px 18px 16px;margin:16px 0;box-shadow:0 12px 20px -6px rgba(60,20,5,.3)}
+.post.a{background:#FCD08E}.post.b{background:#CFE2DF}
+.post h3{margin-top:0}.post ol{padding-left:22px}.post li{margin:6px 0}.post p:last-child{margin:10px 0 0}
+code{font:600 .88em 'IBM Plex Mono',monospace;background:rgba(43,24,16,.1);border-radius:4px;padding:1px 5px;overflow-wrap:anywhere}
+.recado{background:var(--noite);color:var(--creme);border-radius:12px;padding:26px 22px;margin-top:46px}
+.recado .pen{color:var(--ambar);font-size:34px;line-height:1;margin-bottom:12px}.recado h2{color:var(--creme)}.recado ul{list-style:none;margin:0 0 16px}
+.recado li{padding:7px 0 7px 26px;position:relative}.recado li:before{content:"";position:absolute;left:2px;top:16px;width:13px;height:8px;border-left:3px solid var(--ambar);border-bottom:3px solid var(--ambar);transform:rotate(-45deg)}
+.btn{display:inline-block;text-decoration:none;font-weight:800;color:var(--ink);background:var(--ambar);border-radius:8px;padding:13px 22px}
+.recado small{display:block;margin-top:14px;font-size:15px;opacity:.85}
+details{border-top:2px solid var(--linha);padding:14px 0}summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0}
+.fim{font-size:34px;line-height:1.05;margin:34px 0 10px}
+.cred{font-size:15px;border-top:2px solid var(--linha);padding-top:16px;margin-top:30px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="cad">
+<div class="topo"><div><span class="aba">presente da palavra BRONCA</span>
+<h1>Caderno de <span class="pen">broncas</span> pro Claude</h1>
+<p>Cada vez que você corrige o Claude, nasce uma regra. Aqui está o modelo do meu caderno, com as minhas broncas de exemplo, e 3 pedidos prontos pra você começar o seu.</p></div>
+<figure class="pol"><img src="polaroid.webp" width="792" height="824" alt="JAYA de óculos brancos sorrindo ao lado da cachorrinha Minnie"><em>eu e a Minnie, minha testemunha</em></figure></div>
+
+<section><h2>Como uma bronca vira regra</h2>
+<p>Você fala do seu jeito. O caderno guarda a sua frase de um lado e, do outro, o que o Claude deve fazer da próxima vez. A bronca explica o porquê, e a regra diz o quê.</p>
+<div class="linha"><span class="pen">“Achei muito simplesinho.”</span><span>Mostra a tela de verdade, do jeito que eu uso.</span></div>
+<div class="linha"><span class="pen">“Eu uso ponto e exclamação. E muito!”</span><span>Exclamação fica. Nunca cortar as minhas.</span></div>
+<div class="linha"><span class="pen">“Até com os erros ficou bonitinho.”</span><span>Tropeço na minha voz pode ficar. Elogio também entra!</span></div>
+</section>
+
+<section id="modelo"><h2>O modelo pra copiar</h2>
+<p>Copia, troca o que está entre colchetes e apaga as minhas broncas que não têm nada a ver com você. Uma regra sua já basta pra começar!</p>
+<div class="copia"><div class="hd"><span>Caderno de broncas</span><button type="button" data-c="c0">Copiar</button></div><pre id="c0"># Caderno de broncas de [seu nome]
+
+Claude, leia este caderno antes de escrever, montar arte ou planejar qualquer coisa pra mim. Se outra instrução disser o contrário, vale o que está aqui.
+
+## Texto
+- Bronca: &quot;Eu uso ponto e exclamação. E muito!&quot;
+  Regra: exclamação fica. Nunca cortar as minhas.
+- Regra: escreve como eu falo, com frase curta e palavra do dia a dia.
+- Regra: nunca inventar número, resultado ou depoimento. Sem fonte, me pergunta.
+
+## Arte e vídeo
+- Bronca: &quot;Por que você fez o carrossel igualzinho ao anterior?&quot;
+  Regra: me mostra a capa e uma lâmina antes de montar o resto.
+- Bronca: &quot;Achei muito simplesinho.&quot;
+  Regra: mostra a tela de verdade, do jeito que eu uso.
+- Bronca: &quot;Já tem um post com essa mesma capa.&quot;
+  Regra: confere as capas que já saíram antes de escolher a foto.
+
+## Jeito de trabalhar
+- Bronca: &quot;Uai. Então por que você perguntou?&quot;
+  Regra: procura no que eu já te contei antes de me perguntar.
+- Bronca: &quot;Não. Tá faltando muita coisa.&quot;
+  Regra: antes de montar uma lista sobre mim, me mostra a lista e pergunta o que falta.
+- Regra: nada é publicado ou enviado sem o meu sim.
+
+## Elogios
+- Elogio: &quot;Até com os erros ficou bonitinho. Mostra meu lado humano!&quot;
+  Regra: tropeço na minha voz pode ficar. Pergunta antes de cortar.
+
+## As minhas
+- Bronca: &quot;[a frase que você falou]&quot;
+  Regra: [o que ele deve fazer da próxima vez]</pre></div></section>
+
+<section id="onde"><h2>Onde colar</h2>
+<div class="post a"><h3>No Claude do navegador, sem Terminal</h3>
+<ol><li>Clica nas suas iniciais, no canto de baixo à esquerda.</li><li>Abre as <b>Configurações</b> e entra em <b>Your Claude</b> (em algumas contas aparece <b>Conta</b>).</li><li>Cola o caderno no campo <b>Instruções</b> e salva.</li></ol>
+<p>Ele passa a valer em todas as suas conversas. Quer usar só num assunto? Cria um <b>Projeto</b> e cola nas instruções dele. Projeto também funciona no plano grátis.</p></div>
+<div class="post b"><h3>No Claude Code</h3>
+<ol><li>Salva o caderno na pasta do seu projeto com o nome <code>caderno-de-broncas.md</code>.</li><li>No arquivo <code>CLAUDE.md</code> da mesma pasta, escreve esta linha: <code>@caderno-de-broncas.md</code></li><li>Abre uma sessão nova. O caderno entra junto.</li></ol>
+<p>Mantém o caderno curto. Regra demais atrapalha, e é pra isso que serve o pedido 3.</p></div>
+<p>Os nomes dos menus podem mudar um pouco de uma conta pra outra.</p></section>
+
+<aside class="recado"><div class="pen">pausa rápida, um recado meu</div>
+<h2>O caderno ensina o Claude. Alguém ainda precisa montar o resto.</h2>
+<p>A pasta que conta quem você é, o caderno com as suas regras, o trabalho repetido saindo no seu tom e nada publicado sem o seu ok. Eu monto isso com você, no seu consultório, escritório ou negócio:</p>
+<ul><li>conteúdo do jeito que você fala</li><li>agenda e retorno ao cliente organizados</li><li>documentos fáceis de achar</li></ul>
+<p>Você não precisa entender de tecnologia. Precisa entender do seu negócio, e isso você já faz!</p>
+<a class="btn" href="https://ig.me/m/jayaroberta.ai">Me chama no direct</a>
+<small>Prefere fazer por conta própria? Ótimo! Os 3 pedidos estão logo abaixo.</small></aside>
+
+<section id="pedidos"><h2>Os 3 pedidos prontos</h2>
+<h3>1. Abrir o caderno</h3><p>Usa uma vez, no começo. O Claude te ajuda a lembrar do que você já corrigiu.</p>
+<div class="copia"><div class="hd"><span>Pedido 1: abrir o caderno</span><button type="button" data-c="c1">Copiar</button></div><pre id="c1">Quero abrir o meu caderno de broncas: uma lista das correções que eu já te fiz, cada uma com a regra que evita o erro de novo.
+
+1. Se você consegue ver as nossas conversas anteriores, procure nelas os momentos em que eu te corrigi, reclamei ou elogiei. Se não consegue, me diga isso e me faça 5 perguntas, uma por vez, pra eu lembrar.
+2. Para cada correção, escreva: a bronca com as minhas palavras e a regra em uma frase.
+3. Separe em Texto, Arte e vídeo, Jeito de trabalhar e Elogios.
+
+Não invente bronca nem regra. Se tiver dúvida, me pergunte. No fim, me entregue o caderno inteiro num bloco só, pronto pra copiar.</pre></div>
+<h3>2. Anota essa regra</h3><p>Usa logo depois de dar uma bronca, na mesma conversa. No navegador, você cola a linha nova nas Instruções. No Claude Code, ele mesmo escreve no arquivo depois do seu ok.</p>
+<div class="copia"><div class="hd"><span>Pedido 2: anota essa regra</span><button type="button" data-c="c2">Copiar</button></div><pre id="c2">Anota essa regra.
+
+Pegue a correção que eu acabei de te fazer e escreva a linha do caderno assim:
+- Bronca: &quot;[as minhas palavras]&quot;
+  Regra: [o que você deve fazer da próxima vez, em uma frase]
+
+Me diga em qual parte do caderno ela entra e se alguma regra antiga diz o contrário. Se você consegue editar o arquivo do caderno, me mostre a linha antes de salvar. Se não consegue, me entregue a linha pronta pra eu colar.</pre></div>
+<h3>3. A faxina do mês</h3><p>Uma vez por mês, cola o caderno junto com este pedido.</p>
+<div class="copia"><div class="hd"><span>Pedido 3: faxina do mês</span><button type="button" data-c="c3">Copiar</button></div><pre id="c3">Vamos fazer a faxina do meu caderno de broncas. Leia o caderno inteiro e me mostre:
+
+1. Regras repetidas que podem virar uma só.
+2. Regras que brigam entre si, pra eu decidir qual vale.
+3. Regras vagas, com uma versão mais clara de cada uma.
+4. Regras que parecem velhas, pra eu dizer se ainda valem.
+
+Não apague nada por conta própria. Espere o meu ok em cada item e só depois me entregue o caderno novo inteiro.</pre></div></section>
+
+<section><h2>Antes que você me pergunte</h2>
+<details><summary>“Mas Jaya, eu não sei programar!”</summary><p>O caderno é texto em português. Se você sabe mandar bronca, já sabe escrever a metade dele!</p></details>
+<details><summary>Ele nunca mais vai errar?</summary><p>Vai errar, sim. O caderno diminui a repetição, e cada erro novo vira mais uma linha. Por isso a última palavra continua sendo sua.</p></details>
+<details><summary>O que eu não devo colocar?</summary><p>Senha, documento, dado de cliente ou de paciente. Escreve a regra sem contar o caso.</p></details>
+<p class="pen fim">Qual foi a sua última bronca? Começa por ela!</p>
+<p>Depois me conta no direct qual virou a sua primeira regra.</p>
+<p class="cred">Este presente acompanha um carrossel inspirado no <a href="https://www.instagram.com/p/DhXdl5uFirH/">post do @gut1n</a>, da Avora AI, sobre o setup dele pra criar conteúdo com o Claude. As broncas e o caderno são meus.<br><b>JAYA</b>, @jayaroberta.ai</p></section>
+</main>
+<script>{
+for(const b of document.querySelectorAll('[data-c]'))b.onclick=async()=>{
+ const el=document.getElementById(b.dataset.c);let ok=true;
+ try{await navigator.clipboard.writeText(el.textContent)}catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);try{ok=document.execCommand('copy')}catch(_){ok=false}}
+ b.textContent=ok?'Copiado!':'Segura e copia';b.classList.toggle('ok',ok);setTimeout(()=>{b.textContent='Copiar';b.classList.remove('ok')},2200)};
+}</script>
+</body></html>
